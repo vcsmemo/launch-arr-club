@@ -1,0 +1,70 @@
+{
+ "dek": "Arav Mathur, 19, and Aditya Ranjan, 18, met on their first day of high school. Five years later they moved to San Francisco to answer a question login cannot: who is actually at the controls when the money moves?",
+ "founder": "Arav Mathur",
+ "headline": "How two teenagers built GrayPass to $66K MRR in two months at Y Combinator",
+ "key_numbers": [
+  {
+   "label": "MRR (Nov 2026)",
+   "value": "$66K"
+  },
+  {
+   "label": "MRR two months earlier",
+   "value": "$9K"
+  },
+  {
+   "label": "Sessions observed",
+   "value": "900K+"
+  },
+  {
+   "label": "Live customers",
+   "value": "13+"
+  },
+  {
+   "label": "Funding (Sep 2026)",
+   "value": "$500K"
+  }
+ ],
+ "meta_description": "GrayPass makes $66K MRR. How two 19- and 18-year-old founders built post-login security that checks who\u2019s still in control before a wire moves \u2014 and grew 7x in two months at Y Combinator.",
+ "playbook": [
+  {
+   "title": "Check at the action, not the login",
+   "detail": "Assurance decays with time. A login at 9 a.m. says nothing about who is driving the session at 2 p.m., so GrayPass puts the check where the consequence is \u2014 right before the money moves, the permission changes or the data leaves."
+  },
+  {
+   "title": "Return a decision, not a score",
+   "detail": "Fraud tools hand a risk team a number to review, and the team still has to make the call. GrayPass returns a signed allow, verify again, hold or deny for one exact action, so the application can enforce it without a human in the loop."
+  },
+  {
+   "title": "Sell the seam the incumbents left open",
+   "detail": "Login providers check who signed in and then trust the session; fraud tools score what already happened. Neither checks who is at the controls at the moment it matters. GrayPass sells the gap between the two \u2014 a new category rather than a better version of either."
+  },
+  {
+   "title": "Let the customer watch before they commit",
+   "detail": "New actions start in shadow mode: teams see what GrayPass would decide before it changes anything for their users. For a product that sits between a user and their money, the demo is not a slide deck \u2014 it is the product deciding, visibly, on real traffic."
+  }
+ ],
+ "product_name": "GrayPass",
+ "product_slug": "graypass",
+ "published": "2026-11-29",
+ "revenue": "$66K MRR",
+ "revenue_label": "MRR (Nov 2026)",
+ "sections": [
+  {
+   "heading": "The login is not the action",
+   "body_html": "<p>A successful login at 9 a.m. does not tell you who is controlling the session at 2 p.m. That is the sentence Arav Mathur, GrayPass\u2019s 19-year-old CEO, keeps coming back to, and it is the whole company in one line. Login proves who got in. After that, applications trust the session until logout \u2014 even though an AI agent or another person can now drive a signed-in account, and every request still arrives as the real user. When that request is a $250,000 wire, a payout change, a data export or an admin granting access, \u201cthey logged in three minutes ago\u201d is not good enough.</p><p>The tools companies already own fall into two camps, and GrayPass\u2019s launch post names both. Login providers and multi-factor authentication check who signed in, then trust the session \u2014 or they prompt everyone for MFA and slow real users down. Fraud tools hand risk teams a score to review, and the team still has to make the call. Neither checks who is actually at the controls at the moment it matters. The gap got wider as AI agents started working inside people\u2019s logged-in accounts: an agent can send a wire or export sensitive data while the application still treats it as the account owner acting. GrayPass was built for that moment \u2014 not for the front door, but for the second before the money moves.</p>"
+  },
+  {
+   "heading": "Two teenagers, one high school",
+   "body_html": "<p>GrayPass was founded by Arav Mathur, 19, and Aditya Ranjan, 18, who met on their first day of high school in 2021. Mathur is a product engineer who has built and launched monetized software since age seven, and has worked in AI, machine learning and growth engineering at Stan, BenchSci, Aview International and the University of Toronto. Ranjan is a neuroscience machine-learning researcher; his computational work on seizure-node architecture and neurosurgical research informs the company\u2019s approach to human behavior and cognitive biometrics. The pairing is the product: one founder who has shipped software since childhood, one who studies how brains produce behavior.</p><p>The two moved to San Francisco in 2026 to run the company full time, and GrayPass joined Y Combinator\u2019s Fall 2026 batch. The company has been featured in Forbes, and the founders were due to discuss the shift from proving identity to assessing control in an interview on Bloomberg TV. What they are selling is not a better lock on the front door. It is a second check, after login, at the exact action \u2014 and a way to tell a person from an AI agent without asking the person to prove themselves again.</p>"
+  },
+  {
+   "heading": "Brainprint: timing and movement, never content",
+   "body_html": "<p>GrayPass\u2019s Brainprint technology models interaction patterns such as typing rhythm, pointer movement, clicking patterns and scrolling. The system evaluates movement rather than the content of what someone types or sees \u2014 the gaps between keystrokes and the time each key stays pressed, the curves and pauses in pointer movement, the bursts and direction changes in scrolling. Those signals assess continuity between an enrolled person\u2019s behavior and activity later in a session. A Brainprint gives evidence that the expected person remains in control; it does not independently establish identity, intent or permission. GrayPass combines that evidence with identity, device, session and transaction context, and the application\u2019s own policies, to determine whether an action should proceed, require fresh verification, be held or be denied.</p><p>The mechanics are deliberately narrow. An SDK learns how each person moves, types and scrolls. Right before a sensitive action, the application asks GrayPass about that exact action, and in under 100 milliseconds GrayPass returns a signed decision \u2014 allow, verify again, hold or deny \u2014 tied to that action and that application, so it cannot be reused for a different one. Allowed actions in enforce mode get a short-lived signed proof. The distinction the founders draw matters most when users delegate tasks to AI agents: someone may legitimately sign in, then hand a task to an agent to book travel, pay invoices or change settings. \u201cThe account can stay the same while the actor changes,\u201d Mathur said. \u201cIf a user delegates a task to an AI agent, the application still needs to check whether that agent is authorized to take the specific action, or whether the agent is authorized at all.\u201d New actions start in shadow mode, so teams see what GrayPass would decide before it changes anything for their users \u2014 the evaluation is the product deciding, visibly, on real traffic.</p>"
+  },
+  {
+   "heading": "The numbers, and what they are not",
+   "body_html": "<p>The revenue is founder-reported, recent and fast-moving. GrayPass made $50K in revenue in October 2026 while processing more than 900,000 sessions, according to its Y Combinator launch post on October 28. Two months into the Y Combinator batch it went from $9K to $66K in monthly recurring revenue \u2014 about 7x growth, or roughly 630% \u2014 with 13+ live customers. Co-founder Aditya Ranjan posted the $9K-to-$66K figure on X on November 13, 2026, and CEO Arav Mathur confirmed it in the Product Hunt launch post: \u201cToday, GrayPass is at $66K MRR, up from $9K two months ago, and it has observed 900K+ sessions.\u201d The company also raised a $500K convertible note in September 2026.</p><p>Read the figures for what they are. MRR is a run rate, and $66K a month is roughly $792K annualized \u2014 it is not profit, and it is not the same measure as the $50K of revenue in October, which is cash in a single month. The two numbers sit side by side in the company\u2019s own telling without reconciling, and they should not be forced to: a business two months into Y Combinator, selling evaluations to security teams, will have lumpy early revenue. What is not public is what a buyer of the business would ask first: customer names, churn, pricing \u2014 there is no public price list, teams request an evaluation \u2014 and how much of the $66K comes from a handful of early design partners versus repeatable sales. None of that dims the achievement: two teenagers who met in high school found a gap the login vendors and the fraud vendors had both left open, built the check that sits in it, and grew sevenfold in two months. The next milestone to watch is not a launch \u2014 it is whether the evaluations convert into the kind of contracts that make $66K a floor rather than a spike.</p>"
+  }
+ ],
+ "slug": "graypass-story"
+}
