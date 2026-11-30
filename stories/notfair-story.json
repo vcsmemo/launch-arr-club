@@ -1,0 +1,74 @@
+{
+ "dek": "Small businesses pay for ad clicks that will never convert, because nobody has time to prune the account. Tong Chen built the agent that does the pruning \u2014 and lets it change the account.",
+ "founder": "Tong Chen",
+ "headline": "How NotFair reached $13.6K MRR by letting an AI agent touch the ad account",
+ "key_numbers": [
+  {
+   "label": "MRR (Nov 2026)",
+   "value": "$13,609"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$69,770"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "114"
+  },
+  {
+   "label": "Connected ad accounts",
+   "value": "2,700+"
+  },
+  {
+   "label": "Months to $13.6K MRR",
+   "value": "7"
+  }
+ ],
+ "meta_description": "NotFair makes $13.6K MRR. Tong Chen\u2019s AI agent plugs into Google Ads and five more ad platforms, finds wasted spend, and fixes campaigns with your approval \u2014 $0 to ~$150K ARR in 6.5 months.",
+ "playbook": [
+  {
+   "title": "Sell the cost line, not the feature",
+   "detail": "NotFair\u2019s pitch is cutting wasted ad spend \u2014 a cost buyers already see on their own statements. The agent does not sell optimisation in the abstract; it sells money back, which is why a seven-month-old product can charge $79 a month to businesses that have never bought an AI agent before."
+  },
+  {
+   "title": "Keep a human approval step",
+   "detail": "Executing changes only with the customer\u2019s approval is what makes handing an AI a live ad budget sellable. The approval gate is not a limitation of the product; it is the feature that lets a risk-averse buyer say yes. Every change stays behind a sign-off, and supported writes can be reviewed and undone."
+  },
+  {
+   "title": "Official APIs build trust",
+   "detail": "NotFair connects through Google\u2019s official OAuth API rather than scraped credentials, and the same pattern extends to Meta, X, LinkedIn, Reddit and TikTok. For a product that touches money, the boring integration choice is the trust signal \u2014 it is part of the product description, not a footnote."
+  },
+  {
+   "title": "Let the free tier be the demo",
+   "detail": "Seven days of unlimited access, then 300 free operations a month, lets an advertiser watch the agent work on a real account before paying. With about 3,000 users and 114 paying, roughly 4% convert \u2014 and the average subscription is worth about $119 a month, above the Growth price, which hints at agencies and monthly billing on some accounts."
+  }
+ ],
+ "product_name": "NotFair",
+ "product_slug": "notfair",
+ "published": "2026-11-30",
+ "revenue": "$13.6K MRR",
+ "revenue_label": "MRR (Nov 2026)",
+ "sections": [
+  {
+   "heading": "The money leak nobody watches",
+   "body_html": "<p>Small businesses that run Google Ads often pay for clicks on searches that will never convert, simply because nobody has time to prune the account. The waste hides in plain sight: search terms that will never buy, keywords bidding against themselves, budgets flowing to campaigns that peaked months ago. Agencies charge retainers to watch it; in-house marketers have a dozen other jobs. So the leak runs, month after month, because checking is work and nobody is paid to do it every day.</p><p>That is the gap NotFair sells into. It does not promise better creative or a new channel. It promises to do the pruning \u2014 the unglamorous, repetitive account hygiene that every advertiser knows they should do and almost none does on schedule. The pitch lands because the cost is already visible on the buyer\u2019s own statement: wasted spend is a line item, not a theory.</p>"
+  },
+  {
+   "heading": "An agent that touches the account",
+   "body_html": "<p>NotFair connects to a customer\u2019s Google Ads account through Google\u2019s official OAuth API, analyses performance, identifies wasted spend and recommends fixes. Then \u2014 and this is the part that separates it from reporting tools \u2014 with the customer\u2019s approval it executes the changes itself: adjusting bids, pausing underperforming keywords and adding negative keywords. Every change stays behind a sign-off, and supported writes can be reviewed and undone.</p><p>The scope has since widened well beyond the first platform. The listing says NotFair now manages ads across Google, Meta, X, LinkedIn, Reddit and TikTok, and can connect search, analytics, CRM and WordPress data. It also describes the product as open source and supported by Claude and ChatGPT, so the agent can be driven from the assistants advertisers already use \u2014 with hosted MCP servers for Google Ads, Meta Ads and Search Console, and a plugin that brings the same skills to Claude Code and other coding agents. The product is, in effect, a marketing engine that lives inside the AI client rather than behind another dashboard.</p>"
+  },
+  {
+   "heading": "The loop, not the dashboard",
+   "body_html": "<p>What NotFair actually sells is a loop, not a report. Each marketing goal gets a dedicated agent that turns the ambition into a server-verified metric with a measured baseline, agrees a target in chat, and then runs a disciplined improvement cycle against it: measure, score its past moves against what they predicted, make one new move, log the prediction, and repeat on a cadence. One-click platform connections run a PKCE OAuth flow, so the agent is wired into the ad accounts once and stays wired \u2014 no API keys to copy around.</p><p>The skill pack behind the loop is wide: 48 skills covering site and page SEO audits, keyword research, content planning and writing, metadata and schema work, and improving content so it gets cited in AI answers, plus paid-media workflows for Google, Meta, X, LinkedIn, Reddit and TikTok campaigns. The comparison with its neighbours is instructive. Cometly, at $195,775 MRR, measures which ads drove revenue; Rank Prompt, at $44,701 MRR, tracks brand visibility in AI answers. Both sell to marketers, but at different stages \u2014 they measure, while NotFair acts. That is also why the approval gate matters so much: the bet is that advertisers will let an agent make changes, not just report on them, and the gate is what makes the bet sellable.</p>"
+  },
+  {
+   "heading": "Seven months from zero to $13.6K MRR",
+   "body_html": "<p>Tong Chen founded NotFair in the United States in April 2026. Seven months later it showed $13,609 in monthly recurring revenue, with $15,947 collected in the last 30 days and $69,770 all-time \u2014 up from $13,195 MRR at the end of October. About 3,000 users have connected more than 2,700 ad accounts, and 114 of them pay, which is roughly a 4% conversion rate. The average subscription works out at about $119 a month, above the $79 Growth price, which hints at agencies or monthly billing on some accounts.</p><p>The funnel is the free tier doing the selling. Seven days of unlimited access, then 300 free operations a month, lets an advertiser watch the agent work on a real account before paying \u2014 the demo is the product, running on the buyer\u2019s own money. The founder\u2019s own line is \u201c$0 \u2192 ~$150K ARR in 6.5 months\u201d, and the pricing is simple on purpose: free, then Growth at about $79 a month billed annually, or $950 a year.</p>"
+  },
+  {
+   "heading": "The numbers, and what they are not",
+   "body_html": "<p>The revenue is payment-verified and dated: the November 2026 figures come from a Stripe-connected account, read at the end of October and again in November, with 112 subscriptions then and 114 now. Annualising the $13,609 MRR gives about $163,000, close to the founder\u2019s ~$150K ARR claim \u2014 the two numbers describe the same business from slightly different angles, and neither is presented here as audited.</p><p>Two of the founder\u2019s other claims stay in the founder-reported column: roughly 95% margins, and more than $500M in connected ad budget. Neither is verified by the payment data, and the team size is not disclosed at all. What is verified is the shape of the achievement: a seven-month-old agent that touches live ad budgets, with approval in the loop, grew from nothing to $13.6K a month on 114 subscriptions. The next milestone to watch is whether the widening scope \u2014 six ad platforms, plus search, analytics, CRM and WordPress \u2014 turns the Google Ads wedge into a whole marketing engine, or whether the approval gate that makes it sellable also caps how fast it can grow.</p>"
+  }
+ ],
+ "slug": "notfair-story"
+}

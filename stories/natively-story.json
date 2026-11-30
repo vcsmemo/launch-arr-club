@@ -1,0 +1,70 @@
+{
+ "dek": "Cluely showed the world a copilot that answers live in interviews. Evin rebuilt it so it runs on your machine, on your key, for $0 \u2014 and charges for the licence, not the inference.",
+ "founder": "Evin",
+ "headline": "How Natively reached $12.1K MRR as the free, private version of Cluely",
+ "key_numbers": [
+  {
+   "label": "MRR (29 Nov 2026)",
+   "value": "$12,113"
+  },
+  {
+   "label": "MRR (25 Oct 2026)",
+   "value": "$8,476"
+  },
+  {
+   "label": "30-day revenue",
+   "value": "$19,218"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "1,012"
+  },
+  {
+   "label": "Pro licence",
+   "value": "$30/yr"
+  }
+ ],
+ "meta_description": "Natively makes $12.1K MRR. Evin\u2019s real-time AI interview assistant runs on your own machine with your own API key \u2014 live answers in interviews, notes after every call.",
+ "playbook": [
+  {
+   "title": "Ride a viral moment with a free version",
+   "detail": "Cluely made the live interview copilot famous in 2026. Natively launched on Product Hunt in February 2026 as the open-source, free version of the same idea \u2014 and now shows up in nearly every Cluely-alternative roundup. The viral moment did the explaining; Natively only had to be the free, private answer to it."
+  },
+  {
+   "title": "Privacy as the feature",
+   "detail": "No bot joins the call, transcripts stay on the user\u2019s own disk, and local models through Ollama mean prompts never leave the machine. In a category where the product literally listens to job interviews, privacy is not a compliance checkbox \u2014 it is the reason a candidate picks Natively over a hosted rival."
+  },
+  {
+   "title": "Charge for the licence, not the inference",
+   "detail": "BYOK keeps Natively\u2019s own AI bill near zero: the user\u2019s key pays the model provider directly. So the business charges for what it actually owns \u2014 a Pro licence at $30 a year or $60 once, and hosted API plans at $8 to $35 a month for people who would rather not manage keys. The margin structure follows from the architecture."
+  },
+  {
+   "title": "Let the roundups distribute you",
+   "detail": "Natively shows up in nearly every 2026 Cluely-alternative list, and each one is free distribution to the exact buyer. The product did not need to out-market Cluely; it needed to be the obvious second row in every comparison table, with a $0 starting price and a privacy story the hosted tools cannot match."
+  }
+ ],
+ "product_name": "Natively",
+ "product_slug": "natively",
+ "published": "2026-11-30",
+ "revenue": "$12.1K MRR",
+ "revenue_label": "MRR (29 Nov 2026)",
+ "sections": [
+  {
+   "heading": "The Cluely moment, rebuilt for $0",
+   "body_html": "<p>In 2026, Cluely made the live interview copilot famous: a desktop app that listens to an interview and puts suggested answers on your screen while the conversation is still happening. It was the kind of idea that spreads because the demo is the pitch \u2014 watch an interviewee get a perfect answer in real time, and the value needs no explaining. It was also, from the start, a paid hosted product with a subscription and a window-hiding tier at $149.99 a month.</p><p>Natively launched on Product Hunt in February 2026 as the open-source, free version of the same idea. Built by a single developer, Evin, it does the same job \u2014 live answers in interviews, plus meeting notes \u2014 with a different business model underneath: the app is free to start, you point it at an AI provider with your own key or a local model on your own machine, and the project sells optional hosted AI plans on top. It now shows up in nearly every Cluely-alternative roundup, which is free distribution to the exact buyer. The viral moment did the explaining; Natively only had to be the free, private answer to it.</p>"
+  },
+  {
+   "heading": "No bot in the call",
+   "body_html": "<p>The product decision that matters most is the one users never see. Many meeting tools send a recording bot into the call as an extra participant. Natively does not. It is a desktop app for macOS and Windows that captures the system audio and your microphone locally, transcribes the two sides separately so it always knows who said what, and adds nothing to the meeting itself. The overlay with the suggested answer sits on your own screen, invisible in screen shares on a best-effort basis \u2014 Natively itself lists where the overlay is and is not hidden \u2014 and the notes are saved on your own computer.</p><p>That privacy posture is the whole design. For coding and system-design rounds you can send a screenshot of the problem and get a worked approach with code. You can load your resume and the job description so answers draw on your own experience, and a local SQLite memory keeps earlier conversation context. The second product, Natively Notepad, applies the same approach to meetings: a live transcript while the meeting runs, then a summary, decisions and action items \u2014 an alternative to Granola, Otter and Fireflies that never puts a bot in the room. The comparison sites put it plainly: if you want your interview data on your own machine and no subscription, start with Natively.</p>"
+  },
+  {
+   "heading": "Charging for the licence, not the inference",
+   "body_html": "<p>The core design choice is BYOK \u2014 bring your own key. Instead of bundling AI inference into a flat pass, Natively lets you connect an OpenAI, Anthropic, Google or OpenRouter key, or run a local model through Ollama so prompts never leave your machine. The code is source-available on GitHub under the Natively Personal Use Source Licence v1.0, which permits personal and educational use and requires a separate commercial licence for business use. It is source-available rather than open source in the strict sense, and the licence itself says so.</p><p>Because the user\u2019s key pays the model provider directly, Natively\u2019s own AI bill stays near zero \u2014 so the business charges for what it actually owns. A Pro licence costs $30 a year or $60 once and adds profile intelligence, a modes manager and other context features; hosted API plans run $8 to $35 a month for people who would rather not manage keys, with $5 and $10 one-time packs for two or five days, and a short trial of the hosted API needs no card. The trade is simple, and the comparison sites state it plainly: Cluely costs more and asks less of you; Natively costs less and asks more \u2014 you choose the model, manage the key, and fix it when something changes. Against the fuller-featured rivals the gap is also clear: Final Round AI is the more complete one-product package with practice interviews and debriefs built in, from $25 a month, while LockedIn AI covers phones too \u2014 but neither lets you run the whole thing for $0 in software fees.</p>"
+  },
+  {
+   "heading": "The numbers",
+   "body_html": "<p>The revenue is provider-reported and dated, and the growth is recent. Monthly recurring revenue was $8,476 on 25 October 2026 and $12,113 on 29 November \u2014 up about 45% in five weeks \u2014 with $19,218 in the last 30 days, $97,700 all-time and 1,012 active subscriptions. These are payment-provider signals, not audited financials, and the dataset carries no profit, margin or retention figures; a missing value is left missing rather than filled in.</p><p>Read the figure for what it is. A single developer built the free version of a viral product, gave away the core, and charges for the licence and the hosted convenience around it \u2014 and in five weeks the recurring base grew by nearly half. The open question is the same one every BYOK business faces: the free tier is generous enough that most users may never pay, and the paid tiers sell convenience to people who could, in principle, run it all themselves. The next milestone to watch is whether the 1,012 subscribers keep compounding, or whether the product settles as a beloved free tool with a thin paid tail.</p>"
+  }
+ ],
+ "slug": "natively-story"
+}
