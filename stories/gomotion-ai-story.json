@@ -1,0 +1,74 @@
+{
+ "dek": "Faceless YouTube channels need hours of documentary a week, and nobody wants to film it. Iker built the one-click pipeline that makes it \u2014 and sold $30K of it in month one.",
+ "founder": "Iker",
+ "headline": "How GoMotion AI reached $67.8K MRR selling documentaries to channels with no faces",
+ "key_numbers": [
+  {
+   "label": "MRR (30 Nov 2026)",
+   "value": "$67,800"
+  },
+  {
+   "label": "October 2026 revenue",
+   "value": "$87,600"
+  },
+  {
+   "label": "All-time revenue (13 Nov 2026)",
+   "value": "$194,000"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "1,400"
+  },
+  {
+   "label": "Months from launch",
+   "value": "4"
+  }
+ ],
+ "meta_description": "GoMotion AI makes $67.8K MRR. Iker\u2019s tool turns a script into a finished long-form YouTube documentary \u2014 voiceover, footage, captions, music \u2014 $0 to $67.8K MRR in four months.",
+ "playbook": [
+  {
+   "title": "Go long where everyone else goes short",
+   "detail": "Short-form faceless tools are crowded to the point of commodity. GoMotion sells the opposite: 15- to 60-minute documentaries, a format where revenue per thousand views is an order of magnitude higher and where far fewer tools compete. The niche, not the model, is the moat."
+  },
+  {
+   "title": "Price the finished upload, not the minutes",
+   "detail": "Plans are sized by how many finished videos a channel publishes a month \u2014 about 12, 30 or 60 \u2014 because that is the unit a channel operator budgets. The average subscription pays about $48 a month, well above the $27 entry plan, which means a large block of customers buys 30 or more videos a month."
+  },
+  {
+   "title": "Let the first month do the talking",
+   "detail": "The founder\u2019s own line is \u201c30k/mrr \u2014 first month\u201d, and the verified numbers back the shape of it: $18,400 in the first full month, then $47,700, then $87,600. A product that works on day one does not need a long free runway; the demo is a finished video."
+  },
+  {
+   "title": "Read the curve, not the headline",
+   "detail": "Daily cash peaked at about $3,700 a day in late October and ran about $3,200 a day in early November, while net new subscriptions per day fell by about three quarters. MRR peaked at $75,900 on 14 November and eased to $67,800 by the 30th. The honest read is a fast start entering consolidation, not a straight line up."
+  }
+ ],
+ "product_name": "GoMotion AI",
+ "product_slug": "gomotion-ai",
+ "published": "2026-12-01",
+ "revenue": "$67.8K MRR",
+ "revenue_label": "MRR (30 Nov 2026)",
+ "sections": [
+  {
+   "heading": "The documentary nobody films",
+   "body_html": "<p>There is a whole economy of YouTube channels with no faces in them: history documentaries, true crime retellings, finance explainers, sleep stories. They run on volume \u2014 hours of long video a week \u2014 and every hour has to be written, voiced, illustrated, captioned and scored before it can earn a cent. The work is slow, skilled and repetitive, which is exactly the combination a buyer will pay to remove.</p><p>That is the gap GoMotion AI sells into. It does not promise a new kind of video. It promises to remove the production line behind a kind of video that already earns: the long documentary, fifteen minutes to an hour or more, in the niches where faceless channels already make money. Short-form automation tools are everywhere; long-form is where the revenue per thousand views is an order of magnitude higher, and where far fewer tools compete.</p>"
+  },
+  {
+   "heading": "One click, one finished upload",
+   "body_html": "<p>The product is deliberately narrow. Paste a script, or record your own narration, and GoMotion returns a ready-to-upload video: an AI voiceover in 14 languages, real footage matched sentence by sentence, word-synced captions, motion graphics, music and a 1080p export. Its site says a 15-minute video usually takes 30 to 60 minutes to render. The buyer is not a hobbyist trying a generator; it is a channel operator who budgets per upload.</p><p>The pricing follows that buyer. Creator costs $27 a month for 1,440 credits, about twelve 15-minute videos; Studio is $59 for 3,600 credits, about thirty; Agency is $107 for 7,200 credits, about sixty. A 15-minute video costs 120 credits under its terms, so the arithmetic is transparent: about $2.25 a finished video on the entry plan, $1.78 on the top one. The average subscription pays about $48 a month \u2014 well above the $27 entry price \u2014 which only works if a large block of customers sits on Studio or Agency, buying thirty or more long videos a month. The plans are built for operators running several channels, not for one person trying the tool once.</p>"
+  },
+  {
+   "heading": "Thirty thousand in month one",
+   "body_html": "<p>Iker founded GoMotion AI in Spain on 16 July 2026 and runs it through IKERPRIME S.L., bootstrapped, with no outside funding on the record. The founder\u2019s own line on the listing is \u201c30k/mrr \u2014 first month\u201d, and the same listing claims 5,500+ users in under three months. Both are founder-reported, not verified \u2014 but the verified numbers that follow give them weight rather than taking it away.</p><p>There is almost no public founder story beyond that listing. No interview, no launch post with a face, no audience to convert: the listing shows zero X followers, and the distribution, as one teardown describes it, is affiliate commissions plus YouTube tutorials. The product did not ride a personal brand into revenue. It rode a niche \u2014 long documentaries for faceless channels \u2014 that was underserved while every other tool chased short-form video.</p>"
+  },
+  {
+   "heading": "Four months from zero to $67.8K MRR",
+   "body_html": "<p>The verified monthly revenue tells the story in three numbers. August 2026, the first full month, brought $18,400. September brought $47,700, up 160%. October brought $87,600, up 84% \u2014 and October alone is about 45% of everything the business has ever collected. Monthly recurring revenue was $66,400 on 29 October from 1,400 subscriptions, peaked at $75,900 on 14 November, and stood at $67,800 on 30 November, with $87,476 collected in the last 30 days and all-time revenue past $194,000 by mid-November.</p><p>Read the curve, not just the headline. Daily cash peaked at about $3,700 a day in the week of 22\u201328 October, then ran about $3,200 a day in early November. Net new subscriptions per day fell by about three quarters between the two halves of that stretch, while revenue per subscription barely moved \u2014 so the growth came from more subscribers, not from price rises or upgrades. The business is four months old and already bending toward a plateau; the next reads will show whether that is consolidation or the start of a slide.</p>"
+  },
+  {
+   "heading": "The numbers, and what they are not",
+   "body_html": "<p>The revenue is payment-verified and dated: the figures come from a Stripe-connected account, read at the end of October and again through November, with the monthly totals and the daily pace both on the record. Annualising the $67,800 MRR gives about $814,000 \u2014 a run rate, not a promise, and one that already depends on holding a subscriber base that slipped from its mid-November peak.</p><p>Three things stay in the founder-reported column. The 80% profit margin on the listing is founder-provided, because costs are not connected to the payment data. The \u201c30k/mrr \u2014 first month\u201d line and the 5,500+ users are the founder\u2019s own words. And the risks belong to the customer, not the vendor: YouTube\u2019s rules bar mass-produced, repetitive videos from earning, and GoMotion\u2019s own terms say the service does not verify, license or clear rights on the footage it pulls \u2014 copyright strikes and demonetisation are the user\u2019s risk. A tool that sells finished uploads to faceless channels is, in the end, selling into someone else\u2019s monetisation rules. That is the bet, and the $67.8K a month says the bet is paying \u2014 for now.</p>"
+  }
+ ],
+ "slug": "gomotion-ai-story"
+}

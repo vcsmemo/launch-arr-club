@@ -1,0 +1,74 @@
+{
+ "dek": "Most AI tools start with the tool. PromptWise started with a classroom \u2014 13,000 paying students learning to make AI video \u2014 and the tool grew out of what they kept asking for.",
+ "founder": "Mateo Starcevic Filipovic",
+ "headline": "How Promptwise reached $68K MRR by teaching first and selling second",
+ "key_numbers": [
+  {
+   "label": "MRR (30 Nov 2026)",
+   "value": "$68,000"
+  },
+  {
+   "label": "October 2026 revenue",
+   "value": "$97,229"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$389,000"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "2,000"
+  },
+  {
+   "label": "Community members",
+   "value": "20,000+"
+  }
+ ],
+ "meta_description": "Promptwise makes $68K MRR. Mateo Starcevic Filipovic and Daniel Riley turned a paid AI video community into a one-subscription studio with 40+ image, video and audio models.",
+ "playbook": [
+  {
+   "title": "Teach first, then sell the tool",
+   "detail": "PromptWise began as AI Video Bootcamp, a paid Skool community where creators learn to make AI image and video. The tool grew out of what 13,000 paying members kept asking for \u2014 so by launch day the audience, the use cases and the willingness to pay were already proven. Teaching was the market research."
+  },
+  {
+   "title": "Sell the bundle, not the model",
+   "detail": "No single image or video model is a moat; every one of them is rented. PromptWise sells one subscription for 40-plus models in a single workspace with shared credits, plus its own canvas, UGC and influencer tools on top. The buyer pays to stop switching tabs and subscriptions, not for any one model."
+  },
+  {
+   "title": "Let the community be the channel",
+   "detail": "The only marketing channel the listing names is Slack communities, and the founder account on it shows zero X followers. Distribution is the community itself: 20,000-plus members learning in public, with the tool sitting inside the classroom. That is a channel a rival cannot buy."
+  },
+  {
+   "title": "Keep the price ladder short",
+   "detail": "Subscriptions and top-ups run $9 to $350, and every plan includes the same feature set \u2014 all models, Flows, UGC Factory, Influencer Studio, Wise and the MCP integration. The upsell is usage, not locked features, which keeps the buying decision simple for a creator who just wants to make things."
+  }
+ ],
+ "product_name": "Promptwise",
+ "product_slug": "promptwise",
+ "published": "2026-12-01",
+ "revenue": "$68.0K MRR",
+ "revenue_label": "MRR (30 Nov 2026)",
+ "sections": [
+  {
+   "heading": "Teach first, sell second",
+   "body_html": "<p>Most AI tools start with the tool and then go looking for users. PromptWise started with a classroom. The first thing the founders launched was AI Video Bootcamp, a paid community on Skool where creators learn to make AI image and video \u2014 and the tool grew out of what that community kept asking for. By the time there was a product to sell, the audience, the use cases and the willingness to pay were already proven.</p><p>The community grew fast. Croatian outlet Tportal reported in March 2026 that it had passed 13,000 paying members within about four months, at a reported \u20ac1.3M annual run rate, with roughly 300 new users a day \u2014 and that Damir Sabol, Mihovil Baran\u010di\u0107 and Miomir Kecmanovi\u0107 had invested \u20ac400,000. The community now counts more than 20,000 active members, according to the founders\u2019 own blog. Teaching was the market research, and the students paid for it.</p>"
+  },
+  {
+   "heading": "One subscription, every model",
+   "body_html": "<p>What the community kept asking for was simple: stop making us juggle subscriptions. PromptWise answers with one subscription for 40-plus image, video and audio models in a single workspace \u2014 ChatGPT, Google, ElevenLabs, Kling, Flux, Seedance, Veo and Nano Banana Pro among them \u2014 with credits shared across all of them. Its own tools sit on top: Flows, a visual canvas for chaining prompts and models; UGC Factory for AI ad creatives; Influencer Studio for consistent AI influencers; Wise, a prompt-writing assistant; and an MCP integration so you can generate from inside ChatGPT, Claude or Cursor.</p><p>The commercial terms are part of the pitch. Every plan includes a commercial licence on what you generate, and the site promises speed on new models with the line \u201cIf it\u2019s new, we have it!\u201d Subscriptions and top-ups run $9 to $350, and every plan carries the same feature set \u2014 the upsell is usage, not locked features. The buyer is a creator, marketer or small business that needs a steady stream of content but does not want to predict, generate, post or analyse it model by model.</p>"
+  },
+  {
+   "heading": "Two founders, two backgrounds",
+   "body_html": "<p>The two founders come from different worlds, and the product shows both. Mateo Starcevic Filipovic (CEO) previously ran BrightDock, a Croatian creative and digital agency with more than 350 completed projects \u2014 the agency eye for what clients actually need. Daniel Riley (CCO) is a former gas engineer who built social channels on the side and got into AI content \u2014 the creator who learned the tools by using them.</p><p>The company, ZeroTen Media Inc, was founded in the United States on 18 December 2025, with a team of 11 to 25 people. There is one wrinkle in the record worth stating plainly: the listing calls the company bootstrapped, while Croatian press reported the \u20ac400,000 angel investment in March 2026. Both labels are on the public record, and this page reports both rather than picking one. The founder account on the listing shows zero X followers \u2014 this is not a founder-audience launch. The audience is the community.</p>"
+  },
+  {
+   "heading": "The numbers",
+   "body_html": "<p>The revenue is payment-verified and dated, and the growth is recent. Monthly revenue was $43,741 in July 2026 and $97,229 in October, the best month \u2014 October was 2.2 times July. Monthly recurring revenue was $64,900 in October and $68,000 on 30 November from 2,000 subscriptions, with $106,000 collected in the last 30 days and $389,000 all-time. At $68,000 from 2,000 subscriptions the average is about $34 a month each, which fits a base of small creators on the lower tiers with top-ups on top.</p><p>Read the figure for what it is. A business less than a year old, built out of a paid classroom, reached $68,000 a month without a public audience, a launch moment or a funding announcement in the usual sense \u2014 its only listed channel is Slack communities. The open question is the one every model-bundling business faces: the models are rented, the switching cost is low, and the community is the only thing a rival cannot copy by signing the same API deals. The next milestone to watch is whether the 20,000-member classroom keeps converting into subscribers, or whether the tool settles as a convenient bundle with a thin edge.</p>"
+  },
+  {
+   "heading": "The numbers, and what they are not",
+   "body_html": "<p>The revenue figures are payment-verified: they come from a Stripe-connected account, read through November 2026, with the monthly totals, the subscription count and the last-30-days cash all on the record. Annualising the $68,000 MRR gives about $816,000 \u2014 a run rate, not a promise.</p><p>What is not verified is the margin: the 25% profit margin on the listing is founder-entered, not checked against costs. The \u20ac1.3M community run rate and the \u20ac400,000 investment are press-reported, not audited, and the bootstrapped label on the listing sits uneasily next to them. None of that changes the verified core: a paid community of 20,000 creators, a tool that bundles 40-plus rented models into one subscription, and $68,000 a month eleven months after founding. The lesson is the order of operations \u2014 teach first, and the tool sells itself to the classroom.</p>"
+  }
+ ],
+ "slug": "promptwise-story"
+}
