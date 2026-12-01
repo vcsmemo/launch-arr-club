@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Clairvo Makes Money — MilestoneWins</title>
+<meta name="description" content="Clairvo sells pickup rate to call-heavy sales teams — and it found its buyers through the founder's own audience, not a sales motion. $1M ARR, $250 a seat, ~90% built with Claude Code.">
+<link rel="canonical" href="https://milestonewins.com/teardowns/clairvo/">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=20261020d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How Clairvo Makes Money", "description": "Clairvo sells pickup rate to call-heavy sales teams — and it found its buyers through the founder's own audience, not a sales motion.", "author": {"@type": "Organization", "name": "MilestoneWins"}, "publisher": {"@type": "Organization", "name": "MilestoneWins"}, "datePublished": "2026-12-01", "about": {"@type": "Organization", "name": "Clairvo"}}</script>
+<style>
+.story-hero{background:linear-gradient(135deg,#0b1c32 0%,#0d2b3e 60%,#0d4a42 100%);color:#fff;border-radius:20px;padding:3rem 2.5rem;margin:0 0 2rem;position:relative;overflow:hidden}
+.story-hero::after{content:'';position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.35),transparent 70%)}
+.story-kicker{display:inline-block;background:rgba(13,148,136,.25);border:1px solid rgba(13,148,136,.6);color:#5eead4;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.2rem}
+.story-hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.02em}
+.story-hero .lede{font-size:1.08rem;line-height:1.7;color:#cbd5e1;max-width:640px;margin:0 0 1.4rem}
+.story-byline{font-size:.9rem;color:#94a3b8}
+.story-byline a{color:#5eead4}
+.story-page .crumbs{margin-bottom:1.2rem}
+.ms-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:0 0 2.5rem}
+.ms-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.2rem 1rem;text-align:center;transition:transform .15s,box-shadow .15s}
+.ms-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ms-stat b{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);letter-spacing:-.02em}
+.ms-stat span{font-size:.82rem;color:var(--text-secondary)}
+.story-body{max-width:720px}
+.story-body p{line-height:1.85;margin:0 0 1.3rem;color:#1e293b}
+.story-body ul{line-height:1.85;margin:0 0 1.3rem;color:#1e293b;padding-left:1.3rem}
+.story-page h2{font-size:1.35rem;margin:2.6rem 0 1.1rem;letter-spacing:-.01em;position:relative;padding-left:0}
+.story-page h2::before{content:'';display:inline-block;width:8px;height:22px;background:var(--accent);border-radius:4px;margin-right:.7rem;vertical-align:-3px}
+.story-body > p:first-of-type::first-letter{font-size:3.2em;font-weight:800;color:var(--accent);float:left;line-height:.9;margin:.08em .12em 0 0}
+.td-table{width:100%;border-collapse:collapse;margin:0 0 1.3rem;font-size:.92rem}
+.td-table th,.td-table td{border:1px solid var(--border);padding:.6rem .8rem;text-align:left;line-height:1.55}
+.td-table th{background:#f8fafc}
+.td-note{background:#f8fafc;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:1.1rem 1.3rem;line-height:1.65;margin:0 0 1.3rem}
+.td-sources{font-size:.88rem;color:var(--text-secondary);line-height:1.8}
+.td-sources a{color:var(--accent)}
+.seo-cta{background:linear-gradient(135deg,#0b1c32,#0d4a42);border-radius:20px;padding:2.5rem 2rem;text-align:center;margin-top:3rem}
+.seo-cta .btn{background:#fff;color:#0b1c32}
+.seo-cta .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.seo-cta h2{color:#fff;margin:0 0 .8rem}
+.seo-cta h2::before{display:none}
+.seo-cta p{color:#cbd5e1;margin:0 0 1.5rem}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">Milestone<span>Wins</span></a>
+    <div class="nav-links"><a href="/#launches">Launches</a><a href="/milestones/">Milestones</a><a href="/stories/">Stories</a><a href="/teardowns/">Teardowns</a><a href="/submit.html" class="nav-cta">Submit</a></div>
+    <div class="nav-auth" id="authSlot"></div>
+  </nav>
+</header>
+<main class="seo-page story-page">
+  <nav class="crumbs"><a href="/">milestonewins.com</a> <span>&rsaquo;</span> <a href="/teardowns/">Teardowns</a> <span>&rsaquo;</span> <strong>clairvo</strong></nav>
+  <div class="story-hero">
+    <span class="story-kicker">🔍 Teardown</span>
+    <h1>How Clairvo Makes Money</h1>
+    <p class="lede">Clairvo sells pickup rate to call-heavy sales teams — and it found its buyers through the founder's own audience, not a sales motion.</p>
+    <div class="story-byline">MilestoneWins · 2026-12-01 · <a href="/launches/clairvo/">Clairvo on MilestoneWins →</a> · <a href="https://clairvo.io" target="_blank" rel="noopener">Visit clairvo.io →</a></div>
+  </div>
+  <div class="ms-stats">
+    <div class="ms-stat"><b>$1M ARR</b><span>Founder-reported, May 2026 video</span></div>
+    <div class="ms-stat"><b>$250/seat/mo</b><span>Up from ~$100 — raised while customers kept paying</span></div>
+    <div class="ms-stat"><b>~90% Claude Code</b><span>Of the codebase built with AI</span></div>
+    <div class="ms-stat"><b>75 leads</b><span>From one 15-minute YouTube video</span></div>
+  </div>
+  <div class="story-body">
+    <h2>1. What problem does it solve?</h2>
+    <p>In call-heavy industries — HVAC, plumbing, roofing, and the agencies that sell to them — most outbound calls never get picked up. Every unanswered call is a wasted rep-hour: the rep dials, waits, leaves a voicemail, logs the outcome, and starts again. The work around the call eats the call itself.</p>
+    <p>Clairvo is an outbound sales dialer built around the human rep. It dials up to three lines at once, puts the first live answer through to the rep with their script and live guidance on screen, and runs the follow-up the team set for that outcome — callback, text, or webhook. The rep does the talking; the dialer does everything before and after.</p>
+    <p>The pitch is one number: pickup rate. The company's own site claims 85% pickup on hot inbound leads and 13M+ calls placed. The first claim is a site claim, not an audited figure — but it tells you what the product is selling. Not minutes, not seats, not AI. Conversations.</p>
+
+    <h2>2. Who pays, how much, and in what scenario?</h2>
+    <p><b>The buyer:</b> the owner or sales manager of a mid-market team that lives on the phone — a home-services company with a calling team, or an agency running outbound for clients. This is not a $29-a-month self-serve tool. It is sold to companies and rolled out to whole calling teams at once.</p>
+    <p><b>The pricing (founder-reported, May 2026):</b> $250 per seat per month. The price started near $100 a seat and was raised while customers kept paying — Saraev's own rule, stated in the video: pick a price, sell it, keep raising it while people keep paying.</p>
+    <table class="td-table">
+      <tr><th>What the buyer gets</th><th>Detail</th></tr>
+      <tr><td>A dialing seat</td><td>One seat per rep; single, speed, or parallel dialing (up to 3 lines)</td></tr>
+      <tr><td>Live guidance</td><td>Script + private AI help with objections, visible only to the rep</td></tr>
+      <tr><td>Follow-up workflows</td><td>Callback, text, or webhook triggered by each call outcome</td></tr>
+      <tr><td>Calling controls</td><td>Calling hours, do-not-call lists, consent expiry, retry cooldowns</td></tr>
+    </table>
+    <p>Note the pricing drift: the live site (checked Dec 1, 2026) no longer lists a price. It describes two parts — a dialing seat per rep plus a prepaid balance for numbers, texting, and assistant usage — with exact figures "worked out in a demo." The $250 figure is from the founder's May 2026 video. A buyer today negotiates; a reader today should treat $250 as the last public price, not the current one.</p>
+    <p><b>The scenario that makes someone pay:</b> the first rollout to a whole team. Saraev's own deal maths makes the concentration plain: one roughly 100-seat deal at $250 a seat is about $25,000 in MRR on its own — about $300,000 a year, nearly a third of the total million. "We've closed a handful of deals," he says in the video. The $1M ARR is a handful of mid-market contracts, not thousands of small subscriptions.</p>
+    <p class="td-note"><b>Sanity check (our estimate, not a reported figure):</b> $1M ARR ÷ $250 per seat ÷ 12 months implies roughly 330 seats across all customers. The company has not disclosed a seat or customer count. If the biggest deal is ~100 seats, the rest of the business is a few more teams of similar size — which is exactly the concentration risk to keep in mind.</p>
+
+    <h2>3. How did it find these people?</h2>
+    <p>Almost entirely through the founder's own audience — plus the warm network that audience sits on top of.</p>
+    <p><b>A creator who sells to his own viewers.</b> Nick Saraev runs LeftClick, an AI automation agency, and Maker School, a paid community, and teaches Claude Code and AI agents to about 500,000 subscribers on YouTube and 700,000 followers on Instagram. The $1M announcement video is itself the sales pitch: the milestone, the product demo, and the community offer in one upload.</p>
+    <p><b>One video, 75 leads.</b> Saraev says a single 15-minute YouTube video drove 75 leads for Clairvo. That is the whole top of funnel for a product that sells in handfuls of deals: one video can fill the pipeline for a quarter.</p>
+    <p><b>The warm network closes.</b> The first customers came through his network, including an early rollout at one of his agency's eight-figure clients. An agency client with a calling team is the perfect first customer — the pain is already documented, the buyer already trusts the seller, and the rollout is a conversation, not a cold pitch.</p>
+    <p><b>The product is the proof.</b> About 90% of the codebase was built with Claude Code — which also generated 200 to 300 ideas for raising pickup rates, built the predictive pacing algorithm, and ran simulations on historical call data. The build story is the marketing story: the same audience that watches him teach AI watches him ship a product with it.</p>
+    <p>No paid ads. No sales team is mentioned anywhere. The audience is the pipeline, and the agency is the beachhead.</p>
+
+    <h2>4. Why does it work?</h2>
+    <p>Clairvo's wedge is not the dialer — parallel dialing is a decades-old category, and the incumbents are entrenched. The wedge is <b>who sells it and how it is built</b>: a founder with a million-strong audience of exactly the people who run AI-curious businesses, selling a high-ticket fix for a painful, measurable problem (missed pickups) to whole teams at once, with a product that was itself built at AI speed — 200 to 300 pickup-rate ideas generated, tested in simulation, and shipped by the same tool he teaches. Enterprise dialers send salespeople to every customer; that will never reach a 40-person HVAC company efficiently. Saraev reaches them with a video, closes them through a network that already trusts him, and prices per seat high enough that a handful of deals is a million in ARR.</p>
+
+    <h2>5. Could you build it?</h2>
+    <p><b>The product, yes. The business, not by copying the product.</b></p>
+    <p><b>Replicable:</b> the shape — parallel dialing, live scripts and guidance, outcome-triggered follow-up — can be assembled from existing telephony and LLM APIs by a small team. The "AI built it" part is the least defensible piece: Claude Code is available to everyone, and the pacing algorithm is a simulation problem, not a moat.</p>
+    <p><b>Not replicable by cloning:</b> the distribution. Half a million YouTube subscribers and 700,000 Instagram followers who trust one founder on AI, plus an agency whose clients become the first customers. A new entrant would need its own trust channel — a different trade, a different community — not a better dialer.</p>
+    <p><b>The opening it leaves:</b> the site itself admits there are no native CRM integrations today — leads come in by CSV, and tools connect through webhooks. A competitor that lives inside the CRM the team already uses has a clean story. And the compliance exposure is real: an auto-dialer is a regulated product in many places, and the site's answer is a set of calling controls plus "your team sets the policy and stays responsible for consent." The vendor that makes compliance boring instead of the customer's problem owns the risk-averse half of the market.</p>
+
+    <h2>The numbers</h2>
+    <table class="td-table">
+      <tr><th>Revenue</th><td>$1M ARR (founder-reported, May 20, 2026 video; repeated on LinkedIn in June; not independently verified)</td></tr>
+      <tr><th>Implied MRR</th><td>~$83K (our estimate: $1M ARR ÷ 12 — not a reported figure)</td></tr>
+      <tr><th>Price</th><td>$250/seat/mo (founder-reported May 2026; up from ~$100); live site now quotes seat + prepaid usage, exact figures in a demo</td></tr>
+      <tr><th>Largest deal</th><td>~100 seats ≈ $25K MRR ≈ $300K ARR — nearly a third of the total</td></tr>
+      <tr><th>Implied seats</th><td>~330 (our estimate from $1M ARR ÷ $250 ÷ 12)</td></tr>
+      <tr><th>Calls placed</th><td>13M+ (site claim, checked Dec 1, 2026)</td></tr>
+      <tr><th>Pickup claim</th><td>85% on hot inbound leads (site claim, checked Dec 1, 2026)</td></tr>
+      <tr><th>Built with</th><td>~90% Claude Code; Codex and DeepSeek for long-running refactors; 200–300 pickup-rate ideas generated by Claude Code</td></tr>
+      <tr><th>Acquisition</th><td>Warm network + YouTube; one 15-minute video drove 75 leads</td></tr>
+      <tr><th>Founder</th><td>Nick Saraev — LeftClick agency, Maker School community; ~500K YouTube, ~700K Instagram</td></tr>
+      <tr><th>Funding</th><td>None disclosed</td></tr>
+    </table>
+
+    <h2>What we don't know</h2>
+    <ul>
+      <li>Revenue since May 2026 — the $1M figure is six months old. In July 2026 Saraev wrote on X, while onboarding another client, "Could be huge! $2M ARR soon." That is a projection, not revenue, and nothing published since confirms it.</li>
+      <li>Exact customer and seat counts, and churn — our ~330 seats is an estimate from the price, not a reported figure.</li>
+      <li>How much of the million the largest deal is today, and what happens to ARR if one team churns.</li>
+      <li>The cost of running live AI guidance on every call — gross margin is unknowable from outside.</li>
+      <li>Whether the demo-led pricing on the live site means the $250 seat price still holds, or has already moved again.</li>
+    </ul>
+
+    <h2>Sources</h2>
+    <p class="td-sources">
+      Nick Saraev, own YouTube channel, "How I built a $1M ARR SaaS with Claude Code" (May 20, 2026) — <a href="https://www.youtube.com/watch?v=K65vd9EYbDU" target="_blank" rel="noopener">youtube.com</a><br>
+      Shipped &amp; Paid, "Clairvo dialer: Nick Saraev's AI power dialer at $1M ARR" (added Oct 17, 2026; checked Oct 24, 2026) — <a href="https://shippedandpaid.com/cases/clairvo-ai-power-dialer-1m-arr-claude-code/" target="_blank" rel="noopener">shippedandpaid.com</a><br>
+      Clairvo homepage — <a href="https://clairvo.io" target="_blank" rel="noopener">clairvo.io</a> (checked Dec 1, 2026; pricing, 13M+ calls, 85% pickup claim)<br>
+      MilestoneWins listing: <a href="/launches/clairvo/">milestonewins.com/launches/clairvo/</a> ($1M ARR, founder Nick Saraev)<br>
+      MilestoneWins story: <a href="/stories/clairvo-story/">milestonewins.com/stories/clairvo-story/</a> (Nov 23, 2026)
+    </p>
+  </div>
+  <div class="seo-cta">
+    <h2>More teardowns</h2>
+    <p>About one a day — each one sourced, each one asking whether you could build it.</p>
+    <a class="btn" href="/teardowns/">Browse all teardowns →</a>
+    <a class="btn ghost" href="/launches/clairvo/">See Clairvo on MilestoneWins →</a>
+  </div>
+</main>
+<footer style="text-align:center;padding:2rem 1rem;color:var(--text-secondary);font-size:.85rem;">
+  <span>© 2026 MilestoneWins</span>
+</footer>
+</body>
+</html>
