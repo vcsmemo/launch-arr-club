@@ -1,0 +1,74 @@
+{
+ "dek": "Closed models refuse to show their failure modes. Shannon AI sells the models that don\u2019t \u2014 distilled, uncensored, gated to professionals \u2014 and 790 subscriptions pay about $10 a month for them.",
+ "founder": "Felix Devon",
+ "headline": "How Shannon AI makes $8.2K MRR selling uncensored models to the people paid to break them",
+ "key_numbers": [
+  {
+   "label": "MRR (1 Dec 2026)",
+   "value": "$8,200"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$10,800"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$45,900"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "790"
+  },
+  {
+   "label": "MRR growth, 3 Nov to 1 Dec",
+   "value": "+15%"
+  }
+ ],
+ "meta_description": "Shannon AI makes $8.2K MRR. Felix Devon\u2019s API sells uncensored models to red teams and security professionals \u2014 $45.9K all-time, from under $200 a month in January.",
+ "playbook": [
+  {
+   "title": "Sell to the people paid to break things",
+   "detail": "Security researchers, red teams and AI product teams need models that show failure modes instead of refusing to. Closed models will not do it, and safety-trained models refuse to demonstrate risks. Shannon AI sells exactly that gap: a controlled, sandboxed environment for adversarial testing, with audit-ready documentation attached."
+  },
+  {
+   "title": "Distill, don\u2019t train from scratch",
+   "detail": "The founder describes distilling large Claude and GPT datasets onto uncensored open models, served on the company\u2019s own GPU cluster. Shannon 3.1 runs a loop natively \u2014 think, draft, review, rewrite \u2014 that the company credits for its speed. The product is the distillation and the serving, not a foundation model."
+  },
+  {
+   "title": "Price by the token, not the seat",
+   "detail": "About $3.35 per 1M tokens, usage-based, with 790 subscriptions averaging about $10 a month each. The customer is not buying a seat \u2014 they are buying tokens for a test run. Low per-customer revenue is the shape of the business, and the volume is the point."
+  },
+  {
+   "title": "Say the risk out loud",
+   "detail": "Uncensored, jailbreak-oriented positioning carries legal and platform risk, and open-source weights keep undercutting paid APIs. The case page flags both, and this page repeats them: a red-team tool that hides its own risk profile would be a worse product, not a better story."
+  }
+ ],
+ "product_name": "Shannon AI",
+ "product_slug": "shannon-ai",
+ "published": "2026-12-02",
+ "revenue": "$8.2K MRR",
+ "revenue_label": "MRR (1 Dec 2026)",
+ "sections": [
+  {
+   "heading": "The niche is the moat\u2019s edge",
+   "body_html": "<p>You cannot secure what you cannot test. That is Shannon AI\u2019s whole argument, stated on its own site: closed models will not show their failure modes, and safety-trained models refuse to demonstrate risks. Security researchers use its models to find vulnerabilities before bad actors do \u2014 jailbreaks, prompt injections and policy bypasses, simulated in a controlled, sandboxed environment, with findings mapped to NIST AI RMF, ISO/IEC 23894 and SOC 2 controls for audit-ready documentation.</p><p>The product is API access to uncensored, red-team-oriented language models for security professionals, red teams and AI product teams. The catalogue mixes its own models \u2014 Shannon V1 and V1.5 Balanced and Deep, built on Mixtral 8x7B and 8x22B and tuned on GPT-5 Pro answer datasets \u2014 with hosted frontier models from DeepSeek, Kimi, GLM, MiniMax and others, priced per million tokens. Its DarkEval benchmark claims 96% exploit coverage. The current flagship, Shannon 3.1, is presented as a general uncensored frontier AI that thinks, drafts, reviews its own answer and rewrites it before the user sees it, running natively on the company\u2019s own GPU cluster.</p>"
+  },
+  {
+   "heading": "Distilled, not built from scratch",
+   "body_html": "<p>The founder describes distilling large Claude and GPT datasets onto uncensored open models. That sentence is the business: no foundation model is trained here, and none needs to be. The work is the distillation, the serving stack and the test harness around it \u2014 a proprietary GPU inference stack designed by Felix Devon, who spent eight years as a hardware engineer in North Carolina before co-founding the company, and who leads all model training.</p><p>Devon is co-founder and CTO; Axel Minh is co-founder and CFO, leading finance, operations and strategic growth. The company, SHANNON LAB LLC, was founded in the United States in December 2025. The site\u2019s own framing is careful in one respect and blunt in another: testing is gated to verified professionals and continuously audited, but the product is also, by design, uncensored \u2014 zero refusal layers, in its own words. Both halves are on the record here, because both halves are the product.</p>"
+  },
+  {
+   "heading": "Ten dollars a customer",
+   "body_html": "<p>With $8,200 a month from 790 subscriptions, the average customer pays about $10 a month. Pricing is usage-based, about $3.35 per 1M tokens as listed by the founder, and the model list on the site shows per-token prices from $0.50 to $19.12 per million out. This is a volume business at a low price point: roughly a thousand paying customers at about $10 each, by the listicle\u2019s own calculation from the November figures.</p><p>The growth curve is steady rather than steep. Monthly revenue was under $200 in January 2026, then $1,600 in April, $7,800 in July, $5,500 in September and $9,700 in October. Monthly recurring revenue went $7,100 on 3 November from 680 subscriptions, $7,300 on 4 November, $7,800 on 9 November, $8,200 on 20 November, $8,400 on 23 November and $8,200 on 1 December from 790. The last 30 days brought in $10,800; all-time revenue is $45,900. It is a small business growing a few hundred dollars a month, not a rocket \u2014 and the listing is honest about that in its own way: it has been listed for sale at $21,000 since November.</p>"
+  },
+  {
+   "heading": "For sale, and why it matters",
+   "body_html": "<p>A business listed for sale at $21,000 is a different story than a business being built. The asking price has been public since 3 November 2026, and the listing does not say why the founders are selling. It would be wrong to read a motive into it \u2014 founders sell small businesses for ordinary reasons, including wanting to build the next one \u2014 but it is also wrong to leave it out. A buyer of this directory entry is buying a snapshot: $8,200 a month, 790 subscriptions, a catalogue of distilled models, and a for-sale sign.</p><p>The same honesty applies to two labels on the listing. Y Combinator-backed and open source are both founder-provided claims, and the case page notes they are not independently verified. This page does not repeat them as fact. What is verified is the revenue, the subscription count and the shape of the curve \u2014 and what is documented is the product itself, which anyone can open and read.</p>"
+  },
+  {
+   "heading": "The numbers, and what they are not",
+   "body_html": "<p>The revenue is payment-verified and dated: the figures come from a Stripe-connected account, read at the start of November and again on 1 December, with the monthly totals, the subscription count and the last-30-days cash all on the record. All-time revenue is $45,900. Annualising the $8,200 MRR gives about $98,000 \u2014 a run rate, not a promise.</p><p>What is not verified is the margin: the 80% profit margin on the listing is founder-entered, not checked against costs. The risk is stated on the case page and repeated here: uncensored, jailbreak-oriented positioning carries legal and platform risk, and open-source weights keep undercutting paid APIs. The lesson is narrow: find the professionals who are paid to break things, give them the tool the closed models refuse to be, price it by the token \u2014 and say the risk out loud, because your buyers already know it.</p>"
+  }
+ ],
+ "slug": "shannon-ai-story"
+}
