@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How PlugKit Makes Money — MilestoneWins</title>
+<meta name="description" content="PlugKit sells the AI you already pay for as your social media team — the plumbing between your ChatGPT or Claude subscription and your accounts — and it found its buyers through Google search, paid UGC creators, and the founder's public daily log. $14,328 MRR, payment-verified Dec 4, 2026.">
+<link rel="canonical" href="https://milestonewins.com/teardowns/plugkit/">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=20261020d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How PlugKit Makes Money", "description": "PlugKit sells the AI you already pay for as your social media team — the plumbing between your ChatGPT or Claude subscription and your accounts — and it found its buyers through Google search, paid UGC creators, and the founder's public daily log.", "author": {"@type": "Organization", "name": "MilestoneWins"}, "publisher": {"@type": "Organization", "name": "MilestoneWins"}, "datePublished": "2026-12-04", "about": {"@type": "Organization", "name": "PlugKit"}}</script>
+<style>
+.story-hero{background:linear-gradient(135deg,#0b1c32 0%,#0d2b3e 60%,#0d4a42 100%);color:#fff;border-radius:20px;padding:3rem 2.5rem;margin:0 0 2rem;position:relative;overflow:hidden}
+.story-hero::after{content:'';position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.35),transparent 70%)}
+.story-kicker{display:inline-block;background:rgba(13,148,136,.25);border:1px solid rgba(13,148,136,.6);color:#5eead4;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.2rem}
+.story-hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.02em}
+.story-hero .lede{font-size:1.08rem;line-height:1.7;color:#cbd5e1;max-width:640px;margin:0 0 1.4rem}
+.story-byline{font-size:.9rem;color:#94a3b8}
+.story-byline a{color:#5eead4}
+.story-page .crumbs{margin-bottom:1.2rem}
+.ms-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:0 0 2.5rem}
+.ms-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.2rem 1rem;text-align:center;transition:transform .15s,box-shadow .15s}
+.ms-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ms-stat b{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);letter-spacing:-.02em}
+.ms-stat span{font-size:.82rem;color:var(--text-secondary)}
+.story-body{max-width:720px}
+.story-body p{line-height:1.85;margin:0 0 1.3rem;color:#1e293b}
+.story-body ul{line-height:1.85;margin:0 0 1.3rem;color:#1e293b;padding-left:1.3rem}
+.story-page h2{font-size:1.35rem;margin:2.6rem 0 1.1rem;letter-spacing:-.01em;position:relative;padding-left:0}
+.story-page h2::before{content:'';display:inline-block;width:8px;height:22px;background:var(--accent);border-radius:4px;margin-right:.7rem;vertical-align:-3px}
+.story-body > p:first-of-type::first-letter{font-size:3.2em;font-weight:800;color:var(--accent);float:left;line-height:.9;margin:.08em .12em 0 0}
+.td-table{width:100%;border-collapse:collapse;margin:0 0 1.3rem;font-size:.92rem}
+.td-table th,.td-table td{border:1px solid var(--border);padding:.6rem .8rem;text-align:left;line-height:1.55}
+.td-table th{background:#f8fafc}
+.td-note{background:#f8fafc;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:1.1rem 1.3rem;line-height:1.65;margin:0 0 1.3rem}
+.td-sources{font-size:.88rem;color:var(--text-secondary);line-height:1.8}
+.td-sources a{color:var(--accent)}
+.seo-cta{background:linear-gradient(135deg,#0b1c32,#0d4a42);border-radius:20px;padding:2.5rem 2rem;text-align:center;margin-top:3rem}
+.seo-cta .btn{background:#fff;color:#0b1c32}
+.seo-cta .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.seo-cta h2{color:#fff;margin:0 0 .8rem}
+.seo-cta h2::before{display:none}
+.seo-cta p{color:#cbd5e1;margin:0 0 1.5rem}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">Milestone<span>Wins</span></a>
+    <div class="nav-links"><a href="/#launches">Launches</a><a href="/milestones/">Milestones</a><a href="/stories/">Stories</a><a href="/teardowns/">Teardowns</a><a href="/submit.html" class="nav-cta">Submit</a></div>
+    <div class="nav-auth" id="authSlot"></div>
+  </nav>
+</header>
+<main class="seo-page story-page">
+  <nav class="crumbs"><a href="/">milestonewins.com</a> <span>&rsaquo;</span> <a href="/teardowns/">Teardowns</a> <span>&rsaquo;</span> <strong>plugkit</strong></nav>
+  <div class="story-hero">
+    <span class="story-kicker">🔍 Teardown</span>
+    <h1>How PlugKit Makes Money</h1>
+    <p class="lede">PlugKit sells the AI you already pay for as your social media team — the plumbing between your ChatGPT or Claude subscription and your accounts — and it found its buyers through Google search, paid UGC creators, and the founder's public daily log, not through ads, which the founder says he hasn't cracked yet.</p>
+    <div class="story-byline">MilestoneWins · 2026-12-04 · <a href="/launches/plugkit/">PlugKit on MilestoneWins →</a> · <a href="https://plugkit.co" target="_blank" rel="noopener">Visit plugkit.co →</a></div>
+  </div>
+  <div class="ms-stats">
+    <div class="ms-stat"><b>$14,328 MRR</b><span>Payment-verified, Dec 4, 2026 — 272 subscriptions</span></div>
+    <div class="ms-stat"><b>+150%</b><span>MRR in 30 days — $3,000 on Oct 22 to $14,328 on Dec 4</span></div>
+    <div class="ms-stat"><b>~$53 / sub</b><span>272 subscriptions at $14,328 MRR (our calc.)</span></div>
+    <div class="ms-stat"><b>1 in 3</b><span>Trials convert to paid — card at trial start, 2.5x more paying customers</span></div>
+  </div>
+  <div class="story-body">
+    <h2>1. What problem does it solve?</h2>
+    <p>Posting consistently is the job every creator knows they should do and almost nobody does. A reel has to be cut and captioned, published to five networks at the right hour, and every comment answered — ideally with a DM to the people who asked for the link. Doing it by hand is an hour a day. Hiring someone is a salary. Scheduling tools automate the posting but not the editing, the replying, or the judgment calls.</p>
+    <p>PlugKit's answer is to stop building another dashboard. It connects Instagram, TikTok, YouTube, Facebook, X, and LinkedIn to the AI assistant the customer already pays for — ChatGPT, Claude, Gemini, Grok, Cursor, and others — through an MCP connector. You type one sentence to your AI — "Edit my video, post it everywhere Thursday at 6 PM and send the guide to everyone who comments GUIDE" — and it cuts and captions the reel, schedules it, and DMs every commenter who used the keyword. There is no new tool to learn, because the tool is the chat window the customer already lives in. Reels are edited for free inside Claude Code; the AI itself is covered by the customer's own subscription.</p>
+    <p>The problem is old (creators have bought scheduling tools for a decade). The new part is that the assistant is now good enough to do the work, and the customer is already paying for it — PlugKit just wires it to the accounts.</p>
+
+    <h2>2. Who pays, how much, and in what scenario?</h2>
+    <p><b>The buyer:</b> a creator, a brand, or an agency managing several accounts — anyone whose growth depends on posting every day and answering every comment, but who can't justify a full-time social media hire.</p>
+    <p><b>The pricing (from PlugKit's own pricing page, checked Dec 4, 2026):</b></p>
+    <table class="td-table">
+      <tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+      <tr><td>Creator</td><td>$49/mo ($490/yr)</td><td>5 connected accounts</td></tr>
+      <tr><td>Pro</td><td>$97/mo ($970/yr)</td><td>30 connected accounts, then $3 per extra account ($1.50 beyond 100)</td></tr>
+    </table>
+    <p>Both plans include the same core: your AI posts everywhere, answers DMs and comments, and analytics for all your networks. The trial is 7 days, and — the detail that matters most to this business — it asks for the card at the start.</p>
+    <p>Two pricing facts make the model work. First, PlugKit charges for the plumbing, not the intelligence: "Works with your ChatGPT or Claude subscription, nothing extra to pay for the AI." That keeps its own costs low and the pitch simple. Second, the only pass-through cost is X's API: PlugKit passes it on at cost with no markup ($0.015 per post, for example). Every other network is included.</p>
+    <p><b>The scenario that makes someone pay:</b> the first week the posting actually happens every day without the creator touching it. One customer, Virage Prépa, says its leads grew 5x in 20 days using the automations — and dropped its ManyChat subscription on the side. Another cites automatic DMs after every comment; a third says the MCP connection is the whole point: "I run everything simply through Claude."</p>
+    <p class="td-note"><b>Sanity check (our estimate, not a reported figure):</b> $14,328 MRR ÷ 272 subscriptions ≈ $53 per subscription a month. That fits most customers sitting on the $49 Creator plan, with a minority on Pro or annual billing. The business is overwhelmingly the $49 plan.</p>
+    <p>One distinction matters: MRR is not cash, but here the two nearly agree. Last-30-days cash was $15,175 against $14,328 of MRR — cash runs slightly ahead, mostly annual prepayments landing early. All-time revenue is $21,540. Monthly cash totals tell the same story: $630 in September, $4,900 in October, $14,100 in November. We count the MRR as the business and the small gap as timing, not recurring revenue.</p>
+
+    <h2>3. How did it find these people?</h2>
+    <p>Through search, paid creators, and a founder who posts the numbers every day — and, by his own admission, not through ads.</p>
+    <p>Founder Antoine Blanco spent four years selling online coaching and courses before switching to AI in August 2026. He went looking for five beta testers; the first sale came on September 7. On November 17 he started a public daily log — "$0 to $100K MRR" — posting MRR, new customers, churn, ad spend, the decisions and the mistakes, every day. The first checkpoint, $10,000 MRR by November 30, was passed on November 20, ten days early, on day 75.</p>
+    <p>The trial-source breakdown he published for the seven days to November 20 is unusually honest, and it is the whole acquisition story in one table (founder-reported, not verified): of 150 people who started a card-on-file trial, 61 came from search (55 of them from Google), 36 had no traceable source, 23 came from paid UGC creators, 20 from his own content, and 10 from Meta ads.</p>
+    <p>Three things stand out. First, Google search is the biggest named channel — people are already searching for a way to let AI run their social media, and PlugKit is there to be found. Second, the UGC creators — paid per video, with affiliate and view bonuses, a program started in October — are the second-biggest named channel. Third, Meta ads are the weak spot: €3,800 spent since September for 14 customers, about €269 per customer. "La pub, honnêtement, je n'arrive pas encore à la craquer" — honestly, I haven't cracked ads yet. A founder who publishes his failing channel next to his working ones is the reason the log itself works as marketing.</p>
+    <p>The growth curve bends exactly when the log starts. MRR was $3,000 on October 22, $6,497 on November 12, $7,262 on November 17 from 150 subscriptions, $10,103 on November 20 — and then $10,000, $10,200, $10,700, $11,100, $11,800, $12,300, $13,000, $13,400, $13,400, $13,800, $13,900, $14,100, $14,500 across the thirteen daily snapshots to December 3, and $14,328 on December 4. MRR is up 150% in 30 days. The log didn't just document the growth; the daily posting is plausibly part of what caused it — 20 of those 150 trials came from his own content, and the log is the content.</p>
+    <p>The single highest-leverage change, though, was not a channel at all. Asking for the card at the start of the free trial multiplied paying customers 2.5x, and 1 in 3 trials now converts to paid. That one decision is worth more than any ad account: it turned the same trial volume into two and a half times the customers.</p>
+
+    <h2>4. Why does it work?</h2>
+    <p>PlugKit's wedge is not the AI — the models belong to OpenAI and Anthropic, and the customer already pays for them. The wedge is <b>being the missing wire between the AI people already trust and the accounts they already post to, priced as a flat subscription while the expensive part (the AI) is someone else's bill</b>. A creator doesn't have to learn a new dashboard, hire an editor, or pay per video: one sentence to the assistant they already use does the work, and $49 is trivially justifiable against a single lead that becomes a client. The card-at-trial-start conversion engine then turns that cheap trial into a paying habit before the buyer has time to reconsider — and the founder's public log turns every milestone into the next batch of trials.</p>
+
+    <h2>5. Could you build it?</h2>
+    <p><b>The product, yes. The business, not by copying the product.</b></p>
+    <p><b>Replicable:</b> the shape — an MCP server plus social connectors that lets an LLM edit, publish, reply, and report — can be assembled from existing APIs (Instagram, TikTok, YouTube, Meta, X) by a small team. The protocol is open, the models are rented, and the connectors are documented. The ad-accounts addition (Meta, Google, and ChatGPT Ads live since November 20, TikTok in testing, every campaign created paused until the customer approves it) is the same shape extended one step further.</p>
+    <p><b>Not replicable by cloning:</b> the search position and the log. Ranking on Google for the exact query a buyer types takes months of compounding, and 75 days of public numbers — including the failures — is a trust asset a new entrant cannot fast-forward. The UGC creator relationships, paid per video with bonuses, are likewise a network that has to be built one creator at a time.</p>
+    <p><b>The opening it leaves:</b> the ad side. PlugKit's own founder says ads aren't cracked — €269 per customer from Meta against a $49 plan is a losing channel. A competitor that makes Meta ads work for this buyer, or that bundles the creative (the UGC videos) with the tool, has a clean story for the creators who arrive from search and stall at the trial. The other opening is retention: at 3% monthly churn (October, founder-reported) and a $49 price, the business is a volume game, and whoever keeps the second month has the advantage.</p>
+
+    <h2>The numbers</h2>
+    <table class="td-table">
+      <tr><th>MRR</th><td>$14,328 (payment-verified, Dec 4, 2026); $14,500 on Dec 3; $10,103 on Nov 20; $7,262 on Nov 17; $6,497 on Nov 12; $3,000 on Oct 22</td></tr>
+      <tr><th>MRR growth</th><td>+150% in 30 days; $3,000 → $14,328 in 43 days (Oct 22 → Dec 4)</td></tr>
+      <tr><th>Subscriptions</th><td>272 (Dec 4, 2026); ~$53 revenue per subscription a month (our calc.)</td></tr>
+      <tr><th>Last 30 days (cash)</th><td>$15,175 (Dec 4, 2026) — cash collected, not MRR; includes annual prepayments</td></tr>
+      <tr><th>All-time revenue</th><td>$21,540 (Dec 4, 2026)</td></tr>
+      <tr><th>Monthly revenue (cash)</th><td>Sep 2026: $630 · Oct 2026: $4,900 · Nov 2026: $14,100</td></tr>
+      <tr><th>Trial conversion</th><td>1 in 3 trials pays; card at trial start = 2.5x more paying customers (founder-reported)</td></tr>
+      <tr><th>Churn</th><td>3% (Oct 2026, founder-reported)</td></tr>
+      <tr><th>Acquisition</th><td>Search 61 / untraceable 36 / paid UGC 23 / founder content 20 / Meta ads 10, of 150 trials in the 7 days to Nov 20 (founder-reported)</td></tr>
+      <tr><th>Meta ads</th><td>€3,800 spent since Sep 2026 for 14 customers, ~€269 per customer (founder-reported)</td></tr>
+      <tr><th>Price</th><td>Creator $49/mo, Pro $97/mo; 7-day free trial, card at trial start</td></tr>
+      <tr><th>Founded</th><td>Aug 2026; first sale Sep 7, 2026; founder Antoine Blanco (ex-online coaching)</td></tr>
+    </table>
+
+    <h2>What we don't know</h2>
+    <ul>
+      <li>Profit margin — revenue is payment-verified; costs (UGC creator payouts, API pass-throughs, infrastructure) are not disclosed, so real margin is unknowable from outside.</li>
+      <li>Whether the 150%-in-30-days pace holds or was a launch-log spike — MRR added about $4,200 in the 14 days to Dec 4, roughly $300 a day, steady rather than slowing, but three months is a short history.</li>
+      <li>Retention beyond the first months — churn was 3% in October, but no cohort has had time to prove it stays, and the $49 plan is easy to cancel.</li>
+      <li>How much of the MRR is Creator vs. Pro vs. annual plans — the ~$53 per subscription is our estimate, not a reported split.</li>
+      <li>Whether Google search keeps compounding or saturates — 55 of 61 search trials came from Google, and no search volume or ranking data is public.</li>
+      <li>How the ad-accounts feature (added Nov 20) performs — campaigns are created paused until approved, and no revenue from it is disclosed yet.</li>
+    </ul>
+
+    <h2>Sources</h2>
+    <p class="td-sources">
+      The AI Receipts, "PlugKit: $14.5k MRR. How They Built It" (payment-verified, last verified Dec 3, 2026) — <a href="https://theaireceipts.com/case-studies/plugkit/" target="_blank" rel="noopener">theaireceipts.com</a><br>
+      Antoine Blanco on X, "$10,103 MRR. First checkpoint passed, 10 days early" (Day 75, Nov 20, 2026) — <a href="https://x.com/AntoineBlanco99/status/2123810367788708131" target="_blank" rel="noopener">x.com</a><br>
+      Antoine Blanco on X, PlugKit update, $6,497 MRR (Nov 12, 2026, in French) — <a href="https://x.com/AntoineBlanco99/status/2120941057236259012" target="_blank" rel="noopener">x.com</a><br>
+      Antoine Blanco on X, daily log starts, $7,262 MRR (Nov 17, 2026) — <a href="https://x.com/AntoineBlanco99/status/2122604898650894785" target="_blank" rel="noopener">x.com</a><br>
+      Antoine Blanco on X, $3k MRR, churn 3% (Oct 22, 2026) — <a href="https://x.com/AntoineBlanco99/status/2113350084846895208" target="_blank" rel="noopener">x.com</a><br>
+      PlugKit homepage and pricing — <a href="https://plugkit.co" target="_blank" rel="noopener">plugkit.co</a> (checked Dec 4, 2026; Creator $49, Pro $97, 7-day trial, X API pass-through at cost)<br>
+      MilestoneWins listing: <a href="/launches/plugkit/">milestonewins.com/launches/plugkit/</a> ($14,328 MRR, founder Antoine Blanco)<br>
+      MilestoneWins story: <a href="/stories/plugkit-story/">milestonewins.com/stories/plugkit-story/</a> (Dec 4, 2026)
+    </p>
+  </div>
+  <div class="seo-cta">
+    <h2>More teardowns</h2>
+    <p>About one a day — each one sourced, each one asking whether you could build it.</p>
+    <a class="btn" href="/teardowns/">Browse all teardowns →</a>
+    <a class="btn ghost" href="/launches/plugkit/">See PlugKit on MilestoneWins →</a>
+  </div>
+</main>
+<footer style="text-align:center;padding:2rem 1rem;color:var(--text-secondary);font-size:.85rem;">
+  <span>© 2026 MilestoneWins</span>
+</footer>
+</body>
+</html>
