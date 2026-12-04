@@ -1,0 +1,74 @@
+{
+ "dek": "One US indie hacker, one Chromium browser, $483 a month. Aera sells the model, not the browser \u2014 and its for-sale sign is priced 162 times revenue.",
+ "founder": "Andrew Rivers",
+ "headline": "How Aera makes $483 MRR selling a browser that manages your ongoing work",
+ "key_numbers": [
+  {
+   "label": "MRR (3 Dec 2026)",
+   "value": "$483"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$300"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$4,557"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "7"
+  },
+  {
+   "label": "Founded",
+   "value": "Dec 2025"
+  }
+ ],
+ "meta_description": "Aera makes $483 MRR. Andrew Rivers turned a Chromium browser into a manager for ongoing work \u2014 $4,557 all-time, payment-verified, with the for-sale price stated plainly.",
+ "playbook": [
+  {
+   "title": "Container free, intelligence paid",
+   "detail": "The browser costs nothing and the model costs money. Free users self-host their own model through Ollama and feel the pain of it; Pro at $20 a month and Ultra at $200 buy hosted frontier models and vision. It is the same split as Cursor: the container is free, the intelligence is the product."
+  },
+  {
+   "title": "Make the first task succeed in 60 seconds",
+   "detail": "The onboarding is one sentence in a sidebar: every day at 9am pull Stripe\u2019s yesterday revenue, MRR and new subs into a Google Sheet. Run it, make it recurring, and the product has proved itself before the trial clock matters. A browser agent that fails its first job never gets a second."
+  },
+  {
+   "title": "Honesty is the go-to-market",
+   "detail": "The security page lists every exfiltration risk and admits there is no SOC 2 and no ISO 27001. The site says, in its own words, that it will not tell you the agent never fails. For a tool that clicks around inside your logged-in accounts, naming the risks before the price builds the trust the product needs to be allowed in."
+  },
+  {
+   "title": "Price the whale tier as a filter",
+   "detail": "Ultra at $200 a month is ten times Pro, and that is the point. One Ultra subscriber is worth about eleven Pro subscribers, and the price screens for the customer who runs always-on reporting and concurrent jobs. When your whole business is seven subscriptions, the tier that filters for the heaviest user matters more than the tier that converts the most."
+  }
+ ],
+ "product_name": "Aera",
+ "product_slug": "aera",
+ "published": "2026-12-04",
+ "revenue": "$483 MRR",
+ "revenue_label": "MRR (3 Dec 2026)",
+ "sections": [
+  {
+   "heading": "The browser is the last moat",
+   "body_html": "<p>The AI automation space is crowded: scheduled tasks in ChatGPT, computer use in Claude, headless clouds like BrowserBase, script farms in Puppeteer. Aera, launched in December 2025, picked the dumbest and smartest path, in the words of the deep dive that covered it in August 2026: no headless cloud, no plugin, just a Chromium browser that works on a schedule. Describe a recurring job in plain English and Aera runs it in your own signed-in browser: reading pages, pulling numbers, filling forms, reporting what changed. Wake up to finished work.</p><p>The moat is the signed-in session. A headless browser is a fingerprint that sites learn to block; your real Chromium profile, with your passwords and logins already in it, is not. There is zero migration cost because there is nothing to migrate: Shopify, Gmail, your booking system, the supplier portal with the terrible login are all open already. The trade-off is stated on the site rather than hidden: the agent re-reads page semantics on every run instead of replaying recorded selectors, which survives redesigns but is non-deterministic, and the site says it will not tell you it never fails.</p>"
+  },
+  {
+   "heading": "From browser that executes to manager that delegates",
+   "body_html": "<p>The product has moved its framing since launch. The August deep dive called it a browser that executes. The site today calls it a manager for your ongoing work, and the Product Hunt re-launch on 3 December 2026 pitches it the same way: a team of agents, built for you, that get real work done. You tell Aera what needs doing, it asks a few questions, works out who the job needs and puts each one on a schedule, and you read the whole plan before it starts.</p><p>The demo on the homepage is a one-person bike shop: orders, customer emails, Instagram, the books, and a plan to start selling wholesale. Aera splits that into five teams, Orders and Shipping daily at 9am, Customer Support twice a day, Social and Newsletter at noon, Books at 6am, Wholesale on Tuesdays. Nothing about the underlying machine changed. What changed is the pitch: from a tool that clicks for you to a manager you hand work to. For a solo operator drowning in recurring jobs, the manager framing names the job to be done more precisely than the browser framing ever did.</p>"
+  },
+  {
+   "heading": "Sell the model, not the browser",
+   "body_html": "<p>The pricing is a three-rung ladder, and the ladder is the business model. Free costs nothing but forces you to self-host your own model through Ollama, which is a deliberate upgrade filter: you feel the local-model pain and pay to make it stop. Pro at $20 a month buys hosted frontier models, vision and subagents plus MCP; Ultra at $200 buys eleven times the limits and long, concurrent runs. Annual pricing is $220 and $2,200, about one month free.</p><p>The arithmetic at the August snapshot shows why the whale tier matters. Nine subscriptions produced $343 MRR, about $38 each, and the split was roughly eight Pro subscribers at $20 and one Ultra at $200: the single whale was worth more than half the revenue. All-Pro would have been $180 a month. Conversion is the bottleneck the deep dive names plainly: about 1,700 users and nine paying, roughly 0.5%. At 2% conversion the same user base would be $1,360 MRR. The fix it suggests is to narrow what the free tier can see, so the upgrade has a reason.</p>"
+  },
+  {
+   "heading": "Local-first, but honest about inference",
+   "body_html": "<p>Aera\u2019s design principles read like a list of things its competitors hide. Your data stays local: history, chats, tasks and sign-ins live in local SQLite on your machine. Inference does not, unless you self-host: paid inference goes through OpenRouter to Anthropic, OpenAI or Google, and the free tier goes to your own Ollama. The security page lists every exfiltration and admits there is no SOC 2 and no ISO 27001, which the deep dive calls engineering honesty as go-to-market.</p><p>Two more principles are load-bearing. Scheduling is first-class: describe, schedule, history, notify, with fail-fast step-by-step logs you read instead of stack traces. And there is intentionally no autonomous checkout: the agent will not spend your money. The dependable jobs are reading, watching for changes, pulling numbers, triaging an inbox and filling ordinary forms on a schedule. The deep dive is blunt about what is not dependable: rich-text and code editors, where the agent damaged content in testing, and long cross-site chains. One scoped routine beats a long chain.</p>"
+  },
+  {
+   "heading": "The numbers, and the for-sale sign",
+   "body_html": "<p>The revenue is payment-verified and dated: the figures come from a Stripe-connected public listing, read on 26 August and again in November and on 3 December 2026, with the monthly totals, the subscription count and the last-30-days cash all on the record. Monthly recurring revenue was $343 on 26 August 2026, $463 in November and $483 on 3 December, from 7 active subscriptions. The last 30 days brought in $300 and all-time revenue is $4,557. The listing says the business is growing 7% month over month. Annualising the $483 MRR gives about $5,800, a run rate, not a promise.</p><p>Then there is the for-sale sign, which this page states plainly because the listing does. Aera is listed for sale at $939,000, about 162 times annualised revenue, and the founder\u2019s own note on the listing says he only learned after listing that the asking price was capped by annualised revenue. The deep dive, reading an earlier $15 million ask, called it emotional rather than a valuation, a not-for-sale signal. The honest read is a tiny, growing, solo business whose founder is testing the market at a price nobody will pay. What is not verified is the 25% profit margin on the listing, which is founder-entered. What is verified is the money, the subscription count and the shape of the curve: $343 to $463 to $483, one Chromium browser, one scheduler, three tiers.</p>"
+  }
+ ],
+ "slug": "aera-story"
+}
