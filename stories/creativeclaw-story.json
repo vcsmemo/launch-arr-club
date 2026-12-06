@@ -1,0 +1,75 @@
+{
+ "dek": "One MCP connection, 48 tools, $420,000 in eight months. Itay Dressler sells generation where the work already happens \u2014 and most of the money is credits, not subscriptions.",
+ "founder": "Itay Dressler",
+ "founder_x": "itaydressler",
+ "headline": "How CreativeClaw makes $14,000 MRR selling credits inside ChatGPT",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "$14,000"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$184,244"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$420,000"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "250"
+  },
+  {
+   "label": "Founded",
+   "value": "Apr 2026"
+  }
+ ],
+ "meta_description": "CreativeClaw makes $14,000 MRR. Itay Dressler\u2019s creative studio inside Claude and ChatGPT \u2014 $420K all-time, mostly credit top-ups, Polar-verified.",
+ "playbook": [
+  {
+   "title": "Sell where the work happens",
+   "detail": "The customer never opens your app. Live inside the assistant they already pay for, and let the plugin directory do the distribution."
+  },
+  {
+   "title": "Take the money first",
+   "detail": "Prepaid credits mean the customer pays before you owe the provider anything. The business holds the cash before it holds the cost."
+  },
+  {
+   "title": "Ship the model the day it lands",
+   "detail": "New models within about a day of release, each with a demonstration. In a market where the models are the news, speed is the feature."
+  },
+  {
+   "title": "Write your site for the machines",
+   "detail": "287 pages, an llms.txt file, pricing in markdown. The readers that matter are AI assistants deciding which tool to call."
+  }
+ ],
+ "product_name": "CreativeClaw",
+ "product_slug": "creativeclaw",
+ "published": "2026-12-06",
+ "revenue": "$14,000 MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "Sold where the work happens",
+   "body_html": "<p>CreativeClaw has no application you open. It is a remote MCP server \u2014 the Model Context Protocol is Anthropic\u2019s open standard for connecting an AI assistant to outside programs \u2014 and the customer only adds one address or installs one plugin in Claude or ChatGPT. The server lists 48 tools, and the assistant reads the list and decides during a conversation when to call one: generate_image, generate_video, and the rest. You ask in plain language; the skills pick the model, generate several variants, compare them and keep a saved brand kit or character consistent.</p><p>The customer never opens a CreativeClaw application because there is not one to open, and that is the distribution. The signup form asks where the person heard of the product and lists Claude and ChatGPT first. The founder\u2019s X account had 414 followers when he announced the product on 13 April 2026, and the launch post got 315 views \u2014 so the customers did not come from his audience. They came from the plugin directories, where people who already use the assistants find the tool inside the tool they already pay for.</p>"
+  },
+  {
+   "heading": "September came out of nowhere",
+   "body_html": "<p>The monthly revenue reads like a flat line that forgot to stay flat. Dressler made the first commit on 30 March 2026 and announced the product on X on 13 April, writing that he works on it full time as a solo bootstrapped builder. The payment records, read from Polar through a verified API connection, show $30 in April, $365 in May, $1,715 in June, $2,735 in July and $5,254 in August. Then September brought $92,894 \u2014 about 18 times August \u2014 and October $111,000. By 5 December 2026 the business showed $14,000 in monthly recurring revenue from 250 active subscriptions, $184,244 collected in the last 30 days and $420,000 all-time.</p><p>What changed in September is not stated in any source read for this story, and the founder has not said. The daily table shows the rise began in the first days of the month, and the company\u2019s posts show a new look on 18 September and availability directly in ChatGPT and Claude on 29 September. The founder wrote on 9 September that the product had crossed 10,000 users, and on 11 September that it ranked first on Unicorne. On 27 September he wrote that people come in, try and pay without a single sales call. The sequence is suggestive and the cause is unproven \u2014 the honest version is that a product that had earned under $5,300 a month for five months suddenly earned a hundred thousand, and nobody outside the business knows which lever moved.</p>"
+  },
+  {
+   "heading": "The credit machine",
+   "body_html": "<p>Understand the money and the headline changes shape. CreativeClaw sells credits, not seats: $10 buys 1,000 credits that never expire, new accounts get 100 free without a card, and every model has a published credit cost \u2014 an image 16 credits, a five-second video 75, a thousand characters of speech 20. The last 30 days brought in $184,244 against $14,000 of MRR, so recurring revenue is about a thirteenth of what the business actually takes in. The rest is one-time credit top-ups, and the MRR figure is the small, stable shadow of a much larger, lumpier cash flow.</p><p>The structure is what makes the business need no capital. Customers pay before they generate, so CreativeClaw holds the money before it owes the model provider anything. One cost point the founder has shared shows the shape of it: speech sells at $0.20 per thousand characters against a provider price of $0.08, about 60% before other costs, for that one model. It is not a margin for the business \u2014 no outside source has measured what CreativeClaw keeps after paying Google, OpenAI, ElevenLabs and the rest \u2014 but it shows why the model works: the customer funds the generation, and the business keeps the spread.</p>"
+  },
+  {
+   "heading": "A one-person assembly line",
+   "body_html": "<p>Dressler builds the way his product is sold: with Claude. He wrote on 6 October 2026 that adding a new model and the English posts now run automatically, and that he still writes the Hebrew posts himself. When a provider releases a model, CreativeClaw adds it within about a day and posts a demonstration \u2014 GPT Image 2.5 on 8 September, ElevenLabs v4 on 29 September, Nano Banana 2.1 on 6 October, Seedance 2.5 on 19 October. The public repository shows 135 commits by 13 October, 52 of them in September, nearly all by the founder.</p><p>The site itself is built for the same audience as the product: machines. The sitemap lists 287 pages \u2014 106 examples with their costs, 57 blog posts, 22 pages about ChatGPT, several of them comparisons with named competitors \u2014 plus an llms.txt file, a pricing file in markdown and a server card, all written for AI assistants to read. It is a storefront designed to be found by the thing it plugs into, and it is maintained by one person in Tel Aviv who previously co-founded theGist, which raised $7 million in 2022 and closed in September 2025, and led engineering at OpenWeb.</p>"
+  },
+  {
+   "heading": "Living in someone else\u2019s store",
+   "body_html": "<p>Everything about CreativeClaw is also its risk, and the history of companies that grew inside a platform owned by someone else is not kind. Meerkat lived on Twitter\u2019s follower graph until Twitter bought Periscope; BranchOut lived inside Facebook until Facebook changed the rules; Viddy sold filters until Instagram added video. CreativeClaw does both things at once: it reaches customers through plugin directories owned by Anthropic and OpenAI, and it sells generations from models owned by Google, OpenAI, ElevenLabs and others, who now publish their own connectors.</p><p>Three things differ, and they are the whole bet. First, MCP is an open standard that several assistants support, so one server is installed in Claude, ChatGPT, Codex, Cursor and others, and no single assistant maker controls all of the distribution. Second, the assistant makers run directories and ask for connectors, so for now the platform owner helps this kind of product rather than killing it. Third, customers pay before they generate and every model has a published price, so the business needs no capital and can change a price when a provider does. None of this protects the margin, which no outside source has measured \u2014 and none of it makes September repeatable on demand. The structure is open to any engineer; the month is not.</p>"
+  }
+ ],
+ "slug": "creativeclaw-story"
+}

@@ -1,0 +1,74 @@
+{
+ "dek": "Nine months from $180 to $23,800 a month. AutoClip does not sell clipping \u2014 it sells the last step, posting everywhere, and TikTok is both the demo and the channel.",
+ "founder": "George",
+ "headline": "How AutoClip makes $23,800 MRR turning long videos into shorts that post themselves",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "$23,800"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$18,300"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$63,200"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "700"
+  },
+  {
+   "label": "Founded",
+   "value": "Feb 2026"
+  }
+ ],
+ "meta_description": "AutoClip makes $23,800 MRR. George\u2019s AI clipper turns long videos into captioned vertical shorts and posts them everywhere \u2014 700 subscribers, $63,200 all-time, payment-verified.",
+ "playbook": [
+  {
+   "title": "Sell the last step",
+   "detail": "Clipping is commoditised; auto-posting to every network is the product. Charge for the hour after the cut, not the cut itself."
+  },
+  {
+   "title": "Let the output be the ad",
+   "detail": "Every clip AutoClip posts demonstrates the tool to exactly the people who make long videos. TikTok is the demo and the channel at once."
+  },
+  {
+   "title": "Charge by workload",
+   "detail": "Credit pricing sorts light users from heavy ones: the heaviest self-select into the $79.99 tier, and the average lands at about $31 a month."
+  },
+  {
+   "title": "Watch the dip, not the peak",
+   "detail": "MRR fell from about $25,400 in late November to $23,800. In a fast ramp, churn is the number that decides what happens next."
+  }
+ ],
+ "product_name": "AutoClip",
+ "product_slug": "autoclip",
+ "published": "2026-12-06",
+ "revenue": "$23,800 MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "The last step is the product",
+   "body_html": "<p>AutoClip does one job, and it is not the job its name suggests. Paste a YouTube, Twitch or Kick link, or upload a file, and it scans the long video with a multimodal model, scores every segment on hook, retention, shareability, trend fit and emotional pull, cuts about ten vertical shorts with face-tracking reframing and word-synced subtitles \u2014 and then, crucially, posts them. TikTok, Reels, Shorts, YouTube, Facebook, LinkedIn and X, on a schedule, without you. Point it at a channel once and every future upload gets clipped and posted without you.</p><p>The clipping itself is the easy part. Transcription, an LLM to score moments, reframing and captions are all off the shelf, and OpusClip, Vizard and Klap sell the same job in a crowded category. What AutoClip adds is the last step, and the last step is the product: a creator\u2019s problem was never cutting a clip, it was the hour after cutting it \u2014 the posting, the captioning, the scheduling across seven networks. AutoClip charges for the hour it gives back, not the clip it cuts.</p>"
+  },
+  {
+   "heading": "TikTok is the demo and the channel",
+   "body_html": "<p>The first customers came from TikTok, and that is not a coincidence. A tool that makes TikTok clips demonstrates itself wherever its customers already are: every clip it posts is an advertisement for the tool that made it, watched by exactly the people who make long videos and hate cutting them. The listing names TikTok as its only marketing channel, and the product\u2019s own output is the funnel.</p><p>Behind the social proof is a quieter engine. AutoClip runs a programmatic-SEO layer of scene pages \u2014 Podcast Clip Maker, Twitch Clip Maker, YouTube to Shorts, comparison pages \u2014 on a domain with a rating of 1 out of 100, and a third-party traffic estimate put the site at about 55,955 monthly visits in October, with search at roughly 55%. The verified figures show 12,000 visitors and 41,700 Google Search impressions in the last 30 days, or about $1.03 of revenue per visitor. The SEO pages do the pulling; TikTok does the demonstrating.</p>"
+  },
+  {
+   "heading": "Nine months, $180 to $23,800",
+   "body_html": "<p>The verified monthly revenue is a clean ramp. Founded on 18 February 2026 in the United States, AutoClip made $180 in March, $760 in April, $900 in May, $3,700 in June \u2014 about four times May \u2014 $7,300 in July, $7,600 in August, $10,100 in September and $12,400 in October, its best month so far. By 5 December 2026 it showed $23,800 in monthly recurring revenue from 700 active subscriptions, $18,300 collected in the last 30 days and $63,200 all-time. More than half of all the money it has ever made arrived in the last three months.</p><p>Read the last month carefully, because it is mixed. MRR rose from $11,100 on 12 November to about $25,400 on 24 November, then fell back to $23,800 by 5 December \u2014 down 12.7% in 30 days even as 30-day cash rose 8.4%. New money is coming in while some subscriptions lapse, which is what churn looks like before it becomes a problem. The next few pulls will show whether October was a peak or a plateau; for now the honest statement is that the business is growing fast and leaking a little at the same time.</p>"
+  },
+  {
+   "heading": "Credit pricing that sorts customers",
+   "body_html": "<p>Pricing is a ladder that sorts customers by workload. Free to start with no card, then Starter at $19.99 a month, Pro at $39.99 and Scale at $79.99, charged by credits \u2014 roughly one credit per minute of source video, with 200 credits on Starter, 500 on Pro and 1,200 on Scale \u2014 so the heaviest users self-select into the top tier. The average subscription works out to about $31 a month, between the Starter and Pro prices, which says the middle of the ladder is where most customers sit.</p><p>The founder-provided numbers around the edges are worth naming as what they are: an 80% profit margin, about 630 users and bootstrapped funding, all stated by the founder and not verified. Video processing costs are the variable nobody outside can see, and at $20 to $80 subscriptions to an AI tool, churn is the silent number a payment listing cannot show. What is verified is the revenue, read from Whop and RevenueCat with API keys and last synced on 5 December 2026.</p>"
+  },
+  {
+   "heading": "The name collision",
+   "body_html": "<p>There is one more thing to get right, because the internet got it wrong the same month. An unrelated open-source project also called AutoClip \u2014 a local-first desktop tool by GitHub user zhouxiaoka \u2014 went viral in November 2026, reaching 17,616 stars and 2,495 forks by the 28th, with its own CLI and MCP server. It is not this business. This listing is the Whop-verified SaaS at autoclip.dev, founded in February 2026, with 700 paying subscriptions and $23,800 in MRR.</p><p>The confusion is a useful warning in itself. In a category where the pieces are off the shelf and the name is generic, the only durable asset is the last step \u2014 the posting \u2014 and the channel that demonstrates it. AutoClip\u2019s next year will be decided by whether it can hold the $25,400 peak it touched in November, fix the leak that pulled it back to $23,800, and keep the output posting itself long enough for TikTok to keep bringing the next 700 subscribers.</p>"
+  }
+ ],
+ "slug": "autoclip-story"
+}
