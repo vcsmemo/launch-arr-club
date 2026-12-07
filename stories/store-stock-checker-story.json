@@ -1,0 +1,70 @@
+{
+ "dek": "Four thousand people paid for a two-second head start. Store Stock Checker turned one iPhone launch into $35,220 MRR in five weeks \u2014 then watched it slide.",
+ "founder": "Bryce",
+ "headline": "How Store Stock Checker makes $29,335 MRR selling a two-second head start on iPhones",
+ "key_numbers": [
+  {
+   "label": "MRR (Nov 27, 2026)",
+   "value": "$29,335"
+  },
+  {
+   "label": "Peak MRR (Nov 24)",
+   "value": "$35,220"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$24,018"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$37,782"
+  },
+  {
+   "label": "Founded",
+   "value": "Oct 2026"
+  }
+ ],
+ "meta_description": "Store Stock Checker makes $29,335 MRR. Bryce\u2019s iPhone stock alerts ping you the moment your exact model is in stock \u2014 4,605 subscribers at the peak, $37.8K all-time, Stripe-verified.",
+ "playbook": [
+  {
+   "title": "Sell the moment, not the monitor",
+   "detail": "Nobody pays to watch inventory. They pay for the two seconds between stock appearing and everyone else noticing. Price the alert, give the checking away free."
+  },
+  {
+   "title": "Ride a launch, don\u2019t chase one",
+   "detail": "The whole business is one product launch. Build the week the phone is announced, not the month after it ships."
+  },
+  {
+   "title": "Keep the stack trivial",
+   "detail": "Rust on Cloudflare, Stripe for billing, costs in the tens of dollars a month. When the margin is 99%, the business is the timing, not the technology."
+  },
+  {
+   "title": "Say when the sync stops",
+   "detail": "The Stripe key expired on 27 November, so $29,335 is the last verified figure, not today\u2019s. A stale number labelled as current would be a lie."
+  }
+ ],
+ "product_name": "Store Stock Checker",
+ "product_slug": "store-stock-checker",
+ "published": "2026-12-07",
+ "revenue": "$29,335 MRR",
+ "revenue_label": "MRR (Nov 27, 2026)",
+ "sections": [
+  {
+   "heading": "The entire product is two seconds",
+   "body_html": "<p>Store Stock Checker does one thing, and the one thing is a time gap. Pick an iPhone model, a colour and a storage size, pick the Apple Stores near you, and it checks pickup inventory every five seconds and sends a web-push or email alert about two seconds after your exact configuration appears in stock. Checking the live feed is free. The alert is what you pay for: Starter $5 a month, Plus $10, Max $20. That is the whole product \u2014 a scheduled fetch plus a diff, as the OPC report puts it, built on Rust and Cloudflare Workers with Stripe for billing.</p><p>The homepage, built around the iPhone Duo launch, counted 125,180 notifications sent across 449 Apple Stores, with alerts arriving about two seconds after stock appears. An independent comparison in November verified the claims against the live site: checks every five seconds, web push and email channels, 43-plus stores on the live feed covering the US and 25 countries, free browsing with alerts from $5 a month. The product does not reserve anything and does not buy anything for you. It tells you, fast, and the rest is your problem.</p>"
+  },
+  {
+   "heading": "Five weeks from zero to $35,220",
+   "body_html": "<p>The verified numbers are a straight line up and then a bend. The revenue listing dates the business to October 2026 \u2014 the founder, Bryce, gives 20 October as the founding date \u2014 and by 9 November it showed $30,421 in monthly recurring revenue from 3,987 subscriptions, with $30,433 collected all-time, so essentially all of its revenue had arrived in its first weeks. By 24 November it showed $35,220 MRR from 4,605 active subscriptions, roughly $36,319 collected all-time, $31,101 in the last 30 days, up 704% on the previous period, with about 14,970 users overall. The average subscription works out to about $7.65 a month, between the $5 Starter and the $10 Plus, which says most subscribers are on the cheapest plan that buys an alert.</p><p>Then the line bent. By 27 November the same listing showed $29,335 MRR from 3,806 subscriptions \u2014 down almost $6,000 in three days, with about 800 subscriptions gone. All-time revenue was $37,782 and the last 30 days $24,018. That is what churn looks like when the product is a launch: the iPhone Duo restocks, the reason to pay fades, and the subscribers leave in the same week they arrived. The OPC report, written on 25 November while the curve was still rising, already named the risk: alert-type apps are seasonal, and the question is whether 4,605 subscribers stay paying once iPhone restocks normalise. Two days later the numbers answered it.</p>"
+  },
+  {
+   "heading": "A sync that stopped on 27 November",
+   "body_html": "<p>There is one more thing to say about the $29,335, because it is not today\u2019s number. The listing carries a warning: \u201cStripe API key expired. Data last updated Nov 27, 2026.\u201d The payment sync stopped that day, so $29,335 is the last verified figure, not the current one, and the MRR today could be higher or lower \u2014 most likely lower, given the direction it was travelling when the sync died. This page headlines the last verified figure and dates it, rather than presenting a stale number as if it were live.</p><p>The staleness is not an accident of the listing. Bryce has put the business up for sale, with the listing quoting him as saying he is \u201cfar too busy to manage this SaaS\u201d. A founder selling a five-week-old business that peaked nine days ago is a founder who built it to sell it, or who built it for one launch and has no second act planned. Either way the buyer inherits the same question the subscribers just answered: what is an iPhone stock alert worth in a month when the iPhone is in stock?</p>"
+  },
+  {
+   "heading": "Why it worked at all",
+   "body_html": "<p>The reason it worked is not the technology, which is trivial \u2014 a cron trigger, a fetch, a diff, a push notification, all inside Cloudflare\u2019s free tier of 100,000 requests a day. The reason is the timing and the price. The iPhone Duo launch created a week in which thousands of people wanted the same phone at the same store, and $5 a month is less than the cost of driving to a store that does not have it. Distribution did the rest: SEO, Reddit, X, email marketing, Product Hunt, press and a referral program, on a domain rating of 7 or 8 out of 100, which means it grew on community chatter and launch press, not backlinks.</p><p>The founder-provided profit margin is 99%, and for once the claim is easy to believe: the infrastructure costs tens of dollars a month against $24,000 of recent cash, and there is one person, bootstrapped, with no team to feed. What the margin does not cover is the cost nobody can see from outside \u2014 the build time, the ad spend, and the question of what Bryce does next, now that the business is for sale and the sync has stopped. The numbers that are verified \u2014 $29,335 MRR on 27 November, 3,806 subscriptions, $37,782 all-time, one founder, five weeks \u2014 describe a utility that found exactly one job, did it for exactly one launch, and proved that a two-second head start is worth $5 a month to 4,600 people. Whether it is worth anything in January is the question the next owner has to answer.</p>"
+  }
+ ],
+ "slug": "store-stock-checker-story"
+}

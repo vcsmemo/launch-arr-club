@@ -1,0 +1,74 @@
+{
+ "dek": "Big MRR, small cash. Speel sells creator-style ads without a creator \u2014 and the gap between its $61,209 MRR and $15,642 of recent cash is the whole story.",
+ "founder": "Yann Dine",
+ "headline": "How Speel makes $61,209 MRR selling AI videos that look like real creators",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "$61,209"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$15,642"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$199,434"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "969"
+  },
+  {
+   "label": "Founded",
+   "value": "Aug 2025"
+  }
+ ],
+ "meta_description": "Speel makes $61,209 MRR. Yann Dine sells AI UGC videos that look like real creators made them \u2014 969 subscribers, $199K all-time, Stripe-verified.",
+ "playbook": [
+  {
+   "title": "Sell the look, not the tool",
+   "detail": "Nobody buys a video generator; they buy a video that looks like a creator made it. The product is the casual phone-shot look, not the model behind it."
+  },
+  {
+   "title": "Let LinkedIn be the sales team",
+   "detail": "More than 5 million views in a year from the founder\u2019s LinkedIn posts. When the product is visual, the feed is the demo."
+  },
+  {
+   "title": "Charge by the output",
+   "detail": "Credits sort heavy users from dabblers: the more videos a brand needs, the higher the tier it lands on, and the average lands near $63 a month."
+  },
+  {
+   "title": "Read MRR and cash together",
+   "detail": "MRR counts subscriptions; cash counts money. When cash is a quarter of MRR, the business is mostly annual plans waiting to renew \u2014 say so, don\u2019t hide it."
+  }
+ ],
+ "product_name": "Speel",
+ "product_slug": "speel",
+ "published": "2026-12-07",
+ "revenue": "$61,209 MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "A creator who never picks up a camera",
+   "body_html": "<p>Speel sells the cheapest thing in advertising that still looks expensive: a video that feels like a real person made it. Give it a product and it generates UGC-style videos and images \u2014 an AI avatar holding the product, a lip-synced talking head, an outfit swap \u2014 the casual, phone-shot look of a customer talking to camera, ready to run as an ad. No creator to brief, no shoot to schedule, no filming at all. The customer is a performance marketer or a brand that needs ten versions of an ad, not one perfect one, and the product is the look, not the model behind it.</p><p>The pricing follows the output. Starter is $49 a month, Growth $109 and Pro $139, charged by credits \u2014 Starter includes 1,200 credits a month, enough for about 55 videos or 270 images \u2014 and new users get 90 credits free to try it. The average subscription works out to about $63 a month, between Starter and Growth, which says most customers are not on the cheapest tier. The company is French, founded in August 2025 by Yann Dine, who also runs PROSP, a LinkedIn outreach AI, and the two businesses share a founder, a playbook and, as it turns out, a problem.</p>"
+  },
+  {
+   "heading": "The two numbers that do not agree",
+   "body_html": "<p>The verified numbers are these. On 6 December 2026, the public revenue listing \u2014 reading Speel\u2019s Stripe account through an API key \u2014 showed $61,209 in monthly recurring revenue from 969 active subscriptions, $15,642 collected in the last 30 days, and $199,434 all-time. The MRR is the headline and the cash is the footnote, and the footnote is the more interesting number: $15,642 is about a quarter of $61,209. MRR counts what subscriptions are worth if they all renew; cash counts what actually arrived. When cash runs that far behind MRR, most of the MRR is sitting on annual plans that have not renewed yet, or cash has slowed while the subscriptions are still counted. The AI Receipts case study says exactly that, and it is the honest way to read the page.</p><p>The public monthly totals make the same point from a different angle. November 2025 brought $99,900 and December 2025 $50,300 \u2014 the launch months, when the product went, by its own listing, \u201cfrom 0 to 1M ARR in 3 months\u201d. Then the public Stripe record shows nothing from January to September 2026, $2,500 in October 2026 and $6,400 in November to 23 November. A business with $61,000 of MRR and $2,500 months in between is a business whose subscriptions and whose cash arrive on different calendars, and the listing gives no reason for the nine quiet months. The AI Founder Atlas, which could not check the \u201c0 to 1M ARR\u201d claim against the Stripe history shown, says so plainly.</p>"
+  },
+  {
+   "heading": "LinkedIn is the sales team",
+   "body_html": "<p>What Dine has said about growth is simpler than the revenue table. The main growth engine has been LinkedIn itself, where the team generated more than 5 million views in a year, according to Starter Story\u2019s researched profile. That fits the product: a tool that makes videos demonstrates itself wherever marketers scroll, and a founder who posts the output every day does not need an ads budget to reach the next buyer. The same playbook runs PROSP, the sister business, which automates LinkedIn outreach with AI personalisation \u2014 the founder sells attention tools with attention.</p><p>It is also a playbook with a ceiling. LinkedIn views are rented reach, and the product\u2019s own site is thin evidence of anything else: no G2 or Capterra presence of note, a Trustpilot sample of roughly 50 to 71 reviews, and a pricing page that contradicts itself \u2014 Pro is $139 a month on the plan card and $179 in the FAQ and on the pricing page, with yearly prices that do not line up either. A buyer reading the site has to check the checkout page before quoting a price, which is not how a $61,000-a-month business should sell itself.</p>"
+  },
+  {
+   "heading": "For sale, at $500,000",
+   "body_html": "<p>Speel is listed for sale at $500,000, about 5.2 times revenue by the listing\u2019s own multiple, first listed in December 2025. That is the detail that changes how the rest reads. A business for sale is a business whose founder would rather sell than keep building it, and for a customer buying an annual plan that raises a plain question about continuity: the credits you buy today depend on a company that may have a different owner tomorrow. The Toolin review makes the same point and advises careful evaluation before committing.</p><p>The other founder-provided number deserves the same treatment. The listing shows a 30% profit margin, which is Dine\u2019s figure, not a verified one, and no outside source has measured what Speel keeps after paying for the models that generate its videos. UGC video is a reselling business in the same way CreativeClaw is: the models belong to someone else, the margin belongs to whoever prices the credits right, and the customer funds the generation before the business owes the provider anything. None of that makes the revenue less real. It makes the profit unproven, which is a different claim.</p>"
+  },
+  {
+   "heading": "What the numbers actually prove",
+   "body_html": "<p>Strip away the claims and what is verified is this: a French solo founder built a tool that turns products into creator-style ads, found 969 people willing to pay $49 to $139 a month for it, collected $199,434 through Stripe, and did it mostly by posting on LinkedIn. The MRR has slipped a little \u2014 $64,958 in November, $62,300 on 2 December, $61,209 on 6 December \u2014 while the cash stayed near $15,000, which says the subscription base is holding but not growing at the moment.</p><p>Whether Speel is a $61,000-a-month business or a $15,000-a-month business depends on which number you trust, and the honest answer is both: the subscriptions exist, and the cash has not arrived yet. A buyer should read the MRR as the promise and the 30-day cash as the present, and a founder should read the same two numbers as the question the next quarter has to answer \u2014 whether the annual plans renew, or whether the MRR was the peak and the cash was the truth all along.</p>"
+  }
+ ],
+ "slug": "speel-story"
+}
