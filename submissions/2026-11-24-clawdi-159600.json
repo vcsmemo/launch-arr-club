@@ -1,0 +1,33 @@
+{
+  "update_for": "",
+  "name": "Clawdi",
+  "url": "https://clawdi.ai",
+  "tagline": "Hosted AI agents in the cloud — run OpenClaw and Hermes always-on, without maintaining a server.",
+  "description": "Clawdi is a managed cloud home for AI agents: deploy an always-on Hermes or OpenClaw agent in minutes, or connect the agents already on your computer, with memories, skills, vaults, and connectors shared across all of them. Cloud agents run in isolated trusted execution environments and can be reached on Telegram, Discord, or WhatsApp — no server to maintain.",
+  "categories": [
+    "AI Agents"
+  ],
+  "founder": "Marvin Tong",
+  "founder_email": "",
+  "logo": "https://launch-arr-club-img.johntian2015.workers.dev/img/logos/clawdi.png",
+  "screenshots": [],
+  "x": "",
+  "demo": "",
+  "pricing": "Free $0; Pro $29/mo; Max $99/mo",
+  "deal": "",
+  "story": [],
+  "plan": "free",
+  "badge_style": "dark",
+  "revenue": {
+    "metric": "/ 30d",
+    "amount": "$440K",
+    "proof_url": ""
+  },
+  "growth": {
+    "first_user_source": "",
+    "first_user_detail": "",
+    "best_channel": "",
+    "days_to_first_dollar": ""
+  },
+  "submitted_at": "2026-11-24T01:55:05.408306Z"
+}

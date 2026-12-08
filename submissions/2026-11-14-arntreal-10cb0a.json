@@ -1,0 +1,33 @@
+{
+  "update_for": "",
+  "name": "ARNTREAL",
+  "url": "https://arntreal.com",
+  "tagline": "Distinctive streetwear, apparel, and accessories sold direct through its own online store.",
+  "description": "ARNTREAL sells distinctive streetwear, apparel, bags, and accessories through its own online store.",
+  "categories": [
+    "E-commerce"
+  ],
+  "founder": "",
+  "founder_email": "",
+  "logo": "https://launch-arr-club-img.johntian2015.workers.dev/img/logos/arntreal.png",
+  "screenshots": [],
+  "x": "",
+  "demo": "",
+  "pricing": null,
+  "deal": "",
+  "story": [],
+  "plan": "free",
+  "badge_style": "dark",
+  "revenue": {
+    "metric": "/ 30d",
+    "amount": "$1.16M",
+    "proof_url": ""
+  },
+  "growth": {
+    "first_user_source": "",
+    "first_user_detail": "",
+    "best_channel": "",
+    "days_to_first_dollar": ""
+  },
+  "submitted_at": "2026-11-14T02:28:10.289562Z"
+}

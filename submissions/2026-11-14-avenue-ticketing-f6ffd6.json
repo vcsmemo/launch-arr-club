@@ -1,0 +1,33 @@
+{
+  "update_for": "",
+  "name": "Avenue Ticketing",
+  "url": "https://avenueticket.com",
+  "tagline": "Modern ticketing for going out — discover events near you and buy tickets in one place.",
+  "description": "Avenue Ticketing is a tech-enabled ticketing platform for going out: discover events near you and buy tickets through one modern checkout.",
+  "categories": [
+    "Entertainment"
+  ],
+  "founder": "",
+  "founder_email": "",
+  "logo": "https://launch-arr-club-img.johntian2015.workers.dev/img/logos/avenue-ticketing.png",
+  "screenshots": [],
+  "x": "",
+  "demo": "",
+  "pricing": null,
+  "deal": "",
+  "story": [],
+  "plan": "free",
+  "badge_style": "dark",
+  "revenue": {
+    "metric": "/ 30d",
+    "amount": "$503K",
+    "proof_url": ""
+  },
+  "growth": {
+    "first_user_source": "",
+    "first_user_detail": "",
+    "best_channel": "",
+    "days_to_first_dollar": ""
+  },
+  "submitted_at": "2026-11-14T02:28:10.289562Z"
+}
