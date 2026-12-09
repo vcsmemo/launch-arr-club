@@ -1,0 +1,70 @@
+{
+ "dek": "An agency owner turned his own service into a product: an AI agent that posts, replies and checks the map rank, with a human watching over it. Revenue peaked in September \u2014 then slipped for three straight months.",
+ "founder": "Devyn H",
+ "headline": "How Local SEO Bot makes $10,500 MRR selling Google Maps rankings for $99",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "$10,500"
+  },
+  {
+   "label": "Last 30 days revenue",
+   "value": "$10,500"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$125,000"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "73"
+  },
+  {
+   "label": "Founded",
+   "value": "Apr 2025"
+  }
+ ],
+ "meta_description": "Local SEO Bot makes $10,500 MRR. Devyn H turned his local SEO agency into a $99 product \u2014 73 subscribers, $125K all-time, payment-verified.",
+ "playbook": [
+  {
+   "title": "Productize the service you already sold",
+   "detail": "Devyn ran a home service business, then a local SEO agency. The product is the agency\u2019s repeat work \u2014 posts, replies, citations, rank checks \u2014 sold at $99 instead of $1,000."
+  },
+  {
+   "title": "Put a human on the loop",
+   "detail": "An AI agent does the weekly work and a human account manager reviews it. Local businesses buy the review as much as the automation."
+  },
+  {
+   "title": "Let search sell an SEO tool",
+   "detail": "Google Search Console shows 302,478 impressions in the last 30 days. The product ranks for the job it sells, and agencies white-label it for their own clients."
+  },
+  {
+   "title": "Guarantee the result, not the effort",
+   "detail": "Money back if the map rank does not rise in 30 days, a 3-day free trial, no contract. The guarantee is the sales pitch, and the 30-day window is the deadline it has to beat."
+  }
+ ],
+ "product_name": "Local SEO Bot",
+ "product_slug": "local-seo-bot",
+ "published": "2026-12-09",
+ "revenue": "$10,500 MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "The $99 version of a $1,000 agency",
+   "body_html": "<p>Local SEO Bot sells Google Maps rankings to plumbers, roofers, dentists, HVAC firms and other local businesses, and its pitch is a price cut. The owner connects their Google Business Profile; an AI agent then posts to it three times a week, replies to four- and five-star reviews, sends review requests, places directory citations, checks the map rank every week and reports on whether ChatGPT suggests the business. A human account manager reviews the work. Foundation is $99 a month and Growth $199, with a three-day free trial, 50% off yearly, no contract and money back if the map rank does not rise in 30 days. Agencies can resell it under their own logo.</p><p>The founder is Devyn H, in the United States, and the product is his own career turned into software. He writes on the homepage that he ran a home service business, then a local SEO agency, and built the tool because most owners can\u2019t spend $1,000 a month on local SEO. That sentence is the whole business model: take the agency\u2019s repeat work, automate it, and sell it at a tenth of the agency price. The company was founded on 9 April 2025, and the founder had only 15 followers on X when he started, which says the early customers did not come from an audience.</p><p>The price ladder tells you who the customer is. About $150 a month per subscription on average, between the two plan prices, which fits accounts that cover several locations or agency clients reselling under their own logo. The homepage says 540+ local businesses use Local SEO Bot, far above the 73 active subscriptions the payment data counts \u2014 a marketing claim, not a verified figure, and the gap is a reminder to read the homepage and the ledger separately.</p>"
+  },
+  {
+   "heading": "Search is the channel",
+   "body_html": "<p>There is an obvious channel for an SEO tool, and the listing backs it: Google Search Console is connected and shows 302,478 impressions in the last 30 days. The product ranks for the job it sells. The second channel is the agencies themselves, who white-label the product and resell it to their own local clients, which is the same channel the founder came from and the one that explains the $150 average subscription: an agency account is worth more than a single plumber\u2019s.</p><p>That channel is also the concentration risk. With only 73 active subscriptions, a few lost agency accounts move the revenue a lot, and the last three months suggest some of them have already left. The business was listed for sale on 30 November 2026, asking $300,000, with no offers so far. No founder-reported costs or profit have been published, so the margin on the $10,500 is unknown \u2014 the listing shows a founder-entered 80% profit margin, which is self-reported, not verified, and this page does not repeat it as fact.</p>"
+  },
+  {
+   "heading": "The peak and the slide",
+   "body_html": "<p>Verified monthly revenue roughly doubled this year, then turned. It was $5,000 in January 2026, $9,400 in March, a spring dip to $6,300 in June, then $9,200 in July and a best month of $14,200 in September. It has slipped since: $12,300 in October and $10,700 in November, 24% below the September peak. MRR is down 5.6% over 30 days, and the daily pulls tell the same story in smaller steps: $10,900 on 1 December, $10,800 on the 2nd, $10,700 on the 3rd, $10,500 from the 4th through the 8th. The last 30 days brought in $10,500, down 11.7%, and the last twelve months $104,000 against $125,000 all-time.</p><p>The shape of the curve is the story. A product that sells a monthly ranking job has to prove the result every month, and the guarantee gives it 30 days to do it: money back if the map rank does not rise. Customers who do not see the rank move in the first month can leave inside the guarantee window, and customers who see it move still have to be kept past the first few months. The revenue slipping for three straight months says the keeping part is where the business is struggling, not the selling part. The case study\u2019s verdict is that the model is replicable \u2014 a local SEO agency turned into a $99 product, AI handling the repeat jobs and one person checking them \u2014 and that anyone who has done local SEO can copy it. The hard parts are proving results fast enough to beat the 30-day refund window and keeping customers past the first few months.</p>"
+  },
+  {
+   "heading": "What the numbers actually prove",
+   "body_html": "<p>Strip away the claims and what is verified is this: a solo founder who had run a home service business and a local SEO agency turned the agency\u2019s repeat work into a $99 product, found 73 paying subscriptions, collected $125,000 through Stripe in about twenty months, and peaked at $14,200 in a month in September 2026 before sliding to $10,500 in MRR by 8 December. The customers are real local businesses, the channel is search plus agency resale, and the work is genuinely automated \u2014 posts, replies, citations and rank checks \u2014 with a human reviewing it.</p><p>What is not proven is whether the slide stops. The business is for sale at $300,000 with no offers, the subscription count is small enough that a few agency accounts decide the direction, and the guarantee that sells the product also sets the deadline it has to beat. The question for Local SEO Bot is the one its own curve asks: can it hold a customer past month three, when the first rank jump is old news and the $99 starts to feel like a subscription rather than a rescue? The verified numbers say it could sell the job. They do not yet say it can keep it.</p>"
+  }
+ ],
+ "slug": "local-seo-bot-story"
+}

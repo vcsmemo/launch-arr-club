@@ -1,0 +1,70 @@
+{
+ "dek": "Built in a 48-hour weekend, OpenAlternative passed a million visitors and $57,361 in a year \u2014 then turned the directory itself into a boilerplate that sells for $5,000 a month.",
+ "founder": "Piotr Kulpinski",
+ "headline": "How OpenAlternative makes $5,886 MRR listing free software",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "$5,886"
+  },
+  {
+   "label": "2025 gross revenue",
+   "value": "$57,361"
+  },
+  {
+   "label": "Visits, Nov 2026",
+   "value": "517,865"
+  },
+  {
+   "label": "Unique visitors, 2025",
+   "value": "1,000,000"
+  },
+  {
+   "label": "Founded",
+   "value": "Feb 2024"
+  }
+ ],
+ "meta_description": "OpenAlternative makes $5,886 MRR. Piotr Kulpinski built a directory of open source alternatives in a weekend \u2014 1M visitors in 2025, $57K gross, payment-verified.",
+ "playbook": [
+  {
+   "title": "Start with 70 entries, not 7,000",
+   "detail": "The first version had about seventy manually curated entries. Curation first, scale later \u2014 the directory was useful on day one because a human had picked every row."
+  },
+  {
+   "title": "Let programmatic SEO compound",
+   "detail": "Pages built for competitive keywords kept ranking month after month. The traffic grew while the founder built other things; patience with SEO beat any quick win."
+  },
+  {
+   "title": "Charge the sellers, keep it free for users",
+   "detail": "Developers browse free; software makers pay for featured listings and sponsors pay for placement. The users never see a paywall, and the revenue never depends on them."
+  },
+  {
+   "title": "Sell the shovel you built for yourself",
+   "detail": "Rebuilding the same directory features led to Dirstarter, a boilerplate that made $22,000 in 2025. The directory proved the boilerplate worked, and the boilerplate paid for the directory."
+  }
+ ],
+ "product_name": "OpenAlternative",
+ "product_slug": "openalternative",
+ "published": "2026-12-09",
+ "revenue": "$5,886 MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "A 48-hour weekend project",
+   "body_html": "<p>OpenAlternative is a curated directory of open source alternatives to everyday SaaS products, and it began as a weekend. Piotr Kulpinski, in Poland, built the first version in February 2024 in 48 hours, with about seventy manually curated entries, on Astro, Airtable and Tailwind CSS, with no custom backend. The idea was simple enough to fit in a weekend: developers comparing substitutes by category, repository health and license, picking a free tool instead of paying for the brand name. The site passed 100,000 visitors in its first week, and the founder thought he had reached the peak. He was wrong.</p><p>What made the growth special was not just the numbers but the community forming around it. People started submitting their own open source alternatives, sharing the site in developer communities, and using it as a reference for software decisions. The founder names three causes: consistent content updates that kept the site fresh, community submissions that made it collaborative, and patience with SEO. The SEO strategy he implemented early on kept paying dividends \u2014 pages created for programmatic SEO started ranking for competitive keywords, driving steady traffic month after month while he built other things. The stack grew up with the traffic: the later stack he disclosed was Next.js 15, PostgreSQL, Vercel and Stripe, plus n8n, Typefully, Logo.dev, ScreenshotOne and scheduled GitHub API refreshes via a Cloudflare Worker.</p><p>The directory now lists far more than seventy tools \u2014 an indexed submission page advertises 750 listings and the About page 12,000 newsletter subscribers, both promotional counts rather than independently verified \u2014 but the shape is unchanged: a free reference, curated by hand, that ranks in search for the comparisons developers actually make.</p>"
+  },
+  {
+   "heading": "From traffic to revenue",
+   "body_html": "<p>Traffic alone doesn\u2019t pay the bills, and 2025 was the year the founder focused on monetization. OpenAlternative crossed one million unique visitors and generated $57,361 in gross revenue, a 516% increase on the year before. By December the project had crossed $6,000 in monthly recurring revenue, a milestone the founder wrote he never dreamed of when he started. A March 2026 case study put it at about $6,500 MRR. The revenue comes from a mix of featured listings, sponsorships and advertising: a March 2026 breakdown put ads and sponsorships at about 65% and featured listings at about 35%, with affiliate revenue also in the mix. A Standard listing is $97 once, Premium $137, Ultimate featured placement $197 a month, and advertising packages run $147, $297 and $597 a month.</p><p>The current payment-verified figure is $5,886 in MRR, read from Stripe on 2 to 4 December 2026 \u2014 slightly below the spring peak, and the daily checks agree: $6,300 at the end of September, $5,900 at the end of November, $5,886 on 2 December. The traffic has not fallen with it: 517,865 visits in November 2026, with India the largest source at 47.3% and the United States at 12.3%, and search the largest channel at 46.9%. The MRR per paying subscription is high, about $256, because the buyers are software makers paying for placement, not readers paying for access. The directory is free for the people who use it and expensive for the companies that want to be seen on it, and that split is the whole model.</p>"
+  },
+  {
+   "heading": "The directory that sells directories",
+   "body_html": "<p>While OpenAlternative grew, Kulpinski noticed a pattern across his other directory projects: he was rebuilding the same features over and over. He packaged everything he had learned into Dirstarter, a Next.js boilerplate for building profitable directory websites, and the result was $22,000 in total revenue in 2025 and about $5,000 a month by early 2026, from roughly 200 customers. What worked, in his own account, was building in public on X, solving his own problem rather than a theoretical one, and focusing on a niche specific enough to attract serious buyers. The best part, he wrote, was hearing from customers who had launched their own directories with it and were already generating revenue.</p><p>The portfolio around it kept growing: DevSuite for finding developer tools, EuroAlternative for European alternatives to big tech, Revinel for automating ad spot management for creators. And 2025 was also a year of letting go. He shut down Superstash, a no-code platform for creating directory websites that never found momentum, rather than letting it limp along \u2014 the lessons from it directly shaped Dirstarter \u2014 and he open-sourced his Chipmunk WordPress theme, putting all the premium features on GitHub for free. He builds now with Cursor and Claude Code, and writes that tasks that used to take hours now take minutes. The directory website niche, he wrote, has been good to him.</p>"
+  },
+  {
+   "heading": "What the numbers actually prove",
+   "body_html": "<p>Strip away the claims and what is verified is this: a solo founder in Poland built a directory in a weekend, grew it to a million visitors and $57,361 in gross revenue in its second year, crossed $6,000 in MRR in December 2025 and about $6,500 in March 2026, and holds $5,886 in MRR in December 2026 from Stripe, with half a million visits a month. He is fully bootstrapped with no outside funding, and the revenue is small next to the traffic because the readers pay nothing and the sellers pay for placement.</p><p>What is not proven is whether the directory can grow past the $6,000 line it has touched twice and slipped back from. The MRR has been roughly flat for a year while the traffic kept growing, which says the constraint is not attention but the number of software makers willing to pay for a listing. The spinoff answers that in its own way: Dirstarter, the tool that builds directories, now earns nearly as much as the directory itself. The question for OpenAlternative is whether it is a $5,886-a-month directory with a $5,000-a-month boilerplate attached, or a boilerplate business with a directory for a demo. Either way, the verified numbers say the weekend project paid for itself many times over.</p>"
+  }
+ ],
+ "slug": "openalternative-story"
+}
