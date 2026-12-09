@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Rank Prompt Makes Money — MilestoneWins</title>
+<meta name="description" content="Rank Prompt sells agencies the answer to their clients' newest question — 'does ChatGPT recommend us?' — and the agencies resell it, white-labeled, for a 30% lifetime commission. $55,200 MRR, 220 subscriptions.">
+<link rel="canonical" href="https://milestonewins.com/teardowns/rank-prompt/">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=20261020d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How Rank Prompt Makes Money", "description": "Rank Prompt sells agencies the answer to their clients' newest question — 'does ChatGPT recommend us?' — and the agencies resell it, white-labeled, for a 30% lifetime commission.", "author": {"@type": "Organization", "name": "MilestoneWins"}, "publisher": {"@type": "Organization", "name": "MilestoneWins"}, "datePublished": "2026-12-09", "about": {"@type": "Organization", "name": "Rank Prompt"}}</script>
+<style>
+.story-hero{background:linear-gradient(135deg,#0b1c32 0%,#0d2b3e 60%,#0d4a42 100%);color:#fff;border-radius:20px;padding:3rem 2.5rem;margin:0 0 2rem;position:relative;overflow:hidden}
+.story-hero::after{content:'';position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.35),transparent 70%)}
+.story-kicker{display:inline-block;background:rgba(13,148,136,.25);border:1px solid rgba(13,148,136,.6);color:#5eead4;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.2rem}
+.story-hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.02em}
+.story-hero .lede{font-size:1.08rem;line-height:1.7;color:#cbd5e1;max-width:640px;margin:0 0 1.4rem}
+.story-byline{font-size:.9rem;color:#94a3b8}
+.story-byline a{color:#5eead4}
+.story-page .crumbs{margin-bottom:1.2rem}
+.ms-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:0 0 2.5rem}
+.ms-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.2rem 1rem;text-align:center;transition:transform .15s,box-shadow .15s}
+.ms-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ms-stat b{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);letter-spacing:-.02em}
+.ms-stat span{font-size:.82rem;color:var(--text-secondary)}
+.story-body{max-width:720px}
+.story-body p{line-height:1.85;margin:0 0 1.3rem;color:#1e293b}
+.story-body ul{line-height:1.85;margin:0 0 1.3rem;color:#1e293b;padding-left:1.3rem}
+.story-page h2{font-size:1.35rem;margin:2.6rem 0 1.1rem;letter-spacing:-.01em;position:relative;padding-left:0}
+.story-page h2::before{content:'';display:inline-block;width:8px;height:22px;background:var(--accent);border-radius:4px;margin-right:.7rem;vertical-align:-3px}
+.story-body > p:first-of-type::first-letter{font-size:3.2em;font-weight:800;color:var(--accent);float:left;line-height:.9;margin:.08em .12em 0 0}
+.td-table{width:100%;border-collapse:collapse;margin:0 0 1.3rem;font-size:.92rem}
+.td-table th,.td-table td{border:1px solid var(--border);padding:.6rem .8rem;text-align:left;line-height:1.55}
+.td-table th{background:#f8fafc}
+.td-note{background:#f8fafc;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:1.1rem 1.3rem;line-height:1.65;margin:0 0 1.3rem}
+.td-sources{font-size:.88rem;color:var(--text-secondary);line-height:1.8}
+.td-sources a{color:var(--accent)}
+.seo-cta{background:linear-gradient(135deg,#0b1c32,#0d4a42);border-radius:20px;padding:2.5rem 2rem;text-align:center;margin-top:3rem}
+.seo-cta .btn{background:#fff;color:#0b1c32}
+.seo-cta .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.seo-cta h2{color:#fff;margin:0 0 .8rem}
+.seo-cta h2::before{display:none}
+.seo-cta p{color:#cbd5e1;margin:0 0 1.5rem}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">Milestone<span>Wins</span></a>
+    <div class="nav-links"><a href="/#launches">Launches</a><a href="/milestones/">Milestones</a><a href="/stories/">Stories</a><a href="/teardowns/">Teardowns</a><a href="/submit.html" class="nav-cta">Submit</a></div>
+    <div class="nav-auth" id="authSlot"></div>
+  </nav>
+</header>
+<main class="seo-page story-page">
+  <nav class="crumbs"><a href="/">milestonewins.com</a> <span>&rsaquo;</span> <a href="/teardowns/">Teardowns</a> <span>&rsaquo;</span> <strong>Rank Prompt</strong></nav>
+  <div class="story-hero">
+    <span class="story-kicker">🔍 Teardown</span>
+    <h1>How Rank Prompt Makes Money</h1>
+    <p class="lede">Rank Prompt sells agencies the answer to their clients' newest question — "does ChatGPT recommend us?" — and the agencies themselves resell it, white-labeled, for a 30% lifetime commission.</p>
+    <div class="story-byline">MilestoneWins · 2026-12-09 · <a href="/launches/rank-prompt/">Rank Prompt on MilestoneWins →</a> · <a href="https://rankprompt.com" target="_blank" rel="noopener">Visit rankprompt.com →</a></div>
+  </div>
+  <div class="ms-stats">
+    <div class="ms-stat"><b>$55,200</b><span>MRR, Dec 7 2026, from 220 subscriptions ($55,400 the next day)</span></div>
+    <div class="ms-stat"><b>$385,000</b><span>All-time revenue; $52,400 collected in the last 30 days</span></div>
+    <div class="ms-stat"><b>5.5x</b><span>Monthly revenue growth, Nov 2025 ($8,300) → Sep 2026 ($45,500)</span></div>
+    <div class="ms-stat"><b>$39/mo</b><span>Entry paid plan (Starter, billed annually; free report below it)</span></div>
+  </div>
+  <div class="story-body">
+    <h2>1. What problem does it solve?</h2>
+    <p>The front page moved. People now ask ChatGPT, Perplexity, or Claude for recommendations "like they would of a friend," in co-founder Nazareno Castro Bay's words — and brands have no idea whether the answer names them. Google rank doesn't answer that question. SEO tools measure links, not answers.</p>
+    <p>Rank Prompt sends a brand's chosen questions to nine AI engines — ChatGPT, Perplexity, Google AI Mode (AI Overviews), Claude, Gemini, Grok, Meta AI, Microsoft Copilot, and DeepSeek — reads every answer, records whether it names the brand and which pages it cites, and turns the result into a visibility score: the share of answers that named the brand. Then it closes the loop — it suggests fixes for the gaps, builds citations, writes articles meant to be cited, and runs outreach, all from one dashboard.</p>
+    <p>The catch that makes it a subscription, not a one-off check: AI answers are not deterministic. The company's own methodology page calls a single report "an honest snapshot, not a verdict" — the same question asked twice can give different answers. So the questions have to be tracked on a schedule. One check is a curiosity; tracking is a product.</p>
+
+    <h2>2. Who pays, how much, and in what scenario?</h2>
+    <p><b>The buyer:</b> overwhelmingly, agencies. The arithmetic gives it away: $55,200 MRR ÷ 220 subscriptions is about $251 a month per subscription — between the Agency plan ($119–$149) and the Agency Plus plan ($239–$299). Solo bloggers don't pay $251 a month to check their own name. Agencies pay it to answer the question for dozens of clients at once.</p>
+    <table class="td-table">
+      <tr><th>Plan</th><th>Price (annual billing)</th><th>What you get</th></tr>
+      <tr><td>Free</td><td>$0</td><td>10 credits, one full report, 3 brands</td></tr>
+      <tr><td>Starter</td><td>$39/mo ($49 monthly)</td><td>150 credits/mo, 10 brands</td></tr>
+      <tr><td>Pro</td><td>$71/mo ($89 monthly)</td><td>500 credits/mo, 100 brands, 2 seats</td></tr>
+      <tr><td>Agency</td><td>$119/mo ($149 monthly)</td><td>1,000 credits/mo, 500 brands, 10 seats, white-label reports</td></tr>
+      <tr><td>Agency Plus</td><td>$239/mo ($299 monthly)</td><td>2,000 credits/mo, 1,000 brands, 25 seats, app on your own domain</td></tr>
+    </table>
+    <p>Usage is billed in <b>credits, not features</b>. The platform is the same on all four plans — in the pricing page's own words, "what you are choosing is how much you can run and whose name is on the report." One credit runs one prompt on up to three engines; five credits run it on all nine. An AI article costs 10 credits, a Brand Audit 10, and Agent Mode gets a $5–$25 monthly AI budget depending on the plan. The upgrade path is frictionless by design: you never hit a feature wall, you just run out of volume.</p>
+    <p><b>The scenario that makes someone pay:</b> a client asks "does AI recommend us?" The agency runs the free report — no credit card, about 3–5 minutes to set up — shows the client the gaps and the competitors named instead, then sells monthly tracking as a service line: white-labeled reports, a client portal, the whole app on the agency's own domain. The first report is the pitch.</p>
+    <p class="td-note"><b>Sanity check (our estimate, not a reported figure):</b> $55,200 ÷ 220 ≈ $251 per subscription. That sits between the two agency plans, which says the customer base is agencies, not solo bloggers. Note the lumpiness too: MRR counts annual plans at one-twelfth, but the cash lands in full on payment day — which is why last-30-days collections ($52,400) and MRR ($55,200) tell slightly different stories, and why MRR jumped from $45,800 to $54,500 in four days in mid-November while subscriptions barely moved.</p>
+
+    <h2>3. How did it find these people?</h2>
+    <p>It started inside the customer. The four founders — Nazareno Castro Bay, Ethan Kramer, Cole Feigl, and Trevor Anderson — ran digital marketing agencies and kept getting inbound traffic from AI tools "but had no idea why." They built the tool for their own clients first, then launched it by press release from Miami on June 16, 2025, at $29 a month.</p>
+    <p><b>The partner program was there from day one.</b> Agencies that bring Rank Prompt into their service stack earn 30% of every payment, for life, paid monthly through PartnerStack on a 60-day cookie. On an Agency Plus plan at $299 a month, that is $89.70 a month per referral, forever. The channel is the customer: every agency that adopts the tool has a reason to resell it.</p>
+    <p><b>The product is built to be resold.</b> Agency plans add reports with the agency's logo, a client portal, and on Agency Plus the whole app on the agency's own domain — plus a lead widget that hands visitors a free AI visibility report signed by the agency. The agency's clients never need to know Rank Prompt exists.</p>
+    <p><b>The first report is free, no card.</b> Every new account gets 10 credits — one full report on ChatGPT, Claude, and Google AI Mode — plus free checkers and a free 20-lesson course. Paid plans add a 7-day free trial.</p>
+    <p><b>Ship something every month or two.</b> The changelog shows releases in January, April, June, September (twice), and October 2026 — outreach, task boards, client portals, a public REST API and an MCP server in September, white-label domains. Each release gave agencies a reason to move up a plan.</p>
+    <p>One honest limit: beyond the partner program and the free report, how Rank Prompt found its first 220 subscribers is not public. The AI Receipts lists customer acquisition as "unknown, founder interview pending." We don't invent a launch story.</p>
+
+    <h2>4. Why does it work?</h2>
+    <p>Rank Prompt's wedge is not the tracking — nine engines and a visibility score are table stakes in a category where competitors have raised $100M+. The wedge is <b>who sells it</b>: the agencies that asked the question first, armed with a product designed to be resold under their own name and a 30% lifetime commission for doing it. Add credit pricing that scales with usage instead of gating features, and a methodology that turns a one-off check into a monthly schedule — answers change every run, so the report is never finished. Rank Prompt didn't have to teach the market the question; its founders were already inside the agencies hearing clients ask it.</p>
+
+    <h2>5. Could you build it?</h2>
+    <p><b>The product, with difficulty. The route, yes.</b></p>
+    <p><b>Replicable:</b> the shape — prompt sets run across engines, citation parsing, a visibility score, content and outreach — can be assembled from existing APIs by a small team. The harder part is the category: crowded, well-funded, and dependent on platforms you don't control. Six AI providers decide what the answers say, and if one of them closes automated access or starts selling brands its own reports, the measurement loses value.</p>
+    <p><b>The opening it leaves:</b> new surfaces where buyers ask a machine instead of searching — AI shopping assistants, voice assistants, agents that book or buy for their users. In each one, businesses can't yet see how they appear. The playbook that still copies cleanly is the route, not the tracker: build the tool your own agency's clients already ask for, then sell it to other agencies with their name on the reports and a commission for life.</p>
+
+    <h2>The numbers</h2>
+    <table class="td-table">
+      <tr><th style="width:38%">Figure</th><th>Value</th></tr>
+      <tr><td>MRR</td><td>$55,200 (Dec 7, 2026); $55,400 on Dec 8, from 230 subscriptions</td></tr>
+      <tr><td>Collected, last 30 days</td><td>$52,400 (Dec 7); $55,300 (Dec 8)</td></tr>
+      <tr><td>All-time revenue</td><td>$385,000 (Dec 7); $388,000 (Dec 8)</td></tr>
+      <tr><td>Active subscriptions</td><td>220 (Dec 7); 230 (Dec 8)</td></tr>
+      <tr><td>Average revenue per subscription</td><td>~$251/mo (our calculation: $55,200 ÷ 220)</td></tr>
+      <tr><td>Monthly collected</td><td>Nov 2025 $8,300 → Mar 2026 $21,200 → Sep 2026 $45,500 → Oct 2026 $54,600 → Nov 2026 $51,700 (−5.2%, first down month since July)</td></tr>
+      <tr><td>MRR swings</td><td>Oct 28 $45,600 → Oct 29 $40,000 in a day; Nov 14–18 $45,800 → $54,500 (+19% in 4 days, subscriptions barely changed)</td></tr>
+      <tr><td>Founded / launched</td><td>Founded May 2025, Miami, Florida; launched Jun 16, 2025; Rank Prompt LLC</td></tr>
+      <tr><td>Team</td><td>4 co-founders (Nazareno Castro Bay, Ethan Kramer, Cole Feigl, Trevor Anderson) + Tomas Marengo, Founding Engineer; 5 named people, 6 on LinkedIn</td></tr>
+      <tr><td>Funding</td><td>None found</td></tr>
+      <tr><td>Pricing</td><td>Free → $39 → $71 → $119 → $239/mo (annual billing)</td></tr>
+    </table>
+
+    <h2>What we don't know</h2>
+    <ul>
+      <li>How they found their first 220 subscribers beyond the partner program and the free report — founder interview pending.</li>
+      <li>Churn and free-to-paid conversion — the two numbers that decide whether 220 subscriptions is a base or a revolving door.</li>
+      <li>Costs and profit. No founder-reported costs exist, and running nine engines per prompt has real API costs, so gross margin is unknowable from outside. Revenue is not profit.</li>
+      <li>What caused the March 2026 doubling ($10,600 → $21,200 collected) and the July 2026 dip (−16.6%) — no source explains either.</li>
+      <li>What the site's "10,000+ customers" counts, against 220 payment-verified paying subscriptions. The site does not say how it counts customers.</li>
+      <li>How much of the MRR is annual plans landing in lumps versus monthly subscriptions — the November 14–18 jump says annuals matter, but the split is undisclosed.</li>
+      <li>Funding: no outside funding has been found in the launch release or company pages. One AI-generated directory claims a $6.5M Series A in October 2025; nothing corroborates it, so we don't count it.</li>
+    </ul>
+
+    <h2>Sources</h2>
+    <p class="td-sources">
+      The AI Receipts, "How Rank Prompt Makes Money ($55.3k/30 Days, Verified)" — payment-processor-verified figures checked Dec 8, 2026 ($55,400 MRR, 230 subscriptions, $55,300 last 30 days, $388,000 all-time) and the MRR pull history Oct 24 – Dec 8, 2026 — <a href="https://theaireceipts.com/case-studies/rank-prompt/" target="_blank" rel="noopener">theaireceipts.com</a><br>
+      Aiolum, "Rank Prompt revenue: $524K/yr run rate (verified)" — Oct 14, 2026 figures ($43,672 MRR, 212 subscriptions), pricing, partner program, changelog, founding story — <a href="https://aiolum.com/story/rank-prompt/" target="_blank" rel="noopener">aiolum.com</a><br>
+      Rank Prompt, pricing page (checked Dec 9, 2026) — nine engines, plan prices, credit math, free report — <a href="https://rankprompt.com/pricing" target="_blank" rel="noopener">rankprompt.com/pricing</a><br>
+      Rank Prompt, "Rank Prompt Launches as Pioneering Platform to Optimize Brand Visibility in AI Search Engines" (PR Newswire, Jun 16, 2025) — <a href="https://www.prnewswire.com/news-releases/rank-prompt-launches-as-pioneering-platform-to-optimize-brand-visibility-in-ai-search-engines-302481610.html" target="_blank" rel="noopener">prnewswire.com</a><br>
+      MilestoneWins listing: <a href="/launches/rank-prompt/">milestonewins.com/launches/rank-prompt/</a> ($55,200 MRR, Dec 7, 2026)
+    </p>
+  </div>
+  <div class="seo-cta">
+    <h2>More teardowns</h2>
+    <p>About one a day — each one sourced, each one asking whether you could build it.</p>
+    <a class="btn" href="/teardowns/">Browse all teardowns →</a>
+    <a class="btn ghost" href="/launches/rank-prompt/">See Rank Prompt on MilestoneWins →</a>
+  </div>
+</main>
+<footer style="text-align:center;padding:2rem 1rem;color:var(--text-secondary);font-size:.85rem;">
+  <span>© 2026 MilestoneWins</span>
+</footer>
+</body>
+</html>
