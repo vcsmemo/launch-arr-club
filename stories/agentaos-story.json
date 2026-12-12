@@ -1,0 +1,74 @@
+{
+ "dek": "Panche Isajeski spent 20 years in payments, failed once with a product nobody needed, then rebuilt for the problem he knew first-hand \u2014 and hit $9.5K MRR in two months with zero employees.",
+ "founder": "Panche Isajeski",
+ "headline": "How AgentaOS makes $9.5K MRR as a one-man merchant of record",
+ "key_numbers": [
+  {
+   "label": "MRR (Oct 2026)",
+   "value": "$9.5K"
+  },
+  {
+   "label": "Founders signed up",
+   "value": "400+"
+  },
+  {
+   "label": "Live payments processed",
+   "value": "1,400+"
+  },
+  {
+   "label": "Employees",
+   "value": "0"
+  },
+  {
+   "label": "Countries served",
+   "value": "190+"
+  }
+ ],
+ "meta_description": "AgentaOS makes $9.5K MRR. Panche Isajeski spent 20 years in payments, failed once with a product nobody needed, then rebuilt it as a merchant of record \u2014 zero employees, run with AI agents.",
+ "playbook": [
+  {
+   "title": "Charge from day one, and tie your revenue to your users\u2019 success",
+   "detail": "A percentage of every sale, plus a monthly subscription option. When a founder fixes their pricing and sells more, AgentaOS earns more too."
+  },
+  {
+   "title": "Write about the problem, not the product",
+   "detail": "Zero spent on ads or SEO. He wrote about why founders outside the US and Europe struggle to take card payments, shared practical playbooks, and let AgentaOS be one of the solutions, not the only one."
+  },
+  {
+   "title": "Onboard everyone yourself, at first",
+   "detail": "DMs, phone calls, chats and in-person meetings; one geographic region at a time. Almost every good feature came from a call with a founder."
+  },
+  {
+   "title": "Let agents do the work, keep the responsibility",
+   "detail": "Claude acts as chief of staff and agents handle onboarding, support, operations and much of the code \u2014 but a human reviews payment and ledger code, because the product moves other people\u2019s money."
+  }
+ ],
+ "product_name": "AgentaOS",
+ "product_slug": "agentaos",
+ "published": "2026-12-12",
+ "revenue": "$9.5K MRR",
+ "revenue_label": "MRR (Oct 2026)",
+ "sections": [
+  {
+   "heading": "The problem he lived himself",
+   "body_html": "<p>Panche Isajeski is an engineer with 20 years in payments. He grew up in North Macedonia and has been building in Tallinn, Estonia since 2024. AgentaOS is his third startup, and the problem it solves is one he ran into himself. In 2021 he tried to launch a product from the Balkans and could not integrate a payment provider for subscriptions, because payment providers do not serve many countries. He ended up opening a company in Delaware. That fixed payments while creating a bigger problem: tax reporting. The experience stayed with him.</p><p>In 2024 he opened a consultancy company for fintechs in Estonia, and as part of that work he revived the idea of helping people like him process cross-border payments. The company behind AgentaOS is Aristokrates O\u00dc, an EU company registered in Estonia. The product is a merchant of record: for every sale, AgentaOS is the legal seller to the buyer, so it bills the buyer, charges VAT where it applies, sends the invoice, and deals with refunds and card disputes. The seller gets paid to their own bank twice a month. It works in 190+ countries, including places where Stripe does not accept sellers, and it accepts individuals as well as companies \u2014 no company abroad is needed.</p>"
+  },
+  {
+   "heading": "The first version failed",
+   "body_html": "<p>His first attempt was not AgentaOS. It was Agentokratia, an experiment with stablecoins and agentic commerce. Nobody needed it yet. Isajeski is blunt about what it cost: around $10,000 and months of work, on technology that was ahead of demand. \u201cI fell in love with the shiny new tech and solution too soon,\u201d he told Indie Hackers. His advice to anyone starting over is to talk to 50 founders before building the product, or to launch a community where the pain can be discussed before providing the cure.</p><p>So he took a step back and started over with the real problem: selling worldwide and getting paid in your own bank. Founders just wanted simple card payments and bank payouts. In August 2026, AgentaOS went live as a merchant of record for SaaS founders. The stack is deliberately ordinary \u2014 TypeScript, NestJS, Supabase, React, PostHog for analytics, Mintlify for docs \u2014 because, as he puts it, the biggest challenge was finding the right integration partners and licenses. Those were regulatory challenges, not technical ones: payments operate in a regulated industry, and a merchant of record needs legal entities, tax registrations and bank relationships that take time to build.</p>"
+  },
+  {
+   "heading": "Two months to $9.5K MRR",
+   "body_html": "<p>Three weeks after launch, AgentaOS had 50 verified founders and had processed $50,000. Two months after launch, more than 400 SaaS founders had signed up, it had processed 1,400+ live payments, and it was at $9.5K in monthly recurring revenue. The model is a hybrid: a percentage of every sale, plus a monthly subscription option. It earned from day one, which Isajeski calls the point \u2014 charge from day one, and tie your revenue to your users\u2019 success. When they win, you win.</p><p>The most interesting feature came from listening, not from a roadmap. Isajeski onboarded every founder himself, on calls and in person, and kept hearing the same thing: the hard part was never processing payments, it was getting users to pay at all. That is what AgentaOS does now \u2014 including an AI pricing review that suggests what to charge based on real sales data. Because AgentaOS earns a percentage of every sale, when a founder fixes their pricing, its revenue grows with theirs. The goal he stated in the October interview is $25K MRR by the end of 2026, and the next lever is AgentaOS for Platforms: agencies, site builders and marketplaces can onboard their clients, manage them from one account, and earn a share of every sale, so a single partner can bring multiple clients at once.</p>"
+  },
+  {
+   "heading": "Zero employees, on purpose",
+   "body_html": "<p>Isajeski runs AgentaOS with zero employees \u2014 just himself and a team of AI agents handling onboarding, support, operations and much of the code. Claude acts as chief of staff, and the agents run on his own Claude Code plugin, which he also sells as a product in its own right. With no payroll, almost all of the revenue stays in the business, even though the margin per sale is thin: payment partners take a cut of every transaction.</p><p>Distribution cost nothing. He spent $0 on ads, SEO or paid marketing. It was all content and conversations: he wrote about the problem first, not the product \u2014 why founders outside the US and Europe struggle to take card payments, and what it costs them \u2014 then shared practical playbooks in which AgentaOS was one of the solutions, not the only one. That built trust before anyone signed up. He followed up personally with everyone who engaged, and focused on one geographic region at a time. Doing it alone has costs of its own: with zero employees, every decision, bug and support message lands on him, and building while running a consultancy meant client work paid for AgentaOS but also took the best hours of his day. His answer is discipline, including the two books he keeps coming back to, Clean Code and Refactoring \u2014 when the product moves other people\u2019s money, code discipline is not optional, and he reminds his AI coding agents of that often.</p>"
+  },
+  {
+   "heading": "What the numbers don\u2019t prove",
+   "body_html": "<p>Every figure here comes from the founder, in one Indie Hackers interview on 6 October 2026, and none of it has been independently verified. That matters more than usual for a payments business, because the $9.5K is a run rate read two months after launch, and the figure is already two months old at the time of this listing. The sign-up counts \u2014 400+ founders, 1,400+ payments \u2014 are cumulative, not current paying customers, and the company has not disclosed churn, refunds or chargebacks, which for a merchant of record are the numbers that decide whether the model works.</p><p>What is documented is the shape of it: a founder with two decades in payments, building for a problem he had himself, who failed once by building technology ahead of demand and then rebuilt around the plainest version of the problem \u2014 sell worldwide, get paid in your own bank. The longer-term plan is to revisit agentic commerce when AI agents are actually buying and selling, and to be the merchant of record for them too. Agentokratia was too early. The bet is that the second time, the timing is right.</p>"
+  }
+ ],
+ "slug": "agentaos-story"
+}
