@@ -1,0 +1,71 @@
+{
+ "dek": "After four failed ideas, Edwin spent a year building the habit tracker he actually wanted \u2014 Finch meets RuneScape \u2014 launched it Android-first, and turned yearly and lifetime plans into close to $20K a month.",
+ "founder": "Edwin",
+ "founder_x": "edwin1",
+ "headline": "How Levla makes close to $20K a month turning habits into an idle RPG",
+ "key_numbers": [
+  {
+   "label": "Monthly revenue (late 2026)",
+   "value": "~$20K"
+  },
+  {
+   "label": "Revenue, 28 days to Nov 16",
+   "value": "$30K"
+  },
+  {
+   "label": "Share paid upfront",
+   "value": "~90%"
+  },
+  {
+   "label": "Google Play downloads (Nov 2026)",
+   "value": "10,000+"
+  },
+  {
+   "label": "Meta ad spend",
+   "value": "~$8K/mo"
+  }
+ ],
+ "meta_description": "Levla makes close to $20K a month. Edwin spent a year building a RuneScape-style habit tracker, launched Android-first, and sells $50 yearly and $100 lifetime plans that bring the cash upfront.",
+ "playbook": [
+  {
+   "title": "Recruit testers from the incumbents\u2019 communities",
+   "detail": "The first ~50 playtesters came from the Finch and Habitica subreddits \u2014 die-hard users of the apps Levla had to beat, and the harshest possible product feedback."
+  },
+  {
+   "title": "Ship Android first when Android pays",
+   "detail": "Levla launched on Google Play in June 2026 while iOS sat in review for 57 days. Over 80% of revenue still comes from Android \u2014 the paying half of the market arrived months early."
+  },
+  {
+   "title": "Price for upfront cash, not MRR",
+   "detail": "$5.99 a month exists, but $49.99 yearly and $99.99 lifetime bring about 90% of revenue in upfront \u2014 funding ads and development without waiting for monthly renewals."
+  },
+  {
+   "title": "Craft as the wedge in a crowded category",
+   "detail": "Hand-drawn animated characters, 18 skills, guilds and a trading post. In a category where the idea is validated, the polish is the differentiation."
+  }
+ ],
+ "product_name": "Levla",
+ "product_slug": "levla",
+ "published": "2026-12-14",
+ "revenue": "$20K/mo",
+ "revenue_label": "Monthly revenue (late 2026)",
+ "sections": [
+  {
+   "heading": "Finch meets RuneScape",
+   "body_html": "<p>Edwin is a Swedish founder who has been building online products since he was 13, starting with RuneScape private servers and Minecraft servers. Before Levla he built Altpocket, a gamified crypto portfolio tracker that reached about 160,000 active users, and Duoo, a League of Legends marketplace that pushed over \u20ac2.8 million in gross volume before Riot Games shut it down with a cease-and-desist. Then came four failed ideas in a row. The fifth was deliberately fun: a habit tracker for people who grew up on RuneScape. He locked in one sentence before writing code \u2014 Finch meets RuneScape \u2014 and spent about a year building it, with his cousin, an art director at a game studio, hand-drawing and animating the characters.</p><p>Levla is a habit tracker and to-do app with an idle RPG built in. Completing real-life habits, to-dos and daily reflections earns your character Stamina, XP and Coins, sometimes Rare Essence, which you spend on adventures, skills and gear. Your hero runs idle adventures for up to 12 hours while you get on with your day, levelling 18 skills across combat, gathering, crafting and utility \u2014 Agility, Alchemy, Blacksmithing, Woodcutting and the rest. Underneath the game is a complete tracker: flexible habits with checkboxes, timers and counters, to-do lists with priorities and reminders, effort levels, streaks, daily reflection prompts, stats, and a web app at todos.levla.app for managing habits from a browser. Guilds, a player trading post, leaderboards, friends and shared to-do lists sit on top. It is free on iPhone and Android with unlimited habits, no ads and no pay-to-win; the optional membership \u2014 $5.99 a month, $49.99 a year or $99.99 lifetime \u2014 adds regions, quests and conveniences and never boosts XP.</p>"
+  },
+  {
+   "heading": "A year of quiet building, then Android first",
+   "body_html": "<p>The build broke the usual indie rules. Six months went on foundation \u2014 architecture, feel, core mechanics \u2014 and the next six on private playtesting with about 50 users recruited directly from the Finch and Habitica subreddits, plus a post in a productivity-apps subreddit that drew over 100 upvotes and 80 comments. No Product Hunt launch, no building in public. The Discord community that formed around the playtest became the product team: roughly 400 suggestions have come through it, and users share wins and feedback that shapes the roadmap. One React Native codebase covers both platforms, with a Laravel backend, and Edwin says AI tools wrote a large share of the code \u2014 used, in his telling, to build more rather than to ship faster.</p><p>Levla launched on Google Play in June 2026, after a public playtest that began in March. The iOS version was submitted at the same time but spent 57 days in App Store review, arriving on 26 August 2026. That accident of sequencing turned out to matter: Android is where the money is. Over 80% of revenue still comes from Android, so shipping there first caught the paying half of the market months before iOS existed. Revenue followed the same curve: about $100 in June 2026, $5,700 in July, then an explosion in August as iOS landed and the Android base compounded. By November the app had passed 10,000 Google Play downloads, held 4.9 stars on the App Store and 4.8 on Google Play, and was picked as one of two apps in Google Play\u2019s US editorial collection \u201cMeet our new November favorites\u201d.</p>"
+  },
+  {
+   "heading": "Close to $20K a month, 90% of it upfront",
+   "body_html": "<p>In the Starter Story interview published 6 December 2026, Edwin showed his revenue dashboard: close to $20,000 a month, up from that $100 first month. A few weeks earlier, on 16 November, he had posted on X that Levla had just hit $30K in revenue over the previous 28 days. The two figures describe the same business at slightly different moments, and the gap between them is the business model. About 90% of revenue arrives upfront from yearly and lifetime plans \u2014 $49.99 and $99.99 \u2014 rather than the $5.99 monthly tier. A month with a strong cohort of lifetime buyers spikes; a quiet month dips. This is monthly revenue, not MRR, and Edwin is open about the shape of it: the upfront cash funds development and ads now, in exchange for members who may never pay again.</p><p>Growth is bought as well as earned. Edwin reports spending about $8,000 a month on Meta ads, with some Reddit spend \u2014 static creatives only, Meta performing best \u2014 against that roughly $20K monthly revenue. The hand-drawn art is the ad: the same craft that differentiates the product in the store is what stops the scroll. Retention is designed the same way, with the game loop doing the work a streak counter cannot: no tutorial wall, a playable quest loop from the first minute, skills that level whether or not you open the app, and a character who comes back from adventures with loot. Whether that retention holds at scale is exactly what the next year will show.</p>"
+  },
+  {
+   "heading": "What the numbers don\u2019t prove",
+   "body_html": "<p>Every figure here is founder-reported. The dashboard was shown on camera and the $30K post is Edwin\u2019s own, but there is no payment-provider verification, and he has not disclosed active subscribers, churn, refunds or how many of the 10,000-plus downloads ever paid. The upfront-heavy model cuts both ways: lifetime members are revenue today and cost forever, and a habit app lives or dies on month-six retention, which no public number here measures. Ad spend of roughly $8K a month against roughly $20K of revenue also means the margin is much thinner than the headline \u2014 before app-store fees, the cousin\u2019s art time and a year of unpaid building.</p><p>The category is the other caveat. Finch and Habitica validated gamified habit tracking years ago and are loved by exactly the users Levla recruited its testers from. Levla\u2019s edge is craft \u2014 18 skills, hand-drawn animation, guilds, a trading post \u2014 and craft can be copied by anyone willing to spend a year, which is precisely what Edwin did. What is documented is the shape of a good outcome in a crowded category: pick a proven idea, add the twist nobody else has, recruit your first users from the incumbents\u2019 own communities, ship where the paying users are, and price so enthusiasm turns into cash upfront. The question to watch is the one every upfront-revenue app faces: when the lifetime cohort is a year old, does the monthly number hold?</p>"
+  }
+ ],
+ "slug": "levla-story"
+}
