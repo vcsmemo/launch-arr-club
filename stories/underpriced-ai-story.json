@@ -1,0 +1,70 @@
+{
+ "dek": "Frank Kratzer built a photo-pricing tool for his reseller wife on nights and weekends, next to a full-time job. Eleven months later it does about $4,500 a month, Stripe-verified, with no ads.",
+ "founder": "Frank Kratzer",
+ "headline": "How Underpriced AI makes about $4,500 a month pricing thrift-store finds from a photo",
+ "key_numbers": [
+  {
+   "label": "MRR (Dec 2026)",
+   "value": "~$4,500"
+  },
+  {
+   "label": "Peak month (Jul 2026)",
+   "value": "$5.9K"
+  },
+  {
+   "label": "Paying subscribers",
+   "value": "~350"
+  },
+  {
+   "label": "First month (Jan 2026)",
+   "value": "$98"
+  },
+  {
+   "label": "AI cost per scan",
+   "value": "~8\u20139\u00a2"
+  }
+ ],
+ "meta_description": "Underpriced AI makes about $4,500 a month pricing secondhand goods from a photo. Frank Kratzer built it for his reseller wife alongside a day job; revenue is Stripe-verified.",
+ "playbook": [
+  {
+   "title": "Build for one real user in the house",
+   "detail": "Wendy Kratzer buys at estate sales and thrift stores and sells every week. Every feature answers a step in her actual workflow, and she is now co-founder."
+  },
+  {
+   "title": "Price by the scan, not by the seat",
+   "detail": "Plans meter scans \u2014 $8.99 for 45 \u2014 and packs from $2.99 catch occasional sellers. The unit of pricing is the unit of value, and the unit of cost."
+  },
+  {
+   "title": "Make the first scan free and complete",
+   "detail": "No card, full result. For a tool whose promise is \"see what it sold for\", the demonstration is the product."
+  },
+  {
+   "title": "Grade your own prices in public",
+   "detail": "The site sets its estimates beside real sales every week and publishes the result win or lose \u2014 trust as a growth channel in a sceptical niche."
+  }
+ ],
+ "product_name": "Underpriced AI",
+ "product_slug": "underpriced-ai",
+ "published": "2026-12-15",
+ "revenue": "$4.5K MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "A tool for the seller in the family",
+   "body_html": "<p>Frank Kratzer is a software engineer with roughly thirty years of experience, based in San Jose, who still holds a full-time job. His wife Wendy resells: estate sales, thrift stores, a table of finds that each need researching before they can be listed. That research \u2014 what is this, what did the last ones sell for, what should the listing say \u2014 is where a reseller's hours go, and it is the workflow Frank set out to compress. Underpriced AI takes one photo, identifies the item, pulls recent sold listings for the same thing with links the seller can open, returns a value range rather than a single confident guess, and writes the listing ready to publish to eBay or fill into another marketplace's form. Wendy sells with it every week and is now named co-founder, \"the seller in the family\"; Frank builds.</p><p>The product is priced the way resellers think. The first scan is free and shows the full result. Starter is $8.99 a month for 45 scans, Pro $14.99 for 100 with automatic price drops on listings that sit, Pro Plus $28.99 for 240 with inventory tools, and scan packs from $2.99 for five scans serve people who price a few things now and then and never expire. The site says more than 7,100 people have priced over $3.4M of items, backed by 3.6M-plus sold listings, and \u2014 the detail that tells you who this is for \u2014 it grades its own prices in public every week against real sales, publishing the result win or lose. In a niche full of tools that promise magic valuations, showing your misses is a positioning choice.</p>"
+  },
+  {
+   "heading": "Eleven months, nights and weekends",
+   "body_html": "<p>The timeline is unglamorous and fully public. First commit in late December 2025, first paying customers in January 2026, $98 in the opening month. Frank wrote the code with Claude Code and posted build-in-public updates on Indie Hackers as it grew: $149 in February, $809 in March, about $1.9K in April, when a weekly update put it at $589 MRR with 36 paying subscribers and 842 total users. By June monthly revenue was about $4.4K, July peaked at $5.9K, and the autumn settled into a $4\u20135K band \u2014 $5.1K in October, a Stripe-verified $4.3K over the 30 days to 22 November. In his December 2026 Indie Hackers interview, Frank put the business at roughly $4,500 in monthly recurring revenue plus scan packs, about 9,900 accounts and around 350 paying subscribers, profitable on reported costs, still nights-and-weekends, with no ad spend at any point.</p><p>Under the hood, a scan is a small pipeline: a vision model identifies the item from the photo, search finds recent sold listings across eBay and other marketplaces, and eBay sold data acts as a third check before the range and listing are written. Since April 2026 every photo scan runs on a stronger model chosen for accuracy over cost \u2014 a decision that only makes sense once you see the March story below. Barcode scans, for items that have one, cost a fraction of a photo scan. None of this is defensible technology in the abstract; the moat, such as it is, is a workflow tuned by a working seller and a public accuracy record competitors would have to match.</p>"
+  },
+  {
+   "heading": "The complaint that exposed the real cost",
+   "body_html": "<p>The most useful post in the archive is titled, in effect, \"a customer complaint exposed that I was losing money on every scan\". In March 2026, fixing a billing issue a customer was angry about, Frank checked his actual API costs and found each scan cost about $0.52 \u2014 not the $0.05 his own tracking claimed, roughly ten times more. At the then price of $9 a month for 45 scans, a subscriber who used them all cost him about $11 more than they paid. Heavy users were a loss centre wearing a growth costume. The fix was unglamorous: proper metering, shorter prompts, fewer web searches, caching \u2014 and then, counterintuitively, moving every scan to a more expensive model, because accuracy is the product. The reported result is about eight to nine cents of AI cost per scan, total costs of roughly $1,900 over a recent 30 days, and a gross margin per scan Frank puts around 85% before his own time.</p><p>That episode is the business in miniature. A solo builder next to a day job cannot afford leaky unit economics, and the numbers he publishes \u2014 revenue verified through Stripe on Indie Hackers, costs and margins self-reported \u2014 let a reader check the shape rather than trust a headline. Pricing followed the same logic: cheap scan packs were found to undercut the subscription, so pack pricing was adjusted; the tiers now step from 20 cents a scan down to 12, with packs at 28 to 60 cents for people who value flexibility over volume. It is metering as strategy, learned from a complaint.</p>"
+  },
+  {
+   "heading": "What the numbers don't prove",
+   "body_html": "<p>Start with what is verified and what is not. The revenue line is Stripe-verified through Indie Hackers; almost everything else \u2014 accounts, subscribers, margins, costs, the $3.4M of items priced \u2014 is founder-reported. The revenue itself has already shown its ceiling for now: a $5.9K July, then a $4\u20135K plateau, which is either a niche finding its size or a distribution problem word of mouth alone will not solve. There is also a name problem Frank has chosen to live with: another reselling service uses \"Underpriced\", the site carries a not-affiliated note, and searchers can land in the wrong place. And the whole business rests on two people, one of whom has a day job \u2014 support quality is praised in the site's reviews, but it is praised because Frank personally answers.</p><p>None of that makes it a failure; it makes it a specific, legible kind of success. About $4,500 a month of recurring revenue, a few hundred paying subscribers, costs in the low thousands, no investors, no ads, no team to manage \u2014 built in eleven months of evenings for a user who sleeps in the same house. The question the next year answers is whether a tool this precisely fitted to one workflow can widen without losing the fit: more marketplaces, more seller types, maybe the estate-sale and yard-sale finder already in the Pro tier. The documented lesson is narrower and more useful. Pick a workflow you can watch at your own kitchen table, charge by the unit of work, publish your accuracy, and check your real costs before your customers do it for you.</p>"
+  }
+ ],
+ "slug": "underpriced-ai-story"
+}

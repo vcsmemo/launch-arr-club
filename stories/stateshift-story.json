@@ -1,0 +1,71 @@
+{
+ "dek": "Jonny Miller had never written code. When his anxiety app stalled and its developers left, he rebuilt it himself with AI tools \u2014 and monthly sales went from $1\u20132K to about $16K.",
+ "founder": "Jonny Miller",
+ "founder_x": "jonnym1ller",
+ "headline": "How Stateshift makes $8,551 MRR after a non-coder rebuilt his own anxiety app",
+ "key_numbers": [
+  {
+   "label": "MRR (14 Dec 2026)",
+   "value": "$8,551"
+  },
+  {
+   "label": "Sales, last 30 days",
+   "value": "$16,181"
+  },
+  {
+   "label": "Paying subscribers",
+   "value": "1,195"
+  },
+  {
+   "label": "Monthly sales, Sep 2026",
+   "value": "$15,795"
+  },
+  {
+   "label": "Price",
+   "value": "$49.99/yr"
+  }
+ ],
+ "meta_description": "Stateshift makes $8,551 MRR from a 15-day anxiety app. Founder Jonny Miller, a non-coder, rebuilt it with AI tools and took monthly sales from $1\u20132K to about $16K.",
+ "playbook": [
+  {
+   "title": "Sell the affordable version of your own course",
+   "detail": "Miller's Nervous System Mastery course costs about $1,500. Stateshift is the same material distilled into 15 days for $49.99 a year \u2014 for everyone who said they could not afford the course."
+  },
+  {
+   "title": "Rebuild it yourself when the team leaves",
+   "detail": "A non-coder with AI coding tools replaced a stalled two-developer app in weeks, including a personalised onboarding quiz feeding the paywall."
+  },
+  {
+   "title": "Price yearly and quarterly only",
+   "detail": "No monthly plan. Cash lands upfront, MRR understates sales, and the 30-day number runs about double the recurring figure."
+  },
+  {
+   "title": "Pay creators flat, not per post",
+   "detail": "About $1,000 a month for daily posts or $500 for every other day \u2014 a fixed distribution line item, still being tuned."
+  }
+ ],
+ "product_name": "Stateshift",
+ "product_slug": "stateshift",
+ "published": "2026-12-15",
+ "revenue": "$8.5K MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "The course people could not afford, as an app",
+   "body_html": "<p>Jonny Miller co-founded a startup called Maptia in 2012, then spent years coaching early-stage founders. His current business is Nervous System Mastery, a course on calming the body's stress response that runs twice a year and costs about $1,500. On the Stateshift site he writes that his interest in anxiety began with a painful personal loss, followed by half a decade of retreats, neurofeedback clinics and breathwork. The app exists for a commercial reason he states plainly: people kept telling him they wanted to learn the material but could not afford the course. Stateshift distils it into a 15-day guided journey on iPhone and Android \u2014 three five-day stages, a short lesson and a five-to-ten-minute audio practice each day, two-to-four-minute practices for any moment, weekly small experiments, and a library of 25-plus guided sessions including NSDR, yoga nidra and sleep soundscapes.</p><p>The pricing is as deliberate as the format. The app is free to download, the first journey session and daily check-ins are free, and Premium is sold only as a quarterly or yearly subscription inside the app \u2014 $24.99 a quarter or $49.99 a year on the standard tiers, with higher-priced variants and three-day trials for some users. There is no monthly plan and no web checkout. The site states clearly that Stateshift is not a replacement for professional medical care; this story is about the business, not a claim that the app works. It holds 4.8 stars from about 120 US App Store ratings, in a Health &amp; Fitness category crowded with meditation incumbents.</p>"
+  },
+  {
+   "heading": "The developers left, so the founder learned to ship",
+   "body_html": "<p>The first version of Stateshift was written by two of Miller's friends, Cassius and George. It worked, up to a point: revenue peaked around $5,000 a month and then stalled, and when the developers moved on they handed Miller the code. Miller says he had never written code. What he did next is the story's hinge: over a few weeks, working through conversations with AI coding tools, he rebuilt and redesigned the app himself \u2014 including an onboarding quiz that now feeds a personalised paywall \u2014 on a $200-a-month AI subscription he describes as most of his tool spending. In his Starter Story interview published 2 December 2026, he told it as a non-coder learning to build; the revenue record tells the same story in numbers.</p><p>Monthly sales sat around $1,000 to $1,900 from February to July 2026 \u2014 the stalled version, still collecting. After the rebuild they jumped: $10,390 in August, $15,795 in September, $14,076 in October, $13,757 in November. A payment-verified snapshot updated 14 December 2026 showed $16,181 of sales in the last 30 days, $8,551 in monthly recurring revenue across 1,195 paying subscribers, and $134,612 all-time. Miller's own figure in the interview \u2014 about $14,000 to $15,000 a month in the last couple of months \u2014 sits comfortably inside the verified record, which is not always true of founder interviews. The gap between $16K of 30-day sales and $8.5K of MRR is the pricing model: yearly and quarterly cash lands at once and spreads thin in recurring terms, and the sales figure is gross, before Apple and Google take their cut.</p>"
+  },
+  {
+   "heading": "Distribution: an audience, plus paid creators",
+   "body_html": "<p>Miller did not start from zero, and the honest version of this story says so. He brought a newsletter of 15,000 to 20,000 readers, about 24,000 followers on X, a course business with paying students, and years of founder-coaching relationships. That audience supplied the first testers and probably the first subscribers. On top of it he buys distribution in a simple, old-fashioned way: creators paid a flat monthly fee to post about the app \u2014 about $1,000 a month for daily posts, $500 for every other day \u2014 with the structure, by his own account, still being worked out. Against roughly $14\u201316K of monthly sales, that is a meaningful but survivable line item, and it is the kind of channel a solo operator can actually manage: fixed cost, no auction, no dashboard archaeology.</p><p>The rest of the stack is equally lean. Purchases run through the app stores with a subscription backend that is free until revenue crosses a few thousand a month; the AI coding subscription is the main tool cost; there is no team. The December cohort of the 15-day challenge started on 1 December, which suggests the journey format doubles as a marketing rhythm \u2014 a start date gives creators something to post about and users a reason to begin now rather than someday. Whether cohorts retain better than rolling starts is exactly the kind of number that is not public, and it matters, because a 15-day product has a built-in churn question: what happens on day sixteen?</p>"
+  },
+  {
+   "heading": "What the numbers don't prove",
+   "body_html": "<p>Three caveats, in descending order of importance. First, efficacy: mental-health apps are a crowded and lightly regulated market, health authorities advise treating them as a supplement to professional care, and nothing in the public record \u2014 not the 4.8 stars, not the testimonials on the site, not the revenue \u2014 measures whether users' anxiety improves. Second, durability: the verified record shows four strong months after a rebuild, bought partly with creator spend and launched into an existing audience. Yearly subscribers renew, or do not, a year from now; the 15-day format must convert finishers into library users; and creator pricing that works at $500\u2013$1,000 a month may not hold as the channel matures. Third, concentration: this is one person, a non-coder maintaining a health app with AI assistance, which is either the future arriving early or a maintenance risk, depending on the month.</p><p>What is documented is still remarkable. A stalled app doing $1\u20132K months became a business doing roughly $16K of sales in 30 days because its founder \u2014 a coach, not an engineer \u2014 rebuilt it himself when the engineers left, priced it as the affordable tier of his own $1,500 course, and paid creators a flat fee to distribute it. The transferable lesson is not \"anyone can code now\", though Miller is evidence for a version of that. It is that the constraint had quietly moved: the scarce asset was never the code, it was the decade of material, audience and trust that the code was packaging. When packaging got cheap, the asset finally got its price.</p>"
+  }
+ ],
+ "slug": "stateshift-story"
+}

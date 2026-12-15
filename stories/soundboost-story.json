@@ -1,0 +1,71 @@
+{
+ "dek": "Berkan Cesur spent two years making almost nothing from an AI mastering tool for musicians. Then he took the signup wall off the free tools, and it reached $39K MRR.",
+ "founder": "Berkan Cesur",
+ "founder_x": "berkan_cesur",
+ "headline": "How SoundBoost makes $39K MRR mastering tracks from plain-language prompts",
+ "key_numbers": [
+  {
+   "label": "MRR (11 Dec 2026)",
+   "value": "$39,087"
+  },
+  {
+   "label": "Revenue, last 30 days",
+   "value": "~$71.7K"
+  },
+  {
+   "label": "Active subscriptions",
+   "value": "3,135"
+  },
+  {
+   "label": "All-time revenue",
+   "value": "$448,997"
+  },
+  {
+   "label": "First $80K",
+   "value": "21 months"
+  }
+ ],
+ "meta_description": "SoundBoost makes $39K MRR mastering music with plain-language prompts. Turkish musician Berkan Cesur survived two flat years, then removed the signup wall and grew.",
+ "playbook": [
+  {
+   "title": "Remove the door in front of the wow",
+   "detail": "Upload a track and hear it mastered with no account; pay only to download. The free stem splitter needs no signup either. Conversion happens after the magic, not before."
+  },
+  {
+   "title": "Free tools as the funnel",
+   "detail": "A LUFS meter, vocal remover and mastering preview rank in search and feed the subscription \u2014 utility pages doing the work ads would."
+  },
+  {
+   "title": "Price like a hobby, sell like a tool",
+   "detail": "Unlimited mastering and stems for $16 a month or $48 a year. At roughly $12 average per subscriber, thousands of musicians beat a few studios."
+  },
+  {
+   "title": "Keep the engine absurdly cheap",
+   "detail": "Mastering runs on a Mac mini in a data centre for about $150 a month. The expensive line is video models, not the core product."
+  }
+ ],
+ "product_name": "SoundBoost",
+ "product_slug": "soundboost",
+ "published": "2026-12-15",
+ "revenue": "$39K MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "Mastering you talk to",
+   "body_html": "<p>Berkan Cesur introduces himself as a musician first: \"my name is Berkan Cesur, I make music and I'm founder of SoundBoost.\" He releases dark synth and metal albums, and his June 2024 record credits its mastering to his own tool. That tool, SoundBoost \u2014 formerly Diktatorial \u2014 is an AI studio for people who make music. The flagship is mastering steered by words instead of presets: upload a track, type \"I want to sound like Billie Eilish\" or \"wide stereo field\", or paste a Spotify link as a reference, and get a polished master back in seconds. Around it sit a stem splitter and vocal remover, a visual creator and, since late summer 2026, a music video generator \u2014 the last of which began because Cesur's wife wanted a video for one of her tracks and became its first tester. One subscription covers web, iPhone, iPad and Android; the site counter passed 769,000 masterings in December 2026.</p><p>The pricing is set for bedroom producers, not studios. Unlimited mastering and stems cost $16 a month or $48 a year; Unlimited Plus, with bulk mastering and priority processing, is $24 a month or $72 a year; a smaller Pro tier sits below. The preview is free and needs no account \u2014 you pay when you want to download. Free tools surround the product: a LUFS meter, a vocal remover, a loudness-penalty checker, a mastering preview, all usable without signup. Cesur says the company built its own audio model, the only mastering model, to his knowledge, that accepts conversational input. Whether or not that claim survives scrutiny, the interface bet is clear: musicians describe sound in words long before they learn what a compressor threshold is.</p>"
+  },
+  {
+   "heading": "Two flat years, then the door came off",
+   "body_html": "<p>Cesur is not a first-time founder, and the earlier chapter matters. A Turkish prediction-market platform he built reached about 1.5 million users and raised roughly $300,000 before going bankrupt; he has been founding companies for more than fifteen years and, by his own account in a customer story, has always done everything himself down to writing his own SQL. He quit his job in late 2022 and launched Diktatorial Suite on 8 February 2024. The first month brought about $200 from ten paid subscriptions, with no ad spend. Then, for a long time, almost nothing: the first $80,000 of revenue took 21 months. Reddit distribution mostly resulted in bans. A move from the .ai domain to .com hurt organic search badly enough that he reverted it, watching the traffic chart collapse and recover.</p><p>The inflection, as Cesur told it in his Starter Story interview published 9 December 2026, was not a better model. It was removing the door in front of the product: no registration before mastering, hear the result first, pay to download; a free stem splitter on a page with no signup at all. The following four months produced about $165,000. In the interview he reported roughly $46,000 of revenue in the previous 30 days, monthly recurring revenue nearing $38,000, around 250,000 users and about 3,200 paying subscribers. A payment-verified snapshot read on 11 December put the business higher still \u2014 $39,087 MRR across 3,135 active subscriptions, about $71.7K in the last 30 days, $448,997 all-time \u2014 and by 14 December MRR had ticked to about $39.4K. The interview was recorded earlier than the snapshot; both describe the same steep curve.</p>"
+  },
+  {
+   "heading": "A Mac mini, a cheap stack, and word of mouth",
+   "body_html": "<p>The cost structure is the other half of the story. The mastering engine \u2014 the core product \u2014 runs on a Mac mini in a data centre for about $150 a month. Total costs run roughly $10,000 a month, most of it third-party video models for the music video generator, on a stack that is almost entirely Python with Next.js on the front end. Against $39K of MRR, that is a business with real margin even before counting the founder's own time, and it explains how $4-a-month annual pricing can work: the marginal master costs almost nothing, so the funnel can be generous. Free tools rank in search for exactly the phrases musicians type \u2014 vocal remover, LUFS meter \u2014 and each one is a door with no lock on it.</p><p>Growth, by Cesur's account, is word of mouth and those free tools, with zero ad spend. The average subscriber pays roughly $12 a month, which means the business is a volume game: thousands of hobbyists and semi-pros renewing a cheap subscription because the tool is in their release workflow. His own releases are part of the proof \u2014 the editorial picks on the homepage include his tracks, original beside mastered \u2014 and the artist-first framing (\"made by musicians\", \"proudly developed by nerdy musicians\") is aimed at a community that distrusts both major-label gatekeeping and generic AI tools. In a market where the incumbents sell mastering as a technical service, SoundBoost sells it as a conversation.</p>"
+  },
+  {
+   "heading": "What the numbers don't prove",
+   "body_html": "<p>The revenue is payment-verified, which puts it ahead of most founder claims; the user count, the marketing channels and the \"only conversational mastering model\" line are founder-entered or founder-stated. The 30-day revenue running at nearly double MRR deserves a reader's attention: annual plans and one-off purchases are pulling cash forward, which is healthy for the bank account and weaker evidence of durability than the MRR line alone. No public number discloses churn, refunds, or how many of the roughly 250,000 users ever paid \u2014 at 3,135 subscriptions, conversion is around one percent, so the funnel has to keep refilling from search and word of mouth. And the distribution history cuts both ways: a founder banned from Reddit and burned by a domain migration is one algorithm change away from another flat year.</p><p>There is also the question of what, exactly, is defensible. Prompt-guided mastering is an interface idea; larger audio companies can copy an interface. What they cannot copy quickly is two years of accumulated search presence on free tools, a catalogue of 769,000 masterings, and a founder whose own albums demonstrate the product to the exact community it serves. Cesur's documented path \u2014 bankrupt first company, two flat years, then growth from removing friction rather than adding features \u2014 is the transferable part. Most tools put a door in front of the moment of magic and call it a funnel. SoundBoost took the door off, let strangers hear their own track transformed, and charged at the download. The $39K MRR is what that decision was worth.</p>"
+  }
+ ],
+ "slug": "soundboost-story"
+}
