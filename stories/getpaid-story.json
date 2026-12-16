@@ -1,0 +1,66 @@
+{
+ "dek": "Spencer Sherr and Kareem Alaiwat failed twice by building first. For GetPaid they spent months signing creators as equity partners before launch \u2014 then made $10,000 in 48 hours.",
+ "founder": "Spencer Sherr",
+ "headline": "How GetPaid reached $30K a month by securing distribution before writing the launch plan",
+ "key_numbers": [
+  {
+   "label": "Monthly revenue (Nov 2026)",
+   "value": "~$30,000"
+  },
+  {
+   "label": "First 48 hours",
+   "value": "$10,000"
+  },
+  {
+   "label": "First 60 days",
+   "value": ">$100,000"
+  },
+  {
+   "label": "Monthly active users",
+   "value": "20,000"
+  },
+  {
+   "label": "Meta ad spend",
+   "value": "~$15,000/mo"
+  }
+ ],
+ "meta_description": "GetPaid makes about $30,000 a month helping Americans claim settlements and unclaimed property. Two student founders signed creators as equity partners before launch.",
+ "playbook": [
+  {
+   "title": "Solve distribution before building",
+   "detail": "Two failed apps taught the founders that software was not the bottleneck. Creator partnerships were secured before launch, not after."
+  },
+  {
+   "title": "Give creators equity, not a fee",
+   "detail": "Sam and Addison Jarman joined as equity partners, aligning their content with the app's revenue instead of a one-off sponsorship."
+  },
+  {
+   "title": "Enter a validated category",
+   "detail": "Competitors like Claim and Settlemate already had paying customers; Sensor Tower data replaced guesswork about demand."
+  },
+  {
+   "title": "Use organic as the ad test bed",
+   "detail": "Winning organic videos become Meta partnership ads, five or six creatives at a time, so paid spend follows proven content."
+  }
+ ],
+ "product_name": "GetPaid",
+ "product_slug": "getpaid",
+ "published": "2026-12-16",
+ "revenue": "$30K/mo",
+ "revenue_label": "Monthly revenue (Nov 2026)",
+ "sections": [
+  {
+   "heading": "Two failures, both about distribution",
+   "body_html": "<p>Spencer Sherr is a computer-science student at Princeton. He and co-founder Kareem Alaiwat have been building apps together since they were sophomores in high school, and their first two serious attempts both died the same death. SpareLot, a self-storage marketplace, could not gather enough users in individual geographic areas to make a marketplace work. Derm AI, an AI skincare app, could not find a customer-acquisition strategy that paid back on their limited starting capital. In both cases, by Sherr's own retrospective, they focused on development and treated marketing as an afterthought \u2014 they knew how to build software and assumed users would follow. The conclusion he carried into the next attempt was blunt: distribution is everything, and the time to figure out how customers arrive is before writing a single line of code.</p><p>GetPaid itself is a deliberately unoriginal product. It is a mobile app that helps Americans discover money they may be owed through class-action settlements, unclaimed property and refunds, and files the claims for them \u2014 no paperwork, no lawyers, in the site's phrasing. In the summer of 2025 the founders noticed a growing category of claim-finding apps, used Sensor Tower to study the estimated revenue, downloads and rankings of competitors such as Claim, Settlemate and Payout, and concluded that a market of paying customers already existed. The concept also had obvious viral mechanics: content about free money people are owed practically writes its own hook. The subscription pricing is $39.99 a year or $9.99 a week, and subscriptions are the entire revenue model. Nothing about the product required inventing a category. Everything depended on who would put it in front of millions of people.</p>"
+  },
+  {
+   "heading": "Equity for creators, $10,000 in 48 hours",
+   "body_html": "<p>So Sherr spent months doing the unglamorous work first: cold-emailing hundreds of finance creators, absorbing rejections, and following up six or seven times with some who never replied. The partnerships he eventually signed \u2014 creators Sam and Addison Jarman \u2014 were structured as equity, not paid promotion, on the theory that owners make different content than sponsors. The first promotion, an Instagram video to Addison Jarman's roughly 2.1 million followers, drew over 400,000 views, 40,000 comments and 4,000 shares, and was distributed across TikTok and Facebook as well. GetPaid made $4,000 on its first day and $6,000 on its second. Within 60 days it had generated over $100,000 in revenue, reached 20,000 monthly active users and ranked among the top 150 finance apps in the US App Store. The mechanics underneath are standard consumer-app plumbing used carefully: ManyChat to send download links to commenters, AppsFlyer OneLinks to attribute installs across creators and platforms.</p><p>In his Starter Story interview published 29 November 2026, Sherr put current revenue at approximately $30,000 a month, all from subscriptions. About 80% of acquisition still comes from organic social content; the rest is paid, roughly $15,000 a month on Meta ads at an average of about $20 per paying subscriber. The paid strategy is an extension of the organic one \u2014 the best-performing organic videos are repurposed as Meta partnership ads, typically five or six creatives tested at once, with the algorithm given time to learn before a creative is killed or scaled. His best single ad, he says, acquired about 600 paying subscribers, and his best organic video \u2014 1.6 million views, 100,000 comments \u2014 produced roughly $10,000 of revenue in a day. The funnel numbers he shared are a 39.2% App Store page conversion rate, 10\u201311% of downloads becoming paying subscribers, average revenue per user of $3.20 and per paying user of about $32.</p>"
+  },
+  {
+   "heading": "What the numbers don't prove",
+   "body_html": "<p>The honest caveats are substantial, and they start with sourcing: every figure here is founder-reported in a single interview, with no payment-verified revenue feed in public, and profit is nowhere disclosed. Against roughly $30,000 a month of revenue stand about $15,000 a month of Meta ads, App Store fees, and creator partners who own equity \u2014 the actual margin could be healthy or thin, and the public record does not say. The pricing deserves scrutiny too: a $9.99 weekly plan beside a $39.99 yearly one is aggressive for a service whose underlying claims are frequently free to file directly with a settlement administrator or a state unclaimed-property office, and neither churn nor refund rates are published. Consumer subscription apps in finance-adjacent categories also live at the mercy of platform policy, ad costs and the supply of settlements themselves. A business acquiring users at $20 a head into a $32 average revenue per paying user has very little room for any of those variables to move the wrong way.</p><p>None of that erases the transferable lesson, which the founders state plainly and earned the expensive way. They would rather own a smaller percentage of a business that works than all of one that goes nowhere, and the equity they gave creators is what bought the first 48 hours. The idea was copied from a validated category on purpose; the advantage was approaching distribution differently, and doing the months of cold outreach before launch rather than after. For every founder who builds first and markets later, GetPaid is a clean counterexample with receipts attached \u2014 two dead apps, hundreds of unanswered emails, then $10,000 in two days. Whether the subscription economics endure is unproven. That distribution, secured in advance, can make an unoriginal product work is not.</p>"
+  }
+ ],
+ "slug": "getpaid-story"
+}

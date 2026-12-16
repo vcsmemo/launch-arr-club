@@ -1,0 +1,66 @@
+{
+ "dek": "Petar Georgiev lost money on side projects for years, then built a social scheduler in a saturated market next to a full-time job. In December 2026 he reported \u20ac10,019 MRR, grown mostly on Google.",
+ "founder": "Petar Georgiev",
+ "headline": "How PostFast reached \u20ac10K MRR in a saturated market by winning on search and reliability",
+ "key_numbers": [
+  {
+   "label": "MRR (3 Dec 2026)",
+   "value": "\u20ac10,019"
+  },
+  {
+   "label": "MRR (Aug 2026)",
+   "value": "\u20ac5,400"
+  },
+  {
+   "label": "Paying teams",
+   "value": "390+"
+  },
+  {
+   "label": "Platforms",
+   "value": "11"
+  },
+  {
+   "label": "Starter plan",
+   "value": "\u20ac15/mo"
+  }
+ ],
+ "meta_description": "PostFast reached \u20ac10,019 MRR scheduling posts across 11 platforms. Solo founder Petar Georgiev lost money on side projects for years, then grew on SEO next to a day job.",
+ "playbook": [
+  {
+   "title": "Enter a proven, saturated market",
+   "detail": "Georgiev did not validate demand \u2014 Buffer and Hootsuite had already done that. He competed on ease of use, speed and fewer failed posts instead of novelty."
+  },
+  {
+   "title": "Let SEO compound",
+   "detail": "Alternative and comparison pages, money pages and free tools bring most customers. Launches, directories and building in public brought almost none."
+  },
+  {
+   "title": "Raise prices to look credible",
+   "detail": "His initial prices were too low; raising them increased revenue and brought in more customers, because cold search traffic reads cheap as bad."
+  },
+  {
+   "title": "Treat platform approvals as the moat",
+   "detail": "Each platform approval takes 20\u201330 days and rejections add weeks. A clone can be vibe-coded; eleven approved integrations cannot."
+  }
+ ],
+ "product_name": "PostFast",
+ "product_slug": "postfast",
+ "published": "2026-12-16",
+ "revenue": "\u20ac10K MRR",
+ "revenue_label": "MRR (Dec 2026, EUR)",
+ "sections": [
+  {
+   "heading": "The navy officer who kept losing money on side projects",
+   "body_html": "<p>Petar Georgiev is a Bulgarian software engineer who first studied to become a navy officer and ship's captain, then switched to remote software work and spent his nights and weekends building projects of his own. For a long time, by his own blunt account, those projects were a way to pay for the privilege of working: he lost money every month for the first three to four years, including one project built behind closed doors for over two years on expensive cloud infrastructure, because he did not yet know cheaper hosting existed. The lesson he took from that period was to ship and iterate rather than polish in private. PostFast came from a smaller, more ordinary frustration. He needed a social media scheduler to promote his own work, tried the existing tools, and found them either too expensive or missing the functionality, user experience and speed he wanted. His reasoning was almost anti-startup: the market was saturated, but saturation meant proven demand. If the tools he was trying were making money, he asked, why couldn't his?</p><p>He built the first version in a few months of nights and weekends, reusing template projects of his own to move faster, and aimed at three things: ease of use, speed, and fewer failed posts. That last one is the category's quiet tax \u2014 media that a platform rejects at publish time \u2014 so PostFast pre-processes every image and video before sending. The product now schedules across 11 platforms, from Instagram and TikTok to LinkedIn, Bluesky and Google Business Profile, priced per plan rather than per channel or seat: \u20ac15 a month for four accounts, \u20ac29 for twelve, \u20ac49 for thirty, with agency tiers above that, a seven-day trial with no card, and the REST API and an MCP server included on every plan. The site claims more than 5,700 creators and over 390 paying teams in 50 countries.</p>"
+  },
+  {
+   "heading": "Profitable in half a year, five figures in December",
+   "body_html": "<p>The numbers Georgiev has reported in public trace a clean climb. PostFast turned profitable in about half a year. In April 2026 he reported roughly \u20ac4,000 in monthly recurring revenue. In his August 2026 Indie Hackers interview the figure was \u20ac5,400 MRR, and he described early expenses of roughly \u20ac350\u2013400 a month \u2014 accounting, hosting, domains and an X API bill he calls quite expensive and rising \u2014 carried by his full-time job. On 3 December 2026 he posted on X that PostFast had reached \u20ac10,019 MRR, with a dashboard screenshot showing \u20ac7,695 for the previous period, and noted the context plainly: solo, a full-time remote job lead role, a child under two, and four to five years of trying to get to that point. Every figure in that sequence is founder-reported; the December number rests on his own screenshot rather than an independently verified payment feed, and it is denominated in euros, which dollar headlines tend to flatten.</p><p>The channel behind the climb is unfashionable. Georgiev says he hates marketing but likes SEO, and that search is where he gets most \u2014 maybe all \u2014 of his customers: backlink outreach, on-site optimization, alternative and comparison pages aimed at the giants' keywords, money pages and free tools, compounding over months in a niche where incumbents have twenty years of authority. The launch playbook, by contrast, failed in public. Product Hunt, directories and building in public produced, by his account, almost nothing \u2014 perhaps a few customers from X, one of whom is still a power user. One pricing change did work: his initial prices were quite low, and raising them increased both revenue and customer count, because cold leads from search read a low price as a bad product. The other growth asset is human and unscalable \u2014 he writes personal emails to customers and answers support himself, usually within a few hours, and follows up after fixes.</p>"
+  },
+  {
+   "heading": "The moat is paperwork",
+   "body_html": "<p>The most interesting part of Georgiev's account is his theory of defensibility, because it has nothing to do with features. A social scheduler, he concedes, can be vibe-coded. What cannot be vibe-coded is the infrastructure of permission underneath it: each platform approval now takes 20 to 30 days, a rejection adds another twenty-plus, and without those approvals a product simply cannot post to its customers' accounts. Eleven platforms means eleven queues, eleven rulebooks for media formats and rate limits, and years of accumulated edge cases in parsing, validating and reformatting images and video \u2014 work he describes as months of effort even with AI help, with FFmpeg singled out as genuinely hard. The stack underneath is conventional \u2014 Next.js, React, NestJS services, Redis queues after Kafka proved a poor fit \u2014 and he runs his own product, SendHeron, for email. The barrier is not cleverness; it is elapsed time inside other companies' approval processes.</p><p>That framing also names the risks honestly. The platforms are gatekeepers who can change terms, prices or access at any time, and the X API has already become a material, rising cost. The category is crowded with well-funded incumbents and a strong open-source alternative, which caps pricing power even as it validates demand. And the business is one person with a day job and a toddler: support quality is a selling point precisely because the founder answers, which is also a ceiling. None of the public numbers disclose churn, margins after platform fees, or how much of the December jump is seasonal. What the record does show is a repeatable shape for a certain kind of builder \u2014 years of losing side projects, then a boring tool in a proven market, priced a little higher than feels comfortable, distributed through search pages that compound, and defended by the unglamorous paperwork nobody wants to redo.</p>"
+  }
+ ],
+ "slug": "postfast-story"
+}

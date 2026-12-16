@@ -1,0 +1,66 @@
+{
+ "dek": "RightMessage raised over $500,000, reached $30K MRR, then nearly crashed. Brennan Dunn bought out his partner, rebuilt it alone over a year, and got back to $30K MRR on $1K a month of expenses.",
+ "founder": "Brennan Dunn",
+ "headline": "How RightMessage came back from near failure to $30K MRR with one founder and a full rewrite",
+ "key_numbers": [
+  {
+   "label": "MRR after relaunch (Apr 2026)",
+   "value": "~$30,000"
+  },
+  {
+   "label": "Monthly expenses",
+   "value": "~$1,000"
+  },
+  {
+   "label": "Originally raised",
+   "value": ">$500,000"
+  },
+  {
+   "label": "Affiliates",
+   "value": "1,000+"
+  },
+  {
+   "label": "Grow plan",
+   "value": "$99/mo"
+  }
+ ],
+ "meta_description": "RightMessage is back to about $30K MRR after nearly crashing. Brennan Dunn bought out his partner, rebuilt it solo over a year, and runs it on $1K a month of expenses.",
+ "playbook": [
+  {
+   "title": "Be your own first customer",
+   "detail": "Dunn built personalization for his own 50,000-subscriber business first; Gumroad and Teachable then hired him to implement it."
+  },
+  {
+   "title": "Collect the data you need",
+   "detail": "The original product assumed customers had segmentation data. Adding surveys and quizzes created the data the personalization ran on."
+  },
+  {
+   "title": "Rewrite when the codebase is the ceiling",
+   "detail": "A year of rebuilding with zero new features was brutal, but the old code held everything back; the relaunch restored growth."
+  },
+  {
+   "title": "Build the partner channel early",
+   "detail": "Agencies implement RightMessage for clients and handle support; Dunn calls it the highest-leverage channel and wishes he had started there."
+  }
+ ],
+ "product_name": "RightMessage",
+ "product_slug": "rightmessage",
+ "published": "2026-12-16",
+ "revenue": "$30K MRR",
+ "revenue_label": "MRR (Apr 2026)",
+ "sections": [
+  {
+   "heading": "A 50,000-person email list and one generic landing page",
+   "body_html": "<p>Brennan Dunn is an American living in a small market town in England. Before RightMessage he built Double Your Freelancing, a courses-and-events business for freelancers and agencies with more than 50,000 email subscribers \u2014 and, like almost everyone, sent all of them to the same product landing pages. Freelancers earning $50,000 a year and agency owners earning $2 million saw identical copy, testimonials and recommended packages, even though Dunn's consulting background told him the message was the thing that mattered most. He started hacking together a solution for himself: custom code, Liquid templates in emails, duct tape. Conversions rose significantly. The hack put him on the radar of companies like Gumroad and Teachable, who hired him to implement the same personalization for them, and then the former CEO of Teachable called and offered to invest if Dunn would turn the solution into a SaaS product. RightMessage launched in 2018 with a cofounder, a team, money in the bank \u2014 a little over $500,000 raised in total \u2014 and an audience that already trusted him, which meant customers before there was anything to sell. They presold.</p><p>The early product did one thing: swap website content based on data from the customer's email platform. It reached roughly $30,000 to $35,000 in monthly recurring revenue within about a year. Then the flaw in the premise surfaced. Outside the enterprise, few companies \u2014 especially the creator and info-product businesses that were the original target market \u2014 actually had much segmentation data. The product was, in Dunn's phrase, a glorified if-this-then-that for dynamic websites, waiting for data its customers did not possess. Revenue slid below $20,000, the raised money ran out, the team shrank, and the business approached what he calls crash and burn. The fix that eventually mattered was conceptual before it was technical: if customers do not have the data, the product has to collect it. RightMessage grew into surveys and quizzes that ask visitors the right questions, store the answers, sync them back to the email platform, and use them to personalize both email campaigns and the website when identified people return.</p>"
+  },
+  {
+   "heading": "Buying back his own company and rewriting it alone",
+   "body_html": "<p>The hard reset came with a decision most founders avoid. Dunn bought out his business partner with personal savings \u2014 the terms were never disclosed \u2014 and spent the next year rebuilding RightMessage from scratch while still supporting existing customers on the old platform. That meant a year of zero new features for paying customers while burning through savings, with a four-year-old and an eight-month-old at home. He describes it as financially and emotionally brutal, and also as simply the right call: the old codebase held everything back. A little over a year after the relaunch, in his April 2026 Indie Hackers interview, he reported about $30,000 MRR and growing \u2014 the same revenue the original team had reached, this time run by one person on roughly $1,000 a month of expenses, which he calls more than profitable. The rebuilt product is priced per project rather than per visitor: Grow at $99 a month for popups, forms, quizzes, surveys and segmentation; Scale at $249 for website and email personalization measured against a holdback; Pro at $499 for page A/B tests and visitor profiles; every plan covering up to a million unique visitors a month.</p><p>Growth, in the second life of the company, runs on channels that compound slowly and convert personally. Content and education about email marketing and personalization build trust over years; YouTube videos showing specific use cases drive trials. The best conversion path remains a personal demo with Dunn himself, where a prospect watches their own website personalized live \u2014 effective, and an obvious bottleneck when the demo-giver is also the entire company. More than 1,000 affiliates earn 20% lifetime recurring commission, a channel that went quiet when he failed to equip them and is now being reactivated. The channel he is most excited about, and wishes he had built from day one, is agency partners: agencies sell RightMessage setup as a service to their clients, handle implementation and support, and every activated partner brings multiple customers without his direct involvement. Newsletter sponsorships in the email-marketing and growth space round out the mix.</p>"
+  },
+  {
+   "heading": "The comeback, and what remains unproven",
+   "body_html": "<p>The caveats should be stated as plainly as Dunn states his own. The $30,000 MRR is a rounded, founder-reported figure from one interview; there is no payment-verified revenue, published customer count, churn data or buyout documentation in public, and the short-term target he named \u2014 $40,000 MRR within a few months \u2014 is a goal, not a result. The original market is also moving against the company: course creators and info-product businesses, the 2018 target, are having their search traffic eaten by AI answers, so RightMessage is repositioning toward SaaS companies, direct-to-consumer brands and agencies, a transition Dunn describes as ongoing and hard. A solo operation on $1,000 a month of expenses is a remarkable margin story and a key-person risk in the same breath; he says he would like to scale the team again, which means spending the margin that makes the current numbers look so clean. And the agency channel, for all its leverage, is still being formalized rather than proven at scale.</p><p>What makes the story worth telling anyway is that it inverts the usual arc. The funded version of RightMessage \u2014 cofounder, team, half a million raised, a famous investor's phone call \u2014 is the one that nearly died. The version that works is one founder who bought his own company back, spent a year rewriting it with no new features to show customers, fixed the conceptual flaw by collecting the data the product needed, and returned to the same revenue with a fraction of the cost. Dunn's own summary of the lessons is unsentimental: build for a market you understand, start the audience years before you need it, build the partner channel first, and be disciplined about validating demand before building features. Most SaaS post-mortems end at the crash. This one continued past it, which is rarer and more instructive.</p>"
+  }
+ ],
+ "slug": "rightmessage-story"
+}
