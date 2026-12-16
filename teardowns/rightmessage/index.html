@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How RightMessage Makes Money — MilestoneWins</title>
+<meta name="description" content="RightMessage shows every visitor a different page — and after nearly crashing as a funded team product, founder Brennan Dunn bought it back, rewrote it solo over a year, and returned to about $30K MRR on roughly $1K a month of expenses.">
+<link rel="canonical" href="https://milestonewins.com/teardowns/rightmessage/">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=20261020d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How RightMessage Makes Money", "description": "RightMessage shows every visitor a different page — and after nearly crashing as a funded team product, founder Brennan Dunn bought it back, rewrote it solo over a year, and returned to about $30K MRR on roughly $1K a month of expenses.", "author": {"@type": "Organization", "name": "MilestoneWins"}, "publisher": {"@type": "Organization", "name": "MilestoneWins"}, "datePublished": "2026-12-16", "about": {"@type": "Organization", "name": "RightMessage"}}</script>
+<style>
+.story-hero{background:linear-gradient(135deg,#0b1c32 0%,#0d2b3e 60%,#0d4a42 100%);color:#fff;border-radius:20px;padding:3rem 2.5rem;margin:0 0 2rem;position:relative;overflow:hidden}
+.story-hero::after{content:'';position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.35),transparent 70%)}
+.story-kicker{display:inline-block;background:rgba(13,148,136,.25);border:1px solid rgba(13,148,136,.6);color:#5eead4;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.2rem}
+.story-hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.02em}
+.story-hero .lede{font-size:1.08rem;line-height:1.7;color:#cbd5e1;max-width:640px;margin:0 0 1.4rem}
+.story-byline{font-size:.9rem;color:#94a3b8}
+.story-byline a{color:#5eead4}
+.story-page .crumbs{margin-bottom:1.2rem}
+.ms-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:0 0 2.5rem}
+.ms-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.2rem 1rem;text-align:center;transition:transform .15s,box-shadow .15s}
+.ms-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ms-stat b{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);letter-spacing:-.02em}
+.ms-stat span{font-size:.82rem;color:var(--text-secondary)}
+.story-body{max-width:720px}
+.story-body p{line-height:1.85;margin:0 0 1.3rem;color:#1e293b}
+.story-body ul{line-height:1.85;margin:0 0 1.3rem;color:#1e293b;padding-left:1.3rem}
+.story-page h2{font-size:1.35rem;margin:2.6rem 0 1.1rem;letter-spacing:-.01em;position:relative;padding-left:0}
+.story-page h2::before{content:'';display:inline-block;width:8px;height:22px;background:var(--accent);border-radius:4px;margin-right:.7rem;vertical-align:-3px}
+.story-body > p:first-of-type::first-letter{font-size:3.2em;font-weight:800;color:var(--accent);float:left;line-height:.9;margin:.08em .12em 0 0}
+.td-table{width:100%;border-collapse:collapse;margin:0 0 1.3rem;font-size:.92rem}
+.td-table th,.td-table td{border:1px solid var(--border);padding:.6rem .8rem;text-align:left;line-height:1.55}
+.td-table th{background:#f8fafc}
+.td-note{background:#f8fafc;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:1.1rem 1.3rem;line-height:1.65;margin:0 0 1.3rem}
+.td-sources{font-size:.88rem;color:var(--text-secondary);line-height:1.8}
+.td-sources a{color:var(--accent)}
+.seo-cta{background:linear-gradient(135deg,#0b1c32,#0d4a42);border-radius:20px;padding:2.5rem 2rem;text-align:center;margin-top:3rem}
+.seo-cta .btn{background:#fff;color:#0b1c32}
+.seo-cta .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.seo-cta h2{color:#fff;margin:0 0 .8rem}
+.seo-cta h2::before{display:none}
+.seo-cta p{color:#cbd5e1;margin:0 0 1.5rem}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">Milestone<span>Wins</span></a>
+    <div class="nav-links"><a href="/#launches">Launches</a><a href="/milestones/">Milestones</a><a href="/stories/">Stories</a><a href="/teardowns/">Teardowns</a><a href="/submit.html" class="nav-cta">Submit</a></div>
+    <div class="nav-auth" id="authSlot"></div>
+  </nav>
+</header>
+<main class="seo-page story-page">
+  <nav class="crumbs"><a href="/">milestonewins.com</a> <span>&rsaquo;</span> <a href="/teardowns/">Teardowns</a> <span>&rsaquo;</span> <strong>RightMessage</strong></nav>
+  <div class="story-hero">
+    <span class="story-kicker">🔍 Teardown</span>
+    <h1>How RightMessage Makes Money</h1>
+    <p class="lede">RightMessage shows every visitor a different page — and after nearly crashing as a funded team product, founder Brennan Dunn bought it back, rewrote it solo over a year, and returned to about $30K MRR on roughly $1K a month of expenses.</p>
+    <div class="story-byline">MilestoneWins · 2026-12-16 · <a href="/launches/rightmessage/">RightMessage on MilestoneWins →</a> · <a href="https://rightmessage.com/" target="_blank" rel="noopener">Visit rightmessage.com →</a></div>
+  </div>
+  <div class="ms-stats">
+    <div class="ms-stat"><b>~$30K</b><span>MRR a little over a year after solo relaunch (founder-reported)</span></div>
+    <div class="ms-stat"><b>~$1K/mo</b><span>Expenses, run solo</span></div>
+    <div class="ms-stat"><b>1 year</b><span>Rebuilding from scratch after buying out his partner</span></div>
+    <div class="ms-stat"><b>1,000+</b><span>Affiliates at 20% lifetime commission</span></div>
+  </div>
+  <div class="story-body">
+    <h2>1. What problem does it solve?</h2>
+    <p>Every visitor sees the same page. A freelancer earning $50,000 a year and an agency owner earning $2 million land on identical copy, identical testimonials, and the identical recommended package — even though they have completely different problems. That was Brennan Dunn's own site: Double Your Freelancing, a courses-and-events business with more than 50,000 email subscribers, all sent to the same landing pages.</p>
+    <p>Dunn hacked together a fix for himself — custom code, Liquid templates in emails, duct tape — and conversions rose significantly. Companies like Gumroad and Teachable hired him to implement the same thing for them, and Teachable's former CEO Ankur Nagpal offered to invest so he could turn it into a SaaS. RightMessage is that product: it segments visitors by the ad they clicked, their on-site behavior, answers to on-site surveys and quizzes, and data already sitting in the customer's email platform or CRM, then swaps the headline, popup, offer, and next step to match. When a subscriber clicks an email link and lands on the site, RightMessage already knows who they are.</p>
+    <p>Then it nearly died. The original version launched in 2018 with a cofounder, money in the bank, and a team — and hit a problem no feature could fix: outside the enterprise, few companies, especially the creator businesses it targeted first, had much segmentation data for the product to act on. In Dunn's words, they had built "a glorified 'if this then that' for dynamic websites." The fix was to manufacture the data: surveys and quizzes that ask visitors who they are, sync the answers back to the email platform, and personalize from there. Even so, the company slid toward what Dunn calls "crash and burn." He bought out his partner and spent the next year rebuilding the product from scratch while still supporting existing customers on the old platform — a year of zero new features for paying customers, burning through savings, with a young family at home. A little over a year after the relaunch, he reported about $30,000 MRR and growing, run solo.</p>
+
+    <h2>2. Who pays, how much, and in what scenario?</h2>
+    <p><b>The buyer:</b> an online business with traffic and an email list — originally course creators and info-product sellers, now repositioning toward SaaS companies, direct-to-consumer brands, and the agencies that serve them, because AI search is eating the creator market's traffic. Pricing is per project, not per visitor, checked on RightMessage's own pricing page on Dec 16, 2026:</p>
+    <table class="td-table">
+      <tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+      <tr><td>Grow</td><td>$99/mo ($79 billed yearly)</td><td>Popups, forms, quizzes, surveys; segment by source, behavior, answers; split-test questions and flows</td></tr>
+      <tr><td>Scale</td><td>$249/mo ($199 billed yearly)</td><td>Personalize website and email per audience; measure campaigns against a holdback group</td></tr>
+      <tr><td>Pro</td><td>$499/mo ($399 billed yearly)</td><td>Page A/B tests, visitor profiles, lead alerts, webhooks, enterprise integrations</td></tr>
+    </table>
+    <p>Every plan covers up to one million unique visitors a month, with unlimited team members and a 14-day trial — pricing deliberately refuses to punish the customer for having traffic. An MCP server is included even on Grow, so the product can be driven headlessly by AI agents.</p>
+    <p><b>The scenario that makes someone pay:</b> they see their own website personalized, live. Dunn says the best conversion path is still a personal demo with him — when someone watches their page change for each segment on a call, "the 'aha' moment is immediate." The bottleneck is not closing; it is getting enough qualified people to book.</p>
+    <p class="td-note"><b>Read the headline correctly:</b> about $30K is MRR — monthly recurring revenue — founder-reported by Dunn in his Indie Hackers interview, a little over a year after the solo relaunch. It is a rounded figure from one interview, not a payment-verified feed, and no customer count or churn data is public. His stated near-term goal of $40K MRR is a target, not revenue. The other half of the headline is cost: expenses of about $1,000 a month, because the team is one person. The same revenue that could not support a funded team is, solo, "more than profitable."</p>
+    <p class="td-note"><b>Sanity check (our estimate, not a reported figure):</b> $30,000 MRR at the $99–$499 plan prices implies somewhere between roughly 60 and 300 paying projects — call it around 200 at a blended ~$150 a month. This is a small, high-touch customer base, which fits a business whose best channel is the founder on a demo call.</p>
+
+    <h2>3. How did it find these people?</h2>
+    <p>It started with an audience, not a launch. When RightMessage first shipped in 2018, Dunn's newsletter subscribers already trusted him — "we had customers before we even had anything to sell. We presold." Years of writing about email marketing, segmentation, and personalization built that trust slowly, and YouTube videos showing specific use cases still drive trials.</p>
+    <p>Two channels carry the relaunch. First, affiliates: more than 1,000 of them earn 20% lifetime recurring commission. They went quiet for a while — Dunn's fault, he says, for not equipping them — and are being reactivated with better assets and case studies. Second, and more important, agency partners: agencies offer RightMessage setup as a service to their own clients, charge for implementation, and handle support and onboarding, while RightMessage keeps the MRR. Every agency activated brings multiple clients without Dunn's direct involvement. It is the channel he says he wishes he had built from day one, instead of spending years doing sales, onboarding, support, and strategy calls himself. Newsletter sponsorships in the email-marketing and growth space are the newest addition, aimed at the SaaS and DTC buyers replacing the shrinking creator segment.</p>
+
+    <h2>4. Why does it work?</h2>
+    <p>The product insight came second; the first was a data insight. Personalization tools assume the customer already knows who their visitors are. Creator businesses did not — so RightMessage became the tool that asks: quizzes and surveys that collect segmentation data, sync it to the email platform, and only then personalize the site and the emails. It sells the whole loop, from anonymous visitor to known segment to matched message, measured against a holdback group so the customer can see whether the change actually beat the page as it was.</p>
+    <p>The business insight is about cost structure. A funded team needed this niche to be big and fast; it was neither, and the company nearly crashed. One person with $1,000 a month of expenses needs it to be merely durable. Same product category, same rough revenue — opposite outcome. The year-long rewrite, brutal as it was, removed the old codebase that held everything back, and the agency channel now supplies the implementation labor Dunn used to provide himself, which is what makes a solo operation plausible at this price point.</p>
+
+    <h2>5. Could you build it?</h2>
+    <p><b>The software, yes. The decade of trust, no.</b></p>
+    <p><b>Replicable:</b> the mechanics are well understood — a snippet, segmentation rules, content swapping, quiz funnels, integrations with a dozen email platforms, holdback measurement. A small team could assemble a credible version in months, and the pricing shape (per project, traffic included) is there to copy.</p>
+    <p><b>Not replicable by cloning:</b> the distribution. A 50,000-subscriber audience that presold the first version; 1,000+ affiliates on lifetime commission; agency partners who bring clients and absorb support; and a founder whose name in the email-marketing world is itself the top of funnel — his personal demo is the best-converting page the company has. A clone would need its own audience in some adjacent market, built before the product, exactly as Dunn advises: "If you're building something where you have to guess what customers want, you're at a disadvantage."</p>
+    <p><b>The opening it leaves:</b> focus. RightMessage is mid-transition between a shrinking creator market and SaaS/DTC buyers, run by one person whose calendar is the growth bottleneck. A competitor built for one vertical — one email platform, one kind of store, one agency niche — with self-serve onboarding that does not need the founder on a call, has a clean wedge. The question is whether it can find its first 200 customers without first spending years earning their trust.</p>
+
+    <h2>The numbers</h2>
+    <table class="td-table">
+      <tr><th>Metric</th><th>Figure</th></tr>
+      <tr><td>MRR</td><td>About $30,000, growing, a little over a year after solo relaunch (founder-reported, Indie Hackers)</td></tr>
+      <tr><td>Expenses</td><td>About $1,000/mo; run solo by founder Brennan Dunn</td></tr>
+      <tr><td>Near-term target</td><td>$40K MRR (founder's stated goal — a forecast, not realized revenue)</td></tr>
+      <tr><td>Origin</td><td>Built for Double Your Freelancing (50,000+ email subscribers); Gumroad and Teachable hired Dunn to implement it; investment offered by Ankur Nagpal</td></tr>
+      <tr><td>First launch</td><td>2018, with cofounder, team, and funding; presold to Dunn's audience</td></tr>
+      <tr><td>The reset</td><td>Partner bought out; one year rebuilding from scratch while supporting old-platform customers, no new features</td></tr>
+      <tr><td>Affiliates</td><td>1,000+ at 20% lifetime recurring commission</td></tr>
+      <tr><td>Pricing</td><td>Grow $99/mo · Scale $249/mo · Pro $499/mo per project (yearly billing $79/$199/$399); up to 1M unique visitors/mo; 14-day trial</td></tr>
+      <tr><td>Estimated customers</td><td>Roughly 60–300 paying projects implied by $30K MRR at plan prices (our estimate, not reported)</td></tr>
+    </table>
+
+    <h2>What we don't know</h2>
+    <ul>
+      <li>Whether $30K MRR is exact or rounded, and what it is today — the figure is founder-reported in one interview, with no payment-verified feed, customer count, or churn data public.</li>
+      <li>The buyout terms and how much of Dunn's savings the rebuild year consumed; neither is disclosed.</li>
+      <li>How much revenue the original funded version reached at its peak, or how far it fell — Dunn describes the near-crash qualitatively, without figures.</li>
+      <li>The revenue mix between the declining creator segment and the SaaS, DTC, and agency buyers replacing it, and how fast that transition is actually moving.</li>
+      <li>How dependent growth remains on Dunn personally — demos are the best channel and he is the bottleneck, with agency partners the intended but unproven-at-scale replacement.</li>
+    </ul>
+
+    <h2>Sources</h2>
+    <p class="td-sources">
+      Indie Hackers interview with Brennan Dunn, "Building, failing, rebuilding, and then hitting $30k MRR in a year" (founder-reported revenue, expenses, channels) — <a href="https://www.indiehackers.com/post/tech/building-failing-rebuilding-and-then-hitting-30k-mrr-in-a-year-JpcXzLO5sk8IEHz50bPO" target="_blank" rel="noopener">indiehackers.com</a><br>
+      RightMessage pricing page (checked Dec 16, 2026) — <a href="https://rightmessage.com/pricing" target="_blank" rel="noopener">rightmessage.com/pricing</a><br>
+      RightMessage homepage — <a href="https://rightmessage.com/" target="_blank" rel="noopener">rightmessage.com</a><br>
+      MilestoneWins listing: <a href="/launches/rightmessage/">milestonewins.com/launches/rightmessage/</a> ($30K MRR, founder Brennan Dunn)
+    </p>
+  </div>
+  <div class="seo-cta">
+    <h2>More teardowns</h2>
+    <p>About one a day — each one sourced, each one asking whether you could build it.</p>
+    <a class="btn" href="/teardowns/">Browse all teardowns →</a>
+    <a class="btn ghost" href="/launches/rightmessage/">See RightMessage on MilestoneWins →</a>
+  </div>
+</main>
+<footer style="text-align:center;padding:2rem 1rem;color:var(--text-secondary);font-size:.85rem;">
+  <span>© 2026 MilestoneWins</span>
+</footer>
+</body>
+</html>
