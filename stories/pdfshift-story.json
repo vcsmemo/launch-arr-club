@@ -1,0 +1,66 @@
+{
+ "dek": "Cyril Nicodeme documented PDFShift in public for six years: $9 in month one, $6,500 MRR, a two-year plateau, a declined $500K exit, then growth again to about $9K a month.",
+ "founder": "Cyril Nicod\u00e8me",
+ "headline": "How PDFShift reached about $9K a month after a two-year plateau and a declined $500K exit",
+ "key_numbers": [
+  {
+   "label": "Monthly revenue (May 2024)",
+   "value": "~$9,000"
+  },
+  {
+   "label": "MRR (Jan 2021)",
+   "value": "$6,500"
+  },
+  {
+   "label": "First month",
+   "value": "$9"
+  },
+  {
+   "label": "Declined offer",
+   "value": "$500K"
+  },
+  {
+   "label": "Starter plan",
+   "value": "$9/mo"
+  }
+ ],
+ "meta_description": "PDFShift reached about $9K a month converting HTML to PDF, after a two-year plateau and a declined $500K exit. Founder Cyril Nicodeme documented all six years.",
+ "playbook": [
+  {
+   "title": "One job, done reliably",
+   "detail": "The API converts HTML to PDF and nothing else. In a category of headless-browser pain, reliability and support are the product."
+  },
+  {
+   "title": "Document in public for years",
+   "detail": "Three dated founder interviews across six years \u2014 $3,200, $6,500, then about $9,000 a month \u2014 built trust no landing page can."
+  },
+  {
+   "title": "Re-examine the channel that stopped working",
+   "detail": "Google Ads was rated underperforming in 2020 and the business plateaued. Re-analyzing the ads in 2023\u201324 restarted 8\u20139% monthly growth."
+  },
+  {
+   "title": "Know your walk-away number",
+   "detail": "A $500K offer at a 5.5x multiple during the plateau was declined. The founder had a price in mind and it was not that one."
+  }
+ ],
+ "product_name": "PDFShift",
+ "product_slug": "pdfshift",
+ "published": "2026-12-17",
+ "revenue": "$9K MRR",
+ "revenue_label": "MRR (May 2024)",
+ "sections": [
+  {
+   "heading": "An API that does one thing, launched on Indie Hackers",
+   "body_html": "<p>Cyril Nicod\u00e8me is a French developer who has built and sold small internet businesses before \u2014 VoilaNorbert, Transferslot and Selldom among them \u2014 and runs the email-forwarding service ImprovMX alongside PDFShift. PDFShift itself is as narrow as a product gets: an API that converts HTML to PDF, for developers who need invoices, reports and documents generated from web pages without operating a headless-browser fleet. He launched it in May 2018 with a post on Indie Hackers and kept writing about it there, which is why its early numbers are public. Twenty days after launch, the post he wrote was titled from $0 to $9 in 20 days. The existing tools, he found, were either too complex, too expensive or not rendering documents properly \u2014 a classic micro-SaaS opening: a boring job, done badly by incumbents, that developers will pay to never think about again.</p><p>By his first Starter Story interview in January 2020, PDFShift had around 150 customers bringing in roughly $3,200 a month, and about $1,000 a month of profit after costs he itemized: roughly $250 for servers, $500 for Google Ads, $500 for a specialist helping with those ads, and $150 for email tooling. He ranked his acquisition channels then and put Google Ads in the underperforming column, behind organic ones. The goal he stated was modest and explicit: cross $5,000 MRR and take a salary from the product, with no ambition to build a multi-million-dollar business \u2014 he liked the service and the effort-to-gain ratio. Pricing then and now is by monthly credits, one credit per document up to 5MB: today a free plan with 50 credits, Starter at $9 for 500, Boost at $24 for 2,500, Growth at $39 for 5,000 and Business at $99 for 25,000, every paid plan including all features. The site currently claims more than 86 million conversions and over 56,000 developers.</p>"
+  },
+  {
+   "heading": "Salary, plateau, and the half-million-dollar no",
+   "body_html": "<p>The second interview, in April 2021, reported the goal met and then some. PDFShift had grown slowly and steadily, adding 15 to 20 subscriptions a month net of churn, and reached $6,500 in monthly recurring revenue in January 2021 \u2014 roughly double the $3,600 at the first interview. In September 2020, two and a half years after launch, it first paid Nicod\u00e8me a salary, which he called the key objective from the start, noting that in France the company must shell out roughly twice a salary for him to take it home. Then the curve stopped. From September 2021, revenue flatlined at around 300 customers for more than two years. The product worked, customers stayed, and nothing grew. It was during that plateau that a company offered $500,000 to acquire PDFShift \u2014 a multiple Nicod\u00e8me describes as 5.5x, with a letter of intent signed \u2014 and he did not sell. His account of the decision is the most quoted part of the story: he had a number in mind, this was not it, and a stagnating asset is exactly when a founder is most tempted to take the cheque.</p><p>The restart, when it came, was unglamorous. Growth resumed around April 2023, with the real kick that November, after Nicod\u00e8me re-analyzed the Google Ads channel he had written off in 2020 and resumed working with an ads partner in February 2024. In his third Starter Story interview, in May 2024, he reported a customer base growing 8 to 9 percent a month over the previous six months and revenue of roughly $9,000 a month, sharing his Stripe dashboard view in the interview as he had in the previous two. The targets he named \u2014 $12,000 by that summer, $15,000 before the end of the following year \u2014 were goals, and no newer revenue figure has been published since. The sequence is worth stating plainly because it inverts the usual story: the channel that failed first became the channel that worked, once it was actually examined, and the two flat years were not a product problem but an attention problem.</p>"
+  },
+  {
+   "heading": "The honest limits of a one-feature business",
+   "body_html": "<p>The caveats are structural. The roughly $9,000 monthly figure is founder-reported and dates from May 2024; it is the latest public number, not a current one, and the growth targets attached to it are unverified. A single-purpose conversion API has no moat in the venture sense: every cloud platform, several funded competitors and a shelf of open-source headless-browser tools do a version of this job, so PDFShift competes on rendering reliability, uptime, support and search visibility \u2014 all real, none defensible. Its best growth lever is Google Ads, which is rented distribution whose price is set by auction against those same competitors. And Nicod\u00e8me splits his time with ImprovMX and other projects, which is a feature for his life and a cap on PDFShift's ambitions; by his own account he works on it a few hours a week. Churn, margins and customer concentration are not public.</p><p>What makes PDFShift worth a story anyway is the completeness of the public record. Three dated founder interviews across six years give the full arc most micro-SaaS never shows: $9 in the first month, $3,200 with itemized costs, a salary after two and a half years, $6,500 MRR, a two-year plateau at 300 customers, a declined $500,000 exit, and a restart to about $9,000 a month by fixing the channel he had given up on. For every founder staring at a flat MRR graph, the transferable parts are concrete. A boring job done reliably can pay a salary for years. The channel that underperformed may just have been under-examined. And knowing your walk-away number before the offer arrives is what lets you still be there, two flat years later, when growth resumes.</p>"
+  }
+ ],
+ "slug": "pdfshift-story"
+}

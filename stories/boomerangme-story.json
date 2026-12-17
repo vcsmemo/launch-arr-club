@@ -1,0 +1,66 @@
+{
+ "dek": "Mike Inishev sold loyalty cards through agencies instead of to coffee shops. An AppSumo launch, $800K ARR reported for 2024, and a $1.5M seed led by the founder of Semrush followed.",
+ "founder": "Mike Inishev",
+ "headline": "How Boomerangme reached $800K ARR selling wallet loyalty cards through agencies",
+ "key_numbers": [
+  {
+   "label": "ARR (2024)",
+   "value": "$800K"
+  },
+  {
+   "label": "Seed round",
+   "value": "$1.5M"
+  },
+  {
+   "label": "Local businesses (2024)",
+   "value": "30,000+"
+  },
+  {
+   "label": "Cards issued (2024)",
+   "value": "3M+"
+  },
+  {
+   "label": "Business plan",
+   "value": "$199/mo"
+  }
+ ],
+ "meta_description": "Boomerangme reported $800K ARR in 2024 selling wallet loyalty cards white-label to agencies, then raised a $1.5M seed led by the founder of Semrush.",
+ "playbook": [
+  {
+   "title": "Remove the app, keep the card",
+   "detail": "Loyalty cards live in Apple Wallet and Google Pay: two seconds to add, no install, no POS integration. The friction that killed loyalty apps is designed out."
+  },
+  {
+   "title": "Sell to agencies, not coffee shops",
+   "detail": "White-label plans let marketing agencies and franchises resell loyalty programs under their own brand. One agency brings many local businesses the platform could never reach directly."
+  },
+  {
+   "title": "Use a lifetime deal as a launchpad",
+   "detail": "A two-month AppSumo campaign in 2022 sold roughly 3,000 licences for about $300K net \u2014 cash and a user base, traded against future subscription revenue."
+  },
+  {
+   "title": "Price for the reseller",
+   "detail": "Plans run $199 to $299 a month, priced for an agency billing clients, not for a single shop. The customer is the channel."
+  }
+ ],
+ "product_name": "Boomerangme",
+ "product_slug": "boomerangme",
+ "published": "2026-12-17",
+ "revenue": "$800K ARR",
+ "revenue_label": "ARR (2024)",
+ "sections": [
+  {
+   "heading": "The loyalty card without the loyalty app",
+   "body_html": "<p>Every local business wants repeat customers, and every attempt to digitize the paper stamp card runs into the same wall: nobody installs an app for one coffee shop. Boomerangme's answer, as founder and CEO Mike Inishev describes it, is that the card was never the problem \u2014 the app was. Its digital loyalty cards live in Apple Wallet and Google Pay, the wallets already on the customer's phone. Adding a card takes two or three seconds, needs no install, and requires no integration with the shop's point-of-sale system. The platform covers the standard loyalty mechanics \u2014 punch cards, cashback cards, membership cards, prepaid punch cards, coupon and reward cards \u2014 plus the marketing layer around them: push notifications to the wallet pass, SMS mailings, referral programs, customer data and RFM analysis. A scanner app handles redemption at the counter. For a local business, the pitch is a loyalty program that starts this week, not after an IT project.</p><p>The more interesting decision is who Boomerangme sells to. Not primarily to the coffee shop. The platform is white-label: marketing agencies and franchise chains buy it and resell loyalty programs to local businesses under their own brand, as a service they can bill for monthly. Current pricing reflects that customer. The Business plan for a single local business is $199 a month, or $164 billed annually; the Agency plan with white-label rights is $259, or $214 annually; the Franchise plan is $299, or $249 annually, each starting with a 14-day trial and no credit card. Those are not prices a single salon pays happily \u2014 they are prices an agency pays to run a loyalty business on top. Inishev calls the result a double retention effect: the platform helps local businesses retain their customers, and helps agencies retain theirs, because the agency now owns a recurring product inside the client's marketing rather than a one-off campaign.</p>"
+  },
+  {
+   "heading": "AppSumo cash, agency growth, and a Semrush founder's cheque",
+   "body_html": "<p>The documented numbers trace a recognizable arc. In a 2022 AppSumo campaign, by Inishev's account in an August 2023 interview, Boomerangme sold roughly 3,000 paid licences in two months and took in about $300,000 in net revenue. Lifetime deals are a trade \u2014 cash and thousands of users now, against subscription revenue those users will never pay \u2014 but for a platform whose growth depends on resellers, a large installed base of agencies and businesses is also distribution. In that same interview he put the company at about $20,000 in monthly recurring revenue, growing 9 to 10 percent month over month, with accounts around $150 a month plus volume add-ons. The next public numbers come from the company itself. Its seed announcement, published after the 2024 results, reports over 30,000 local businesses connected, more than 3 million digital loyalty cards issued, 1,800-plus agencies across North America, and $800K in annual recurring revenue with 4x year-over-year growth.</p><p>The same announcement closed a $1.5 million seed round led by Oleg Schegolev, the founder and former CEO of Semrush \u2014 a notable name for a company selling marketing infrastructure to agencies, since Semrush built its business selling tools to exactly that audience. Inishev framed the raise around the rising cost of customer acquisition for local businesses: when ads get expensive, retention stops being a nice-to-have. The company has kept building on the agency motion since, adding an AI marketer product and franchise tooling, and runs a community for agency owners learning to sell loyalty programs \u2014 the channel teaching itself to sell the product. The through-line is consistent: Boomerangme does not win by convincing a million coffee shops one at a time. It wins, if it wins, by convincing a few thousand agencies that loyalty-as-a-service is a business worth running, and letting them do the convincing.</p>"
+  },
+  {
+   "heading": "What is documented, and what is still missing",
+   "body_html": "<p>The caveats start with the calendar. The $800K ARR figure is the company's own, but it describes 2024; the seed announcement that carries it came after those results, and no newer revenue number is public. The $20,000 MRR from August 2023 is founder-reported in an interview, with no dashboard or third-party verification shown, and the AppSumo figures are his recollection of a campaign \u2014 real cash, but lifetime-deal cash, not recurring revenue, with conversion of those licence holders to subscriptions undisclosed. There is also a structural dependency to name: selling through agencies means growth rides on thousands of small resellers' ability to sell to local businesses, one of the most churn-prone segments in software, and on wallet platforms \u2014 Apple and Google \u2014 whose pass rules Boomerangme does not control. Every POS vendor now ships a loyalty module too, which caps how differentiated a standalone card platform can be. None of the public numbers disclose churn, net revenue retention, or how much of the 2024 growth was the agency channel versus direct sales.</p><p>What is documented is still a coherent and instructive build. A product that removed the two frictions killing its category \u2014 the app install and the POS integration. A distribution decision to sell to the channel instead of the end customer, priced accordingly. A lifetime-deal launch that bought cash and an installed base. Then reported $800K ARR with 4x growth and a seed round led by the founder of Semrush, whose own company proved how far selling tools to agencies can go. Whether Boomerangme compounds from there depends on numbers it has not published since 2024. The playbook, though, is fully visible, and it is the part other founders can actually copy: find the customer who already has the customers, and sell to them.</p>"
+  }
+ ],
+ "slug": "boomerangme-story"
+}

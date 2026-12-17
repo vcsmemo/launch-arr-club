@@ -1,0 +1,66 @@
+{
+ "dek": "Peteris Caune built a cron monitor in Latvia in 2015, kept it a hobby for years, and now publishes its numbers openly: $32,600 MRR, 1,607 paying accounts, one person, part-time by choice.",
+ "founder": "P\u0113teris Caune",
+ "headline": "How Healthchecks.io reached $32,600 MRR in eleven years with one person and published numbers",
+ "key_numbers": [
+  {
+   "label": "MRR (1 Dec 2026)",
+   "value": "$32,600"
+  },
+  {
+   "label": "Paying accounts",
+   "value": "1,607"
+  },
+  {
+   "label": "Free accounts",
+   "value": "259,000"
+  },
+  {
+   "label": "Pings per day",
+   "value": "173M"
+  },
+  {
+   "label": "Business plan",
+   "value": "$20/mo"
+  }
+ ],
+ "meta_description": "Healthchecks.io reached $32,600 MRR monitoring cron jobs, run solo part-time by Peteris Caune in Latvia. Eleven years from a $5 server, with metrics published openly.",
+ "playbook": [
+  {
+   "title": "Do one thing and refuse the rest",
+   "detail": "The product alerts when a scheduled task does not check in. No marketing emails, no JS analytics, no enterprise sales motion \u2014 the narrowness is the positioning."
+  },
+  {
+   "title": "Publish the numbers",
+   "detail": "The About page lists MRR, paying accounts and pings per day with an update date. Open data is the marketing: developers trust a service that shows its own dashboard."
+  },
+  {
+   "title": "Free tier as distribution",
+   "detail": "259,000 free accounts against 1,607 paying ones. Hobbyists and open-source projects cost little, spread the name, and some convert when their jobs matter."
+  },
+  {
+   "title": "Open source, hosted convenience",
+   "detail": "The BSD-licensed code can be self-hosted; the hosted service sells not having to. Five percent of MRR goes back to the open-source projects it depends on."
+  }
+ ],
+ "product_name": "Healthchecks.io",
+ "product_slug": "healthchecks-io",
+ "published": "2026-12-17",
+ "revenue": "$32.6K MRR",
+ "revenue_label": "MRR (Dec 2026)",
+ "sections": [
+  {
+   "heading": "A dead man's switch, built in Latvia in 2015",
+   "body_html": "<p>P\u0113teris Caune is a long-time Python developer from Valmiera, Latvia, and Healthchecks.io is a product of his one-man company, SIA Monkey See Monkey Do. The idea is one of the oldest in operations: a dead man's switch for scheduled tasks. Your cron job, backup script or batch process pings a unique URL every time it runs; if the ping does not arrive on schedule, Healthchecks.io sends the alert \u2014 email, SMS, WhatsApp, phone call, or any of a long list of integrations. That is the whole product. The About page states the philosophy plainly: do one thing and do it well, alert when something does not happen on time, prefer simple and boring technology, respect the user's time and privacy, send no marketing emails, use no JS-based analytics, and never make the close-account button hard to find. The site went live in July 2015 on a single $5-a-month server. The first paying customer arrived nine months later, in March 2016, worth $5 in monthly recurring revenue. By October 2016 it was $100 MRR.</p><p>For years after that, it stayed small on purpose. In his third-birthday post in August 2018, Caune reported around 90 paying customers and a little above $700 a month, with the bulk going back into running costs \u2014 still, in his words, a hobby project, processing about 100 pings per second and picking up a dozen signups a day. He had raised the paid plan from $5 to $20 that March and tightened the free tier, and noted with some surprise that nobody complained. The medium-term plan he described then was not an exit or a raise; it was a lifestyle business. That framing matters for reading everything that followed, because the growth curve of Healthchecks.io is not a failed attempt at venture scale. It is a business whose owner repeatedly chose the slower option: no team, no enterprise customers, no growth optimization, part-time hours even after it became his only income in January 2022.</p>"
+  },
+  {
+   "heading": "The open-data decade: $700 to $32,600 a month",
+   "body_html": "<p>What makes Healthchecks.io unusually legible is that Caune publishes the numbers himself, dated, on the company About page. The series runs: $5 MRR in March 2016, $100 that October, roughly $700 in August 2018, then a long quiet stretch in which the business became his sole income, then 652 paying customers and $14,043 in monthly recurring revenue in July 2024, in a nine-years-in post where he explained he computes MRR with a script and a spreadsheet rather than a revenue-analytics service, to minimize data sub-processors. The latest update, dated 1 December 2026, lists 11 years in business, 259,000 free accounts, 131 open-source and non-profit accounts, 1,607 paying accounts, $32,600 in monthly recurring revenue, 830,000 monitored services, 173 million pings processed per day and 306,000 notifications sent per day. Pricing explains the shape: Hobbyist is free for 20 jobs, Supporter is $5 a month, Business is $20 ($16 billed annually) for 100 jobs, and Business Plus is $80 ($64 annually) for 1,000 jobs. Average revenue per paying account works out to about twenty dollars \u2014 the Business plan, essentially, bought by people whose cron jobs matter.</p><p>The distribution behind those numbers is the free tier and the open-source code. The project is BSD-licensed and self-hostable, free for hobby use, open-source projects and non-profits, and the hosted service donates 5% of its MRR to the open-source projects it relies on. A quarter-million free accounts is a lot of word of mouth in developer communities, and every self-hosted instance and GitHub star is an advertisement that costs nothing. Caune has written that he is happy to see MRR gradually go up but is not optimizing for it, that the business is sustainable as-is, and that he optimizes for enjoyment and work-life balance instead. He declines enterprise buyers who need purchase orders, wire transfers, custom agreements and vendor portals. Read against the usual SaaS playbook, each of those is a refusal of revenue. Read against the numbers, the refusals are what keep the cost base at one part-time person \u2014 which is why $32,600 a month is not a disappointing outcome but a very good living.</p>"
+  },
+  {
+   "heading": "What the published numbers do and don't prove",
+   "body_html": "<p>The caveats deserve the same plainness Caune uses. The revenue figures are company-published, not payment-verified; there is no third-party feed behind them. They are, however, published with dated paying-account counts and a pricing page that makes them arithmetically checkable, which is more than most founder-reported numbers offer. The operational risk is stated on the same About page: the service runs on Hetzner bare-metal servers with healthy excess capacity and a PostgreSQL hot standby with daily backups, but the ops team consists of a single person, so multi-hour or even multi-day outages are possible. For a monitoring service \u2014 the thing customers rely on to notice failures \u2014 that is a real concentration risk, and Caune does not hide it. There is also a strategic ceiling he has chosen: no hiring, no enterprise motion, no price experimentation, which means growth depends on the free tier converting at its current slow rate and on developer goodwill continuing to compound.</p><p>None of that diminishes what the record shows, because the record is the point. Eleven years, one person, a $5 server to $32,600 a month, with every milestone published by the founder at the time: $5, $100, $700, $14,043, $32,600. Most small SaaS businesses are invisible until they are sold or shut down; Healthchecks.io is a public longitudinal study in how far a narrow, boring, well-kept tool can go without a team, ads or a raise. The transferable lessons are unfashionable and concrete. Pick a job that fails silently and charge for noticing. Let the free tier be the marketing. Publish numbers your customers can check, and the trust compounds like the signups. And decide what enough looks like before the market decides for you \u2014 Caune reached his version of enough years ago, and the business has been growing, calmly, ever since.</p>"
+  }
+ ],
+ "slug": "healthchecks-io-story"
+}
