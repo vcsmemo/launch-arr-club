@@ -1,0 +1,66 @@
+{
+ "dek": "Derrick Reimer had already co-founded Drip when he chose to fight Calendly. Designing booking links for the recipient took SavvyCal past $20k MRR in about a year, with a team of three.",
+ "founder": "Derrick Reimer",
+ "headline": "How SavvyCal crossed $20k MRR by designing scheduling links for the recipient",
+ "key_numbers": [
+  {
+   "label": "MRR (Oct 2021)",
+   "value": "$20k+"
+  },
+  {
+   "label": "MRR (Apr 2021)",
+   "value": "$10,000+"
+  },
+  {
+   "label": "Team at $20k MRR",
+   "value": "3 people"
+  },
+  {
+   "label": "Product Hunt (Jan 2021)",
+   "value": "#2 of month"
+  },
+  {
+   "label": "Basic plan",
+   "value": "$10/user/mo"
+  }
+ ],
+ "meta_description": "SavvyCal crossed $20k MRR in October 2021 designing scheduling links for the recipient, built by Drip co-founder Derrick Reimer against Calendly.",
+ "playbook": [
+  {
+   "title": "Design for the recipient",
+   "detail": "Invitees overlay their own calendar on the booking page. The person who did not choose the tool gets the best experience."
+  },
+  {
+   "title": "Enter the crowded market anyway",
+   "detail": "Scheduling had an entrenched default; the wedge was a nagging pain point, not an empty category."
+  },
+  {
+   "title": "Charge early, explore free",
+   "detail": "Anyone can create an account and explore; sharing links is the paid act, backed by a 30-day money-back guarantee."
+  },
+  {
+   "title": "Small team, stated backing",
+   "detail": "Independent with a little TinySeed and angel backing, said openly on the company page rather than hidden."
+  }
+ ],
+ "product_name": "SavvyCal",
+ "product_slug": "savvycal",
+ "published": "2026-12-18",
+ "revenue": "$20K MRR",
+ "revenue_label": "MRR (Oct 2021)",
+ "sections": [
+  {
+   "heading": "A veteran founder picks the hardest category",
+   "body_html": "<p>Derrick Reimer did not need SavvyCal to work the way a first-time founder needs a first product to work. He had co-founded Drip, the email marketing company acquired by Leadpages, built and sold other software, and spent years co-hosting The Art of Product podcast about the ups and downs of building a software company. Which makes his 2020 choice interesting: of all the categories a veteran bootstrapper could pick, he picked scheduling \u2014 a market with an entrenched, venture-backed default in Calendly, where every calendar, CRM and video tool also ships a booking link. The company page states the mission without flinching: cut the friction and awkwardness out of scheduling time with people. The wedge is in the product design. Most scheduling tools are built for the sender, who configures the link, and treat the recipient as a form to fill in. SavvyCal inverts that. Invitees can overlay their own calendar directly on your booking page to see where their commitments sit against your availability, while the sender keeps control of buffers, limits and preferred times. The person who never chose the tool gets the experience that sells it.</p><p>Reimer began building in early 2020, onboarded his first paying users that August, and launched publicly in September 2020. SavvyCal is, in its own words, an indie SaaS company with a little bit of financial backing from TinySeed and a few angel investors \u2014 a sentence worth appreciating for its honesty, since the bootstrapped-versus-funded line is usually drawn wherever flatters the teller. The backing provided runway; the growth still had to be earned in a category where switching costs are low and the incumbent is a verb. The January 2021 Product Hunt launch reached number two Product of the Month, which for a scheduling tool \u2014 a category Product Hunt had seen a hundred times \u2014 signaled that the recipient-first design read as genuinely different, not just another booking page with nicer typography.</p>"
+  },
+  {
+   "heading": "One year from launch to $20k MRR",
+   "body_html": "<p>The revenue milestones Reimer stated publicly trace a fast, legible first year. Past $1,000 in monthly recurring revenue in November 2020, about two months after public launch. Past $10,000 MRR by April 2021. Then, in October 2021, he ran a Product Hunt AMA whose title announced the next mark: launched to number two Product of the Month in January, since crossed $20k MRR. In the AMA he described a small team of three, growing consistently, competing with tools like Calendly \u2014 and answered questions about how a bootstrapped product grows against an entrenched incumbent. The answers he gave then remain the playbook: position around a nagging pain point rather than a feature gap, obsess over usability for the person on the receiving end, and let people create links and explore the product before putting a card on file. That last point survives in the current pricing. Anyone can create a free account, connect calendars and explore; the paid act is sharing your links. Basic is $10 per user a month billed annually, or $12 monthly, with unlimited scheduling links and polls, unlimited connected calendars across Google, Microsoft, iCloud and Fastmail, and team scheduling including round-robin. Premium is $17 per user a month billed annually, or $20 monthly, adding booking pages on your own domain, removed SavvyCal branding, emails sent from your own address, delegate access and Stripe payments at booking. Both carry a 30-day money-back guarantee.</p><p>The company today still looks like the company in the AMA. The team page lists Reimer as founder with two support teammates. The product has widened \u2014 meeting polls, availability sharing, website embedding, a browser extension, API and webhooks, AI assistant integrations, and a separate SavvyCal Appointments line for higher-touch booking \u2014 but the shape is unchanged: a small independent team selling a considered tool at a per-user price, in a category where the leader is free for basic use. That it works at all is the recipient insight compounding. Every booking page is a product demo delivered to exactly the kind of person who sends booking pages, and if the overlay experience is visibly better than the list of slots they are used to, some fraction of recipients become senders. The link itself is the distribution channel, which is the only sustainable answer to competing with a default.</p>"
+  },
+  {
+   "heading": "What is documented, and what is not",
+   "body_html": "<p>The caveats are plain and should travel with the number. The $20k MRR figure is founder-reported, announced in his own AMA title in October 2021, and it is the last exact revenue figure Reimer has published. It proves SavvyCal reached that scale within about a year of launch with a team of three; it does not tell us the current run rate, and this listing does not pretend otherwise. Scheduling remains brutally contested \u2014 Calendly as default, Cal.com as open source, and booking links bundled into every adjacent platform \u2014 so SavvyCal defends a usability wedge and a loyal niche rather than any structural moat. The TinySeed and angel backing, openly stated, also means the story is not zero-capital purity; runway was bought, even if growth was earned. Churn, margins and customer counts are not public.</p><p>What is documented is still a model worth studying, precisely because the category choice looks wrong until the wedge is clear. A veteran founder who had already sold a company chose the most crowded shelf in SaaS, differentiated on the experience of the person who does not pay, charged from early on while letting anyone explore free, and reached a publicly stated $20k MRR in about a year with three people. He then kept running it as a small independent company instead of raising to fight Calendly on Calendly terms. For founders staring at a category with an obvious default, the transferable parts are concrete. Find the participant everyone else treats as an afterthought and design for them. Make the shared artifact \u2014 the link, the page, the invite \u2014 carry the demo. State your backing and your numbers plainly, with dates, and let the record compound. The current SavvyCal revenue is unpublished; how it crossed $20k MRR against the default is on the record, in the founder's own words.</p>"
+  }
+ ],
+ "slug": "savvycal-story"
+}

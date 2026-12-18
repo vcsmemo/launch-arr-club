@@ -1,0 +1,66 @@
+{
+ "dek": "Adriaan van Rossum built a cookie-free analytics tool alone in Amsterdam in 2018. A marketing co-founder joined at about $10,000 a month, and the self-funded three-person team reported $500k a year in 2025.",
+ "founder": "Adriaan van Rossum",
+ "headline": "How Simple Analytics reached about $500k a year counting visitors without tracking them",
+ "key_numbers": [
+  {
+   "label": "Revenue (May 2025)",
+   "value": "$500k/yr"
+  },
+  {
+   "label": "When co-founder joined",
+   "value": "~$10,000/mo"
+  },
+  {
+   "label": "Team",
+   "value": "3 people"
+  },
+  {
+   "label": "Users",
+   "value": "31k+"
+  },
+  {
+   "label": "Self-serve from",
+   "value": "$20/mo"
+  }
+ ],
+ "meta_description": "Simple Analytics reached about $500k a year selling cookie-free web analytics, self-funded by a three-person Amsterdam team founded by Adriaan van Rossum.",
+ "playbook": [
+  {
+   "title": "Sell the absence of a banner",
+   "detail": "No cookies and no personal data means no consent banner for analytics. The feature is what the product refuses to collect."
+  },
+  {
+   "title": "Add marketing at $10,000 a month",
+   "detail": "The product was built solo; growth got a dedicated co-founder, Iron Brands, only once revenue could sustain two people."
+  },
+  {
+   "title": "Word of mouth over ads",
+   "detail": "The $500k-a-year figure was reached, by the co-founder account, almost entirely from word-of-mouth marketing."
+  },
+  {
+   "title": "Run next to the incumbent",
+   "detail": "The enterprise tier does not demand replacing GA4; it measures the traffic GA4 misses when visitors reject consent."
+  }
+ ],
+ "product_name": "Simple Analytics",
+ "product_slug": "simple-analytics",
+ "published": "2026-12-18",
+ "revenue": "$500K/yr",
+ "revenue_label": "Revenue per year (May 2025)",
+ "sections": [
+  {
+   "heading": "A one-person answer to the cookie banner",
+   "body_html": "<p>Simple Analytics started in September 2018 in Amsterdam, when Adriaan van Rossum, a Dutch developer, grew frustrated with what web analytics demanded of visitors. The company About page tells it plainly: every tool on the market demanded personal data \u2014 cookies, IP addresses, fingerprints \u2014 just to show pageview counts. He built the first version as a one-person project: a lightweight script that gives website owners pageviews, referrers, campaigns and events without tracking individuals, and therefore without needing a consent banner for the analytics itself. The product philosophy has stayed narrow ever since. The dashboard is one page. The principles listed on the site are privacy first, no cookies, no personal data, no fingerprinting, EU-based hosting, and independence: the company describes itself as self-funded and driven by the belief that you do not need personal data to understand your audience. That narrowness is the positioning. Google Analytics is free and vastly more powerful, so a paid alternative cannot win on features; it wins, if at all, on what it refuses to do.</p><p>For its first years Simple Analytics was van Rossum alone, which set both its pace and its ceiling. A solo technical founder can keep a focused product excellent and still have no hours left for the marketing that a crowded category requires. The turning point in the public record is 2022, when Iron Brands joined as co-founder to lead marketing and growth. Brands has told the story in interviews the company itself hosts: van Rossum was building an analytics tool, Brands asked whether it was making any money, and the answer was about $10,000 a month \u2014 in Brands words, at that level they could kind of sustain themselves. That detail matters because it is the honest version of the co-founder decision. Marketing was not hired in hope; it was added once the product had already proven people would pay, and the second job was to make more of the right people hear about it. Alex later joined to strengthen engineering, making the three-person team the About page describes today, with 31k+ users and customers it names including Bloomberg, Michelin, Hyundai and GOV.UK.</p>"
+  },
+  {
+   "heading": "Word of mouth to half a million a year",
+   "body_html": "<p>The revenue figure on record comes from May 2025, when RightBlogger interviewed Brands for its customer spotlight series and the company republished the conversation on its own press page. The framing there is explicit: Simple Analytics had grown to $500k a year in revenue almost entirely from word-of-mouth marketing, with Brands as co-owner telling the story. Set against the roughly $10,000 a month \u2014 about $120k a year \u2014 at which he joined in 2022, that is roughly a fourfold increase in about three years, achieved without outside funding. The founders write openly about the mechanics they are testing. In a company blog post on growth, they state a goal of reaching $1M ARR and describe going all in on a reverse free trial \u2014 giving new users the paid experience first \u2014 after a free plan soft launch, noting that average MRR growth had slowed and that the experiment would be judged on whether monthly growth returned above five percent. Publishing the goal, the slowdown and the test is itself part of the marketing: a privacy company whose customers are disproportionately founders and marketers earns trust by showing its work.</p><p>Pricing explains the shape of the business. A free plan for hobby sites covers five websites with one month of history and a required badge \u2014 the badge being the distribution, since every free site advertises the tool to exactly the audience that might buy it. Self-serve starts at $20 a month for 100k monthly pageviews with one user, plus $20 a month per extra user, two months free on annual billing. Above that sits an enterprise tier with custom pricing, and its pitch is the most interesting sentence on the pricing page: run Simple Analytics alongside GA4 to measure the traffic GA4 misses when visitors reject consent. That concedes the obvious \u2014 large organizations will not rip out Google Analytics \u2014 and sells the gap instead: consent-mode modeling estimates what privacy-respecting measurement can simply count. For a three-person company, that is a realistic enterprise wedge. It does not require winning a rip-and-replace deal against a free incumbent; it requires being the second script on the page, the one whose numbers are observed rather than modeled.</p>"
+  },
+  {
+   "heading": "What the number does and does not prove",
+   "body_html": "<p>The caveats deserve stating. The $500k-a-year figure is a rounded number from a founder interview in May 2025, hosted on the company press page; it is not a dated MRR reading, and the site publishes no newer exact revenue figure, so it establishes scale rather than a current run rate. The roughly $10,000-a-month figure for 2022 is likewise a founder recollection in interviews, not a dashboard. Category risk is real: privacy-first analytics has many credible entrants making similar promises, Google keeps improving consent tooling, and regulators could shift the ground under both sides. A three-person, self-funded team also has no sales coverage to speak of, so growth depends on positioning, content and word of mouth continuing to compound \u2014 the same channel that got it here, with the same ceiling. And the enterprise alongside-GA4 pitch, while pragmatic, means the biggest customers keep the incumbent too, which caps share of wallet.</p><p>What is documented is nonetheless a clean and instructive build. A developer in Amsterdam spent 2018 making the analytics tool he wished existed, ran it alone until it paid about $10,000 a month, then added exactly one missing function \u2014 marketing \u2014 in the form of a co-founder, and reached a reported half million dollars a year with three people, no investors, no cookies and no consent banner. The transferable lessons are concrete. In a category owned by a free incumbent, sell what you refuse to do. Add the second founder when revenue can carry them, not before. Let the free tier carry your badge into rooms you cannot buy your way into. And when the incumbent cannot be displaced, sell the measurement gap it leaves behind. Simple Analytics is not trying to be Google Analytics; the whole business is the argument that most websites never needed it to be.</p>"
+  }
+ ],
+ "slug": "simple-analytics-story"
+}

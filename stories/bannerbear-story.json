@@ -1,0 +1,66 @@
+{
+ "dek": "Jon Yongfook rebranded a $472 MRR image tool, launched an API at $488 MRR, and documented every milestone to $50K MRR \u2014 pricing at $49 from the start and splitting his weeks between code and marketing.",
+ "founder": "Jon Yongfook",
+ "headline": "How Bannerbear reached $50K MRR by pricing at $49 and marketing every other week",
+ "key_numbers": [
+  {
+   "label": "MRR (Jul 2023)",
+   "value": "$50K"
+  },
+  {
+   "label": "MRR at API launch (2020)",
+   "value": "$488"
+  },
+  {
+   "label": "MRR (Jan 2021)",
+   "value": "$10,455"
+  },
+  {
+   "label": "Customers (Aug 2022)",
+   "value": "500+"
+  },
+  {
+   "label": "Entry plan",
+   "value": "$49/mo"
+  }
+ ],
+ "meta_description": "Bannerbear reached $50K MRR in July 2023 generating images and videos from templates via API, bootstrapped by Jon Yongfook from $488 MRR in 2020.",
+ "playbook": [
+  {
+   "title": "Do not charge $9",
+   "detail": "Plans have started at $49 a month since 2019. The founder argues low prices make a subscription business nearly impossible to sustain."
+  },
+  {
+   "title": "One week code, one week marketing",
+   "detail": "A strict 50:50 rhythm through the growth years; the curve from $488 to $10,455 MRR followed the schedule."
+  },
+  {
+   "title": "Free tools as distribution",
+   "detail": "A free certificate generator and similar tools rank, get shared, and feed signups to the paid API."
+  },
+  {
+   "title": "Publish the milestones",
+   "detail": "Dated posts at $10,455, $27,000, $40,000 and $50K MRR made the founder story itself a marketing channel."
+  }
+ ],
+ "product_name": "Bannerbear",
+ "product_slug": "bannerbear",
+ "published": "2026-12-18",
+ "revenue": "$50K MRR",
+ "revenue_label": "MRR (Jul 2023)",
+ "sections": [
+  {
+   "heading": "Previewmojo, a rebrand, and an API",
+   "body_html": "<p>Bannerbear did not start as Bannerbear. Jon Yongfook, a designer and programmer with two decades of experience, first built Previewmojo, an open-graph image tool, and by his own timeline it sat around $400 in monthly recurring revenue through late 2019 \u2014 real, but not a business. In January 2020 he rebranded it to Bannerbear at $472 MRR, redesigned the marketing site, and that spring launched the API that changed the product shape: instead of a tool a person clicks, Bannerbear became infrastructure a program calls. Design a template once, then generate social visuals, e-commerce banners, certificates, PDFs and videos from data, through a REST API, integrations, forms or workflows. At the API launch, MRR was $488. The pricing decision he is most known for predates all of it: in November 2019 he raised every plan to start at $49 a month and wrote the post titled, in effect, do not charge nine dollars for your SaaS. His argument was arithmetic \u2014 at $9 a month, a bootstrapped founder needs thousands of customers to live, and support alone will eat the margin; at $49, a few hundred customers is a business.</p><p>The growth that followed is documented with unusual completeness because Yongfook published it as it happened. By October 2020 Bannerbear was at $6,109 MRR; by January 2021, $10,455, in a journey post that walked through the rebrand, the API launch and the positioning change month by month. He credits a working rhythm more than any single tactic: one week of code, one week of marketing, alternating without fail, so the product and its distribution improved in lockstep. Marketing weeks meant blog posts, community participation and free tools \u2014 a certificate generator, a tweet-to-image tool \u2014 that rank in search and get shared by people who then discover the paid API. There was a funding fork in the road too. In May 2020, at $859 MRR, he was talking to seed investors; by August 2020, at $3,771 MRR, he was ramen profitable and parked the idea. Bannerbear stayed bootstrapped, which is why the milestone posts could be so frank: there was no board to clear the numbers with.</p>"
+  },
+  {
+   "heading": "The milestone ladder to $50K MRR",
+   "body_html": "<p>The ladder kept its dates. December 2021: $27,000 MRR, in a post about a year of marketing that took the business from the ten-thousand mark to twenty-seven. June 2022: $40,000 MRR, in a post about technical mistakes made along the way. August 2022: $45,000 MRR with more than 500 customers and a remote team of seven working full time, in a post explaining seven reasons he chose to bootstrap instead of raising. July 2023: $50K MRR, with seven lessons for technical founders growing a bootstrapped SaaS \u2014 aim for product-founder fit, do not price too low, find what works and do more of it, create free tools, be retweetable, hire when it hurts, migrate infrastructure before it becomes an emergency. That July 2023 figure is the last Bannerbear-only revenue number he has published, and it is the one this listing uses, dated as such. Pricing today still starts where he set it in 2019: Automate at $49 a month for 1,000 API credits, Scale at $149 for 10,000 credits with team members and custom storage, Enterprise at $299 for 50,000 credits with SSO, audit logs and zero data retention, with a free trial of 30 credits.</p><p>Read the numbers against the pricing and the model is clear. At a $49 entry point, $50K MRR needs on the order of a thousand customers at entry tier, or fewer at higher tiers \u2014 a number a niche API can plausibly reach through search, free tools and integrations without a sales team. The customers are businesses whose output is templated by nature: real estate listings, podcast graphics, product images, event certificates, personalized social cards. For them the alternative is a designer touching every asset or an engineer maintaining a headless-browser rendering farm, and Bannerbear sells not having to do either. The 50:50 rhythm is the other half of the story. Yongfook has written that during the period Bannerbear grew from around $800 MRR to over $6,000, the strict alternation of building weeks and marketing weeks was the mechanism, and he largely kept the ratio as the team grew around him \u2014 hiring support and writing help while he continued to develop the product himself.</p>"
+  },
+  {
+   "heading": "The honest limits of a dated milestone",
+   "body_html": "<p>The caveats start with the calendar, as they should. The $50K MRR figure is the founder's own, published on the company blog, but it describes July 2023. No newer Bannerbear-only revenue number is public; combined figures that appear in his profiles since then cover several products without itemizing them, so this listing does not use them. Whether Bannerbear itself has grown, flattened or shrunk since 2023 is not documented in public. The category has also shifted under it. AI image models now generate visuals without templates, design tools keep adding automation, and social platforms ship their own creative tooling \u2014 a template-rendering API defends workflow integration, brand consistency and reliability rather than the rendering itself, which is increasingly a commodity. Costs, margins, churn and customer concentration are not disclosed, and a team of seven at $45,000 MRR in 2022 implies a cost base that needs the revenue to keep growing, not just persist.</p><p>None of that erases what the public record shows, because the record is the asset. Few bootstrapped businesses publish a dated ladder like this one: $400, $472, $488, $6,109, $10,455, $27,000, $40,000, $45,000, $50,000 MRR, each number attached to a post explaining what the founder was doing at the time. The transferable lessons are the ones Yongfook himself lists, and they hold up. Price high enough that a few hundred customers make a business. Split time between building and marketing on a schedule, not on mood. Ship free tools that rank. Publish milestones so the story markets the product. And decide about funding when you are ramen profitable, not when you are desperate \u2014 he considered seed money at $859 MRR and declined it at $3,771, which is why every number since has been his to publish. The current Bannerbear run rate is unpublished; how it got to $50K MRR is one of the best-documented bootstraps in the category.</p>"
+  }
+ ],
+ "slug": "bannerbear-story"
+}
