@@ -1,0 +1,66 @@
+{
+ "dek": "Wilson Wilson was 17 in Nigeria when he started Senja in January 2022, and it made no recurring revenue for six months. A London marketer joined, onboarding got rebuilt, and the testimonial tool reached $1M ARR with two people.",
+ "founder": "Wilson Wilson",
+ "headline": "How Senja went from six months at zero to $1M ARR with two founders who had not met",
+ "key_numbers": [
+  {
+   "label": "ARR (Nov 2025)",
+   "value": "$1M"
+  },
+  {
+   "label": "Paying customers",
+   "value": "~3,000"
+  },
+  {
+   "label": "First six months",
+   "value": "$0 MRR"
+  },
+  {
+   "label": "MRR (Oct 2024)",
+   "value": "$50,000"
+  },
+  {
+   "label": "Starter plan",
+   "value": "$29/mo"
+  }
+ ],
+ "meta_description": "Senja hit $1M ARR in November 2025 collecting and sharing testimonials, bootstrapped by Wilson Wilson and Olly Meakings after six months at zero revenue.",
+ "playbook": [
+  {
+   "title": "Fix onboarding before marketing",
+   "detail": "Rebuilding signup around one primary action more than doubled activation, from under 15% to about 40%."
+  },
+  {
+   "title": "Add the missing co-founder",
+   "detail": "A teenage builder in Nigeria plus a London marketer: product and distribution, split 50/50."
+  },
+  {
+   "title": "Build in public with exact numbers",
+   "detail": "Monthly reports with MRR, churn and customers turned the journey itself into distribution."
+  },
+  {
+   "title": "Free widgets as distribution",
+   "detail": "Every embedded Wall of Love advertises Senja to exactly the businesses that might buy it."
+  }
+ ],
+ "product_name": "Senja",
+ "product_slug": "senja",
+ "published": "2026-12-19",
+ "revenue": "$1M ARR",
+ "revenue_label": "ARR (Nov 2025)",
+ "sections": [
+  {
+   "heading": "Six months at exactly zero",
+   "body_html": "<p>Senja started as a New Year resolution. Wilson Wilson, a 17-year-old developer in Nigeria, decided on January 1, 2022 that he would build a business that could support him and his family, and started logging the attempt in public. The product, begun on January 2, was a tool for collecting, aggregating, managing and sharing customer testimonials \u2014 born, as he later wrote, because he wanted a fast Wall of Love for an earlier project and found the existing options slow and expensive. He expected $5,000 MRR within six months. What he got was six months of nothing: 65 users in the launch month, about 20 signups a month from April to mid-June, $350 total from two lifetime deals, and exactly $0 in monthly recurring revenue. His own retrospective is unsparing about why. He had no real vision for the product, so he copied the competitors he was trying to replace, and his onboarding was, in his word, non-existent \u2014 new users landed in an empty product and left.</p><p>The turn came from a Loom video. In late June 2022, Olly Meakings, a London marketer with two decades of conversion-rate experience, sent Wilson a recording laying out what Senja could do better, and joined as co-founder. The pairing was improbable and precise: a teenage builder in Nigeria and a marketer in London, splitting equity 50/50, working remotely, who would not meet in person for nearly four years. Their first project was not marketing. It was onboarding. They rebuilt signup around one primary action \u2014 create your form \u2014 replaced empty states with dummy data and a pre-seeded testimonial so users felt the value immediately, and cut every dead end. Activation more than doubled, from under 15 percent to about 40 percent. Only then did acquisition matter: Twitter, where Wilson had been building in public since day one, supplied most early customers, cold outreach supplied some of the first, and a stranger posting Senja on Product Hunt before the founders felt ready brought a wave of signups. The first recurring revenue arrived that summer: $100 MRR in August 2022.</p>"
+  },
+  {
+   "heading": "The public ladder to $1M ARR",
+   "body_html": "<p>What makes Senja unusually well evidenced is that the founders published the ladder as they climbed it. About $1,000 MRR around the end of 2022, roughly a year in. $2,000 about forty days later. $10,000 MRR in August 2023. $30,000 in the spring of 2024 and $50,000 MRR in October 2024, with SEO by then driving close to half of traffic and X still supplying a large share of paying customers. Meakings published monthly build-in-public reports with exact MRR, revenue, visits, signups, customers and churn, which meant every operational decision \u2014 a price increase, turning off live chat, rebuilding onboarding again \u2014 was legible to an audience that expected candor. The product widened along the way: collection forms for text and video, imports from 30+ platforms, richer review management, embeddable widgets and Walls of Love, testimonial images and videos, case-study pages. Pricing stayed simple and unmetered. A free plan includes 15 testimonials, video included. Starter is $29 a month, or $24 billed yearly, for unlimited testimonials and 3 forms. Pro is $59, or $49 yearly, for 5 projects, 5 seats and unlimited forms.</p><p>In November 2025, three years and nine months after Wilson started coding, Meakings announced that Senja had hit $1 million in annual recurring revenue, with roughly 3,000 paying customers, 100 percent bootstrapped, team of two. By then the founding pair had already changed shape. In May 2025 Wilson announced he was selling most of his shares to Meakings, keeping a small stake, and his last day at Senja was that July; the teenager who started the company to support his family had built it to roughly $800,000 ARR and chose to leave before the million. Meakings has run Senja as primary operator since. The two founders finally met in person in Bangkok in late October 2026 \u2014 nearly five years after a Loom video started the partnership, and a year after the business crossed seven figures. There are not many company histories where the first handshake postdates the $1M ARR announcement, and the founders published enough of the journey that the claim does not need embellishment.</p>"
+  },
+  {
+   "heading": "A plateau, stated plainly",
+   "body_html": "<p>The caveats are part of the record because the founders put them there. The $1M ARR figure is founder-reported, announced in November 2025, and Meakings has since said publicly that revenue stayed roughly flat around that level for months into late 2026, with monthly churn around five and a half percent. That is the honest shape of many bootstrapped tools at this scale: the channels that got Senja to a million \u2014 X, SEO, free widgets spreading the name \u2014 have not yet scaled past it, and he has said as much. The category is also unforgiving. Testimonial collection is a feature larger platforms bundle, entrenched rivals defend the same shelf, and a business that went from two founders to effectively one operator carries key-person risk that no dashboard fixes. Costs and margins are not public, and the current exact run rate is not published beyond the plateau Meakings described.</p><p>None of that diminishes what is documented, because the documentation is the point. Senja published the six months at zero while they were happening, the activation rate before and after the onboarding rebuild, and every MRR milestone from $100 to $1M ARR. The transferable lessons are the ones the founders themselves drew. A faster or prettier copy of a competitor is not a reason to switch; find the unique selling points or do not bother. Fix onboarding before buying or begging for traffic, because activation multiplies everything downstream. Add the co-founder whose skills mirror yours, even if they arrive as a stranger with a Loom video. And build in public with exact numbers, because the audience that watches the climb becomes the channel. Wilson Wilson started Senja at 17 to support his family, left before the million, and still got the outcome the resolution asked for. The plateau since then is real, stated, and \u2014 like everything else in this story \u2014 on the public record.</p>"
+  }
+ ],
+ "slug": "senja-story"
+}

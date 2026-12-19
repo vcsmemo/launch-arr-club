@@ -1,0 +1,66 @@
+{
+ "dek": "Justin Jackson forecast 60 months to $20,000 MRR when Transistor launched in August 2018. With Jon Buda, $5,000 each and a weekly podcast documenting every number, they did it in 11.5 months and published $30K MRR a year later.",
+ "founder": "Justin Jackson",
+ "headline": "How Transistor reached $30K MRR by beating its own 60-month forecast in 11.5 months",
+ "key_numbers": [
+  {
+   "label": "MRR (Oct 2019)",
+   "value": "$30K"
+  },
+  {
+   "label": "Forecast to $20K MRR",
+   "value": "60 months"
+  },
+  {
+   "label": "Actual time to $20K MRR",
+   "value": "11.5 months"
+  },
+  {
+   "label": "Founder capital",
+   "value": "$5,000 each"
+  },
+  {
+   "label": "Starter plan",
+   "value": "$19/mo"
+  }
+ ],
+ "meta_description": "Transistor reached $30K MRR in October 2019 hosting podcasts, bootstrapped by Justin Jackson and Jon Buda, beating their 60-month forecast in 11.5 months.",
+ "playbook": [
+  {
+   "title": "Pair a marketer with a developer",
+   "detail": "Jackson brought audience and distribution; Buda built the product. A 50/50 partnership signed before launch."
+  },
+  {
+   "title": "Document every number in public",
+   "detail": "The Build Your SaaS podcast recorded milestones, mistakes and revenue from day zero."
+  },
+  {
+   "title": "Unlimited shows, priced by downloads",
+   "detail": "Every plan hosts unlimited podcasts; what scales is downloads, video storage and private subscribers."
+  },
+  {
+   "title": "Private podcasts as a second engine",
+   "detail": "Internal and paid-audience shows gave companies a reason to pay beyond public hosting."
+  }
+ ],
+ "product_name": "Transistor",
+ "product_slug": "transistor",
+ "published": "2026-12-19",
+ "revenue": "$30K MRR",
+ "revenue_label": "MRR (Oct 2019)",
+ "sections": [
+  {
+   "heading": "Two podcasters, $10,000, one spreadsheet",
+   "body_html": "<p>Transistor began with a partnership, not a product. Justin Jackson, a marketer who had spent years building an audience around bootstrapping and product marketing, met Jon Buda, a developer, at the XOXO Festival in Portland in 2014. Both were podcasters. Both knew the hosting tools of the era were clunky, and that the growing number of companies and creators starting shows would need somewhere simple to put them. In February 2018 they signed a 50/50 partnership agreement, put in $5,000 each, and started building. That month produced the first revenue: $33. Jackson, being Jackson, modeled the future in a spreadsheet. His forecast said Transistor would take 60 months \u2014 five years \u2014 to reach $20,000 in monthly recurring revenue, the level at which the business could properly pay two founders. It was a sober, defensible model. It was also wrong by a factor of five.</p><p>The public launch came on August 1, 2018, priced at $19 a month, with a positioning choice that still defines the product: unlimited podcasts on every account. Where rival hosts charged per show, Transistor charged by downloads, so a network, a company with several internal and external shows, or a creator with side projects paid one bill. Private podcasting \u2014 feeds only employees or paying subscribers can access \u2014 became a second engine early, because companies would pay for internal audio in a way hobbyists would not. And from the beginning the founders documented the build on their weekly podcast, Build Your SaaS, recording the numbers, the partnership negotiations, the pricing debates and the doubts in public. That transparency was not a growth hack bolted on later; it was the distribution. The audience that followed the build became the first customers, the affiliates and the word of mouth, in a category where the buyers were, by definition, people who listen to podcasts.</p>"
+  },
+  {
+   "heading": "11.5 months instead of 60",
+   "body_html": "<p>The numbers climbed with a steadiness Jackson published as they happened. By the end of 2018 Transistor was near $5,000 MRR with a few hundred podcasters. In April 2019 it crossed $10,000 MRR and Jackson went full-time on a small salary. By July 2019 it was at $19,000 MRR, Buda left his job at Cards Against Humanity to join full-time, and the business passed $20,000 MRR \u2014 the 60-month goal \u2014 11.5 months after launch. Growth slowed that summer, then recovered in the fall at around 15 percent month over month. In October 2019 Jackson published the post this listing is built on: they were about to hit $30,000 in MRR, and he showed the math. Roughly half of revenue was set aside for founder salaries, about $7,500 each that month, with the rest covering costs and reserves. He wrote that he was making less than in his course-and-consulting years, but that the predictability gave him enormous peace. For bootstrappers outside the Bay Area, he noted, $30K a month gives you a lot of mileage.</p><p>After October 2019 the founders stopped publishing exact MRR, which is their right and this listing constraint. The scale signals since then are consistent with a business that kept compounding: thousands of paying accounts, tens of thousands of hosted podcasts, and an About page today listing a five-person team \u2014 Buda as president, Jackson as CEO, plus customer success and engineering. Pricing has stayed recognizably the same shape for years. Starter is $19 a month for unlimited podcasts, 40,000 monthly audio downloads, 200 GB of video storage and 200 private subscribers. Professional is $49 for 200,000 downloads, 500 GB and 1,500 private subscribers. Business is $99 for 400,000 downloads, 1 TB and 5,000 private subscribers, with yearly billing at ten times the monthly price and a 14-day free trial. Video podcast hosting, dynamic ads, transcription and a built-in website have been added along the way, but the core offer \u2014 host unlimited shows, pay by audience size \u2014 is the one from 2018.</p>"
+  },
+  {
+   "heading": "The honest limits of a 2019 number",
+   "body_html": "<p>The caveat comes first, as it should. The $30K MRR figure is founder-reported and exact, published with the salary breakdown behind it, but it describes October 2019. Transistor has not published an exact revenue figure since, and this listing does not invent one from customer counts or download caps. What later evidence proves is survival and scale, not a current run rate. The category has also hardened around the product. Spotify and YouTube increasingly own podcast discovery, listening and video, and both would prefer creators to upload directly and stay inside their walls. A paid host charging $19 to $99 a month defends on independence \u2014 your feed, your subscribers, your private shows, your data \u2014 plus service and reliability. That is a real position, held by real customers, but it is a defensive one, and churn, margins and customer concentration are not public.</p><p>What the record does show is one of the cleanest bootstraps in the directory. Two founders with complementary skills and an existing audience, $10,000 of their own money, a 50/50 split agreed before there was anything to split, and a public ledger of every milestone from $33 upward. The forecast error is the lesson hiding inside the story: Jackson modeled five years to $20,000 MRR because that is what cautious spreadsheets say, and the business did it in under a year because distribution \u2014 an audience built over years, a podcast about the build itself, affiliates paid recurring commission \u2014 was already in place on launch day. Founders copying Transistor should copy that sequence, not the pricing page. Build the audience or borrow one, pick a partner whose skills are the mirror of yours, charge from the first month, and publish the numbers while they are still small enough to be embarrassing. The current Transistor revenue is unpublished; how it reached $30K MRR is documented by the founders themselves, week by week.</p>"
+  }
+ ],
+ "slug": "transistor-story"
+}
